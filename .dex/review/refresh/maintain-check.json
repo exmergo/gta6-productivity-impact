@@ -55,11 +55,11 @@
     "identifier": "gta6.main.fct_github_daily",
     "column": "days_from_release",
     "severity": "medium",
-    "detail": "dimension 'days_from_release' on semantic model 'fct_github_daily' widened: ~49 -> 61 distinct values in gta6.main.fct_github_daily.days_from_release",
+    "detail": "dimension 'days_from_release' on semantic model 'fct_github_daily' widened: ~49 -> 62 distinct values in gta6.main.fct_github_daily.days_from_release",
     "exact": false,
     "data": {
      "distinct_before": 49,
-     "distinct_after": 61,
+     "distinct_after": 62,
      "dimension": "days_from_release",
      "semantic_model": "fct_github_daily"
     },
@@ -101,12 +101,12 @@
     "identifier": "gta6.main.stg_github__daily_counts",
     "column": null,
     "severity": "low",
-    "detail": "gta6.main.stg_github__daily_counts: rows 147 -> 183 (+24.5%)",
+    "detail": "gta6.main.stg_github__daily_counts: rows 147 -> 186 (+26.5%)",
     "exact": true,
     "data": {
      "row_count_before": 147,
-     "row_count_after": 183,
-     "change_fraction": 0.2449
+     "row_count_after": 186,
+     "change_fraction": 0.2653
     },
     "impacted_models": [
      "fct_github_daily",
@@ -136,12 +136,12 @@
     "identifier": "gta6.raw.github_daily_counts",
     "column": null,
     "severity": "low",
-    "detail": "gta6.raw.github_daily_counts: rows 147 -> 183 (+24.5%)",
+    "detail": "gta6.raw.github_daily_counts: rows 147 -> 186 (+26.5%)",
     "exact": true,
     "data": {
      "row_count_before": 147,
-     "row_count_after": 183,
-     "change_fraction": 0.2449
+     "row_count_after": 186,
+     "change_fraction": 0.2653
     },
     "impacted_models": [
      "fct_github_daily",
@@ -171,12 +171,12 @@
     "identifier": "gta6.main.fct_github_daily",
     "column": null,
     "severity": "low",
-    "detail": "gta6.main.fct_github_daily: rows 147 -> 183 (+24.5%)",
+    "detail": "gta6.main.fct_github_daily: rows 147 -> 186 (+26.5%)",
     "exact": true,
     "data": {
      "row_count_before": 147,
-     "row_count_after": 183,
-     "change_fraction": 0.2449
+     "row_count_after": 186,
+     "change_fraction": 0.2653
     },
     "impacted_models": [
      "fct_github_daily",
@@ -257,12 +257,12 @@
     "identifier": "gta6.main.stg_wiki__pageviews",
     "column": null,
     "severity": "low",
-    "detail": "gta6.main.stg_wiki__pageviews: rows 440 -> 484 (+10.0%)",
+    "detail": "gta6.main.stg_wiki__pageviews: rows 440 -> 488 (+10.9%)",
     "exact": true,
     "data": {
      "row_count_before": 440,
-     "row_count_after": 484,
-     "change_fraction": 0.1
+     "row_count_after": 488,
+     "change_fraction": 0.1091
     },
     "impacted_models": [
      "fct_signal_daily",
@@ -335,12 +335,12 @@
     "identifier": "gta6.raw.wiki_pageviews",
     "column": null,
     "severity": "low",
-    "detail": "gta6.raw.wiki_pageviews: rows 440 -> 484 (+10.0%)",
+    "detail": "gta6.raw.wiki_pageviews: rows 440 -> 488 (+10.9%)",
     "exact": true,
     "data": {
      "row_count_before": 440,
-     "row_count_after": 484,
-     "change_fraction": 0.1
+     "row_count_after": 488,
+     "change_fraction": 0.1091
     },
     "impacted_models": [
      "fct_signal_daily",
@@ -361,12 +361,12 @@
     "identifier": "gta6.main.int_signals__daily",
     "column": null,
     "severity": "low",
-    "detail": "gta6.main.int_signals__daily: rows 880 -> 972 (+10.5%)",
+    "detail": "gta6.main.int_signals__daily: rows 880 -> 976 (+10.9%)",
     "exact": true,
     "data": {
      "row_count_before": 880,
-     "row_count_after": 972,
-     "change_fraction": 0.1045
+     "row_count_after": 976,
+     "change_fraction": 0.1091
     },
     "impacted_models": [
      "fct_signal_daily",
@@ -386,12 +386,12 @@
     "identifier": "gta6.raw.trends_interest",
     "column": null,
     "severity": "low",
-    "detail": "gta6.raw.trends_interest: rows 4248 -> 6600 (+55.4%)",
+    "detail": "gta6.raw.trends_interest: rows 4248 -> 6768 (+59.3%)",
     "exact": true,
     "data": {
      "row_count_before": 4248,
-     "row_count_after": 6600,
-     "change_fraction": 0.5537
+     "row_count_after": 6768,
+     "change_fraction": 0.5932
     },
     "impacted_models": [
      "fct_day_off_index",
@@ -455,12 +455,12 @@
     "identifier": "gta6.main.fct_signal_daily",
     "column": null,
     "severity": "low",
-    "detail": "gta6.main.fct_signal_daily: rows 880 -> 972 (+10.5%)",
+    "detail": "gta6.main.fct_signal_daily: rows 880 -> 976 (+10.9%)",
     "exact": true,
     "data": {
      "row_count_before": 880,
-     "row_count_after": 972,
-     "change_fraction": 0.1045
+     "row_count_after": 976,
+     "change_fraction": 0.1091
     },
     "impacted_models": [
      "fct_signal_daily"
@@ -497,7 +497,7 @@
   ],
   "axes": {
    "schema": {
-    "run_at": "2026-12-01T06:40:06.635993+00:00",
+    "run_at": "2026-12-02T06:37:42.739137+00:00",
     "scope": null,
     "findings": [
      {
@@ -548,7 +548,7 @@
     "finding_count": 2
    },
    "volume": {
-    "run_at": "2026-12-01T06:40:06.635993+00:00",
+    "run_at": "2026-12-02T06:37:42.739137+00:00",
     "scope": null,
     "findings": [
      {
@@ -580,12 +580,12 @@
       "identifier": "gta6.main.stg_github__daily_counts",
       "column": null,
       "severity": "low",
-      "detail": "gta6.main.stg_github__daily_counts: rows 147 -> 183 (+24.5%)",
+      "detail": "gta6.main.stg_github__daily_counts: rows 147 -> 186 (+26.5%)",
       "exact": true,
       "data": {
        "row_count_before": 147,
-       "row_count_after": 183,
-       "change_fraction": 0.2449
+       "row_count_after": 186,
+       "change_fraction": 0.2653
       },
       "impacted_models": [
        "fct_github_daily",
@@ -615,12 +615,12 @@
       "identifier": "gta6.raw.github_daily_counts",
       "column": null,
       "severity": "low",
-      "detail": "gta6.raw.github_daily_counts: rows 147 -> 183 (+24.5%)",
+      "detail": "gta6.raw.github_daily_counts: rows 147 -> 186 (+26.5%)",
       "exact": true,
       "data": {
        "row_count_before": 147,
-       "row_count_after": 183,
-       "change_fraction": 0.2449
+       "row_count_after": 186,
+       "change_fraction": 0.2653
       },
       "impacted_models": [
        "fct_github_daily",
@@ -650,12 +650,12 @@
       "identifier": "gta6.main.fct_github_daily",
       "column": null,
       "severity": "low",
-      "detail": "gta6.main.fct_github_daily: rows 147 -> 183 (+24.5%)",
+      "detail": "gta6.main.fct_github_daily: rows 147 -> 186 (+26.5%)",
       "exact": true,
       "data": {
        "row_count_before": 147,
-       "row_count_after": 183,
-       "change_fraction": 0.2449
+       "row_count_after": 186,
+       "change_fraction": 0.2653
       },
       "impacted_models": [
        "fct_github_daily",
@@ -736,12 +736,12 @@
       "identifier": "gta6.main.stg_wiki__pageviews",
       "column": null,
       "severity": "low",
-      "detail": "gta6.main.stg_wiki__pageviews: rows 440 -> 484 (+10.0%)",
+      "detail": "gta6.main.stg_wiki__pageviews: rows 440 -> 488 (+10.9%)",
       "exact": true,
       "data": {
        "row_count_before": 440,
-       "row_count_after": 484,
-       "change_fraction": 0.1
+       "row_count_after": 488,
+       "change_fraction": 0.1091
       },
       "impacted_models": [
        "fct_signal_daily",
@@ -814,12 +814,12 @@
       "identifier": "gta6.raw.wiki_pageviews",
       "column": null,
       "severity": "low",
-      "detail": "gta6.raw.wiki_pageviews: rows 440 -> 484 (+10.0%)",
+      "detail": "gta6.raw.wiki_pageviews: rows 440 -> 488 (+10.9%)",
       "exact": true,
       "data": {
        "row_count_before": 440,
-       "row_count_after": 484,
-       "change_fraction": 0.1
+       "row_count_after": 488,
+       "change_fraction": 0.1091
       },
       "impacted_models": [
        "fct_signal_daily",
@@ -840,12 +840,12 @@
       "identifier": "gta6.main.int_signals__daily",
       "column": null,
       "severity": "low",
-      "detail": "gta6.main.int_signals__daily: rows 880 -> 972 (+10.5%)",
+      "detail": "gta6.main.int_signals__daily: rows 880 -> 976 (+10.9%)",
       "exact": true,
       "data": {
        "row_count_before": 880,
-       "row_count_after": 972,
-       "change_fraction": 0.1045
+       "row_count_after": 976,
+       "change_fraction": 0.1091
       },
       "impacted_models": [
        "fct_signal_daily",
@@ -865,12 +865,12 @@
       "identifier": "gta6.raw.trends_interest",
       "column": null,
       "severity": "low",
-      "detail": "gta6.raw.trends_interest: rows 4248 -> 6600 (+55.4%)",
+      "detail": "gta6.raw.trends_interest: rows 4248 -> 6768 (+59.3%)",
       "exact": true,
       "data": {
        "row_count_before": 4248,
-       "row_count_after": 6600,
-       "change_fraction": 0.5537
+       "row_count_after": 6768,
+       "change_fraction": 0.5932
       },
       "impacted_models": [
        "fct_day_off_index",
@@ -890,12 +890,12 @@
       "identifier": "gta6.main.fct_signal_daily",
       "column": null,
       "severity": "low",
-      "detail": "gta6.main.fct_signal_daily: rows 880 -> 972 (+10.5%)",
+      "detail": "gta6.main.fct_signal_daily: rows 880 -> 976 (+10.9%)",
       "exact": true,
       "data": {
        "row_count_before": 880,
-       "row_count_after": 972,
-       "change_fraction": 0.1045
+       "row_count_after": 976,
+       "change_fraction": 0.1091
       },
       "impacted_models": [
        "fct_signal_daily"
@@ -912,7 +912,7 @@
     "finding_count": 13
    },
    "grain": {
-    "run_at": "2026-12-01T06:40:06.635993+00:00",
+    "run_at": "2026-12-02T06:37:42.739137+00:00",
     "scope": null,
     "findings": [
      {
@@ -933,7 +933,7 @@
     "finding_count": 1
    },
    "semantic": {
-    "run_at": "2026-12-01T06:40:06.635993+00:00",
+    "run_at": "2026-12-02T06:37:42.739137+00:00",
     "scope": null,
     "findings": [
      {
@@ -966,11 +966,11 @@
       "identifier": "gta6.main.fct_github_daily",
       "column": "days_from_release",
       "severity": "medium",
-      "detail": "dimension 'days_from_release' on semantic model 'fct_github_daily' widened: ~49 -> 61 distinct values in gta6.main.fct_github_daily.days_from_release",
+      "detail": "dimension 'days_from_release' on semantic model 'fct_github_daily' widened: ~49 -> 62 distinct values in gta6.main.fct_github_daily.days_from_release",
       "exact": false,
       "data": {
        "distinct_before": 49,
-       "distinct_after": 61,
+       "distinct_after": 62,
        "dimension": "days_from_release",
        "semantic_model": "fct_github_daily"
       },
@@ -1038,7 +1038,7 @@
  },
  "warnings": [
   "the exploration cache is newer than the drift baseline; if the current state is known-good, re-run `explore map` (or `explore map --full` to cover objects past the rank cutoff) and then `maintain snapshot`, so drift is not measured against a stale baseline",
-  "this baseline's warehouse side was pinned from an exploration cache captured 261h ago (2026-11-20T10:04:31.760092+00:00), beyond the 24h freshness window; anything created or changed in the warehouse since then is not in it and will report as drift. Run `explore map` first, then `maintain snapshot`, to pin current state"
+  "this baseline's warehouse side was pinned from an exploration cache captured 285h ago (2026-11-20T10:04:31.760092+00:00), beyond the 24h freshness window; anything created or changed in the warehouse since then is not in it and will report as drift. Run `explore map` first, then `maintain snapshot`, to pin current state"
  ],
  "diffs": [],
  "errors": [],

@@ -3,8 +3,8 @@
  "data": {
   "cache_path": "./.dex/cache.json",
   "object_count": 30,
-  "profiled_count": 30,
-  "cache_hit_count": 0,
+  "profiled_count": 0,
+  "cache_hit_count": 30,
   "skipped_count": 0,
   "skipped": {
    "count": 0,
@@ -27,11 +27,11 @@
    },
    {
     "identifier": "gta6.main.fct_wait_milestones",
-    "rank_score": 0.6701
+    "rank_score": 0.6697
    },
    {
     "identifier": "gta6.main.fct_world_output_daily",
-    "rank_score": 0.6505
+    "rank_score": 0.6497
    },
    {
     "identifier": "gta6.main.fct_day_off_index",
@@ -39,7 +39,7 @@
    },
    {
     "identifier": "gta6.main.wait_milestones",
-    "rank_score": 0.6001
+    "rank_score": 0.5997
    }
   ],
   "objects": [
@@ -80,7 +80,7 @@
     "identifier": "gta6.main.fct_wait_milestones",
     "object_type": "table",
     "row_count": 46,
-    "rank_score": 0.6701,
+    "rank_score": 0.6697,
     "profiled_at": "2026-12-10T06:34:12.495231+00:00",
     "grain": [
      "milestone_id"
@@ -148,7 +148,7 @@
     "identifier": "gta6.main.fct_world_output_daily",
     "object_type": "table",
     "row_count": 4811,
-    "rank_score": 0.6505,
+    "rank_score": 0.6497,
     "profiled_at": "2026-12-10T06:34:12.534441+00:00",
     "grain": [
      "output_day"
@@ -278,7 +278,7 @@
     "identifier": "gta6.main.wait_milestones",
     "object_type": "table",
     "row_count": 46,
-    "rank_score": 0.6001,
+    "rank_score": 0.5997,
     "profiled_at": "2026-12-10T06:34:13.880480+00:00",
     "grain": [
      "milestone_id"
@@ -328,7 +328,7 @@
     "identifier": "gta6.main.fct_signal_daily",
     "object_type": "table",
     "row_count": 976,
-    "rank_score": 0.5883,
+    "rank_score": 0.5877,
     "profiled_at": "2026-12-10T06:34:12.135546+00:00",
     "grain": [
      "signal_day_key"
@@ -363,7 +363,7 @@
     "identifier": "gta6.main.dim_date",
     "object_type": "table",
     "row_count": 457,
-    "rank_score": 0.5588,
+    "rank_score": 0.5582,
     "profiled_at": "2026-12-10T06:34:11.281920+00:00",
     "grain": [
      "date_day"
@@ -398,7 +398,7 @@
     "identifier": "gta6.raw.bluesky_daily_hits",
     "object_type": "table",
     "row_count": 1464,
-    "rank_score": 0.5341,
+    "rank_score": 0.5334,
     "profiled_at": "2026-12-10T06:34:14.023567+00:00",
     "grain": [
      "observed_at"
@@ -424,7 +424,7 @@
     "identifier": "gta6.raw.hn_daily_hits",
     "object_type": "table",
     "row_count": 1464,
-    "rank_score": 0.5341,
+    "rank_score": 0.5334,
     "profiled_at": "2026-12-10T06:34:14.457651+00:00",
     "grain": [
      "observed_at"
@@ -450,7 +450,7 @@
     "identifier": "gta6.main.fct_github_daily",
     "object_type": "table",
     "row_count": 195,
-    "rank_score": 0.5257,
+    "rank_score": 0.5252,
     "profiled_at": "2026-12-10T06:34:11.669359+00:00",
     "grain": [
      "github_day_key"
@@ -491,7 +491,7 @@
     "identifier": "gta6.main.fct_github_day_surprise",
     "object_type": "table",
     "row_count": 127,
-    "rank_score": 0.5091,
+    "rank_score": 0.5087,
     "profiled_at": "2026-12-10T06:34:11.741832+00:00",
     "grain": [
      "github_surprise_key"
@@ -523,7 +523,7 @@
     "identifier": "gta6.raw.wiki_pageviews",
     "object_type": "table",
     "row_count": 488,
-    "rank_score": 0.4913,
+    "rank_score": 0.4908,
     "profiled_at": "2026-12-10T06:34:14.754238+00:00",
     "grain": [
      "ts",
@@ -557,7 +557,7 @@
     "identifier": "gta6.main.fct_day_off_index_terms",
     "object_type": "table",
     "row_count": 3,
-    "rank_score": 0.474,
+    "rank_score": 0.4739,
     "profiled_at": "2026-12-10T06:34:11.528118+00:00",
     "grain": [
      "term"
@@ -610,7 +610,7 @@
     "identifier": "gta6.raw.github_daily_counts",
     "object_type": "table",
     "row_count": 195,
-    "rank_score": 0.4557,
+    "rank_score": 0.4552,
     "profiled_at": "2026-12-10T06:34:14.299437+00:00",
     "grain": [
      "query"
@@ -642,7 +642,7 @@
     "identifier": "gta6.main.fct_world_productivity",
     "object_type": "table",
     "row_count": 28,
-    "rank_score": 0.4512,
+    "rank_score": 0.4509,
     "profiled_at": "2026-12-10T06:34:12.684529+00:00",
     "grain": [
      "world_productivity_key"
@@ -668,7 +668,7 @@
     "identifier": "gta6.main.fct_thursday_lift",
     "object_type": "table",
     "row_count": 26,
-    "rank_score": 0.4485,
+    "rank_score": 0.4482,
     "profiled_at": "2026-12-10T06:34:12.293498+00:00",
     "grain": [
      "thursday_lift_key"
@@ -703,7 +703,7 @@
     "identifier": "gta6.main.metricflow_time_spine",
     "object_type": "table",
     "row_count": 1094,
-    "rank_score": 0.4328,
+    "rank_score": 0.4321,
     "profiled_at": "2026-12-10T06:34:12.898501+00:00",
     "grain": [
      "date_day"
@@ -778,7 +778,7 @@
     "identifier": "gta6.raw.economy_indicators",
     "object_type": "table",
     "row_count": 66,
-    "rank_score": 0.4139,
+    "rank_score": 0.4135,
     "profiled_at": "2026-12-10T06:34:14.125028+00:00",
     "grain": [
      "year",
@@ -829,7 +829,7 @@
     "identifier": "gta6.main.fct_github_release_day_activities",
     "object_type": "table",
     "row_count": 3,
-    "rank_score": 0.374,
+    "rank_score": 0.3739,
     "profiled_at": "2026-12-10T06:34:11.942951+00:00",
     "grain": [
      "activity"
@@ -1171,11 +1171,12 @@
   "elided_object_count": 5,
   "elided_column_count": 139,
   "elided_edge_count": 0,
-  "updated_at": "2026-12-10T06:34:11.181911+00:00",
+  "updated_at": "2026-12-11T06:33:35.678222+00:00",
   "notes": [
    "inference examined 21 id-shaped column(s) across 30 profiled object(s)",
    "no declared relationships (dbt project present but unused)",
    "a dbt project is present but unused; pass --use-project to fold its declared joins, grain, and metric definitions into exploration",
+   "reused 30 fresh cached profile(s) for selected object(s) (schema unchanged, profiled within 24h); pass --refresh to force re-profiling",
    "value-overlap join inference not run; pass --infer-by-overlap to probe key-shaped columns whose names matched nothing for measured value containment",
    "5 eligible object(s) are not described here: the map payload is capped at 25 objects, kept by rank. Name one with `explore profile` to read it in full",
    "139 column(s) are not described. The default keeps grain, key, join and PII-flagged columns, at most 12 per object; --detail widens the selection to every column, and the per-object cap still binds"

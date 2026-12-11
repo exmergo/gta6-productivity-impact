@@ -119,28 +119,28 @@
     ],
     "unchecked": [
      {
-      "model": "stg_trends__weekly",
+      "model": "fct_world_output_daily",
+      "kind": "join_coverage",
+      "status": "unchecked",
+      "reason_code": "unsupported_key_expression"
+     },
+     {
+      "model": "fct_github_release_day_activities",
       "kind": "join_coverage",
       "status": "unchecked",
       "reason_code": "filtered_cte"
      },
      {
-      "model": "int_world_output__yearly",
+      "model": "fct_github_daily",
       "kind": "join_coverage",
       "status": "unchecked",
-      "reason_code": "non_equality_join"
+      "reason_code": "key_and_filter_condition"
      },
      {
-      "model": "int_world_output__yearly",
+      "model": "fct_github_release_day_test",
       "kind": "join_coverage",
       "status": "unchecked",
-      "reason_code": "unresolved_column"
-     },
-     {
-      "model": "int_world_output__yearly",
-      "kind": "join_coverage",
-      "status": "unchecked",
-      "reason_code": "unresolved_column"
+      "reason_code": "filtered_cte"
      },
      {
       "model": "fct_github_release_day_test",
@@ -186,1285 +186,1285 @@
     "name": "dim_date",
     "unique_id": "model.gta6_impact.dim_date",
     "status": "success",
-    "execution_time": 0.09619402885437012
+    "execution_time": 0.17980170249938965
    },
    {
     "name": "metricflow_time_spine",
     "unique_id": "model.gta6_impact.metricflow_time_spine",
     "status": "success",
-    "execution_time": 0.026319265365600586
+    "execution_time": 0.026363849639892578
    },
    {
     "name": "stg_bluesky__daily_hits",
     "unique_id": "model.gta6_impact.stg_bluesky__daily_hits",
     "status": "success",
-    "execution_time": 0.03335237503051758
+    "execution_time": 0.03312516212463379
    },
    {
     "name": "stg_economy__indicators",
     "unique_id": "model.gta6_impact.stg_economy__indicators",
     "status": "success",
-    "execution_time": 0.023906230926513672
+    "execution_time": 0.023337602615356445
    },
    {
     "name": "stg_github__daily_counts",
     "unique_id": "model.gta6_impact.stg_github__daily_counts",
     "status": "success",
-    "execution_time": 0.023476600646972656
+    "execution_time": 0.023595094680786133
    },
    {
     "name": "stg_hn__daily_hits",
     "unique_id": "model.gta6_impact.stg_hn__daily_hits",
     "status": "success",
-    "execution_time": 0.023842573165893555
+    "execution_time": 0.023905038833618164
    },
    {
     "name": "stg_trends__weekly",
     "unique_id": "model.gta6_impact.stg_trends__weekly",
     "status": "success",
-    "execution_time": 0.024503707885742188
+    "execution_time": 0.07399559020996094
    },
    {
     "name": "stg_wiki__pageviews",
     "unique_id": "model.gta6_impact.stg_wiki__pageviews",
     "status": "success",
-    "execution_time": 0.023444414138793945
+    "execution_time": 0.024579286575317383
    },
    {
     "name": "wait_milestones",
     "unique_id": "seed.gta6_impact.wait_milestones",
     "status": "success",
-    "execution_time": 0.03979039192199707
+    "execution_time": 0.04175114631652832
    },
    {
     "name": "not_null_dim_date_date_day",
     "unique_id": "test.gta6_impact.not_null_dim_date_date_day.e3f312efb2",
     "status": "pass",
-    "execution_time": 0.03220963478088379
+    "execution_time": 0.032515525817871094
    },
    {
     "name": "not_null_dim_date_day_name",
     "unique_id": "test.gta6_impact.not_null_dim_date_day_name.3a968349a4",
     "status": "pass",
-    "execution_time": 0.012566566467285156
+    "execution_time": 0.013470649719238281
    },
    {
     "name": "not_null_dim_date_days_from_release",
     "unique_id": "test.gta6_impact.not_null_dim_date_days_from_release.b42f6c8e0a",
     "status": "pass",
-    "execution_time": 0.01253819465637207
+    "execution_time": 0.01296854019165039
    },
    {
     "name": "not_null_dim_date_is_gta_release_day",
     "unique_id": "test.gta6_impact.not_null_dim_date_is_gta_release_day.9830f12a58",
     "status": "pass",
-    "execution_time": 0.012874364852905273
+    "execution_time": 0.012987613677978516
    },
    {
     "name": "not_null_dim_date_iso_day_of_week",
     "unique_id": "test.gta6_impact.not_null_dim_date_iso_day_of_week.af59f4565b",
     "status": "pass",
-    "execution_time": 0.012642621994018555
+    "execution_time": 0.012921333312988281
    },
    {
     "name": "not_null_dim_date_release_day",
     "unique_id": "test.gta6_impact.not_null_dim_date_release_day.23663d7497",
     "status": "pass",
-    "execution_time": 0.012364387512207031
+    "execution_time": 0.012815713882446289
    },
    {
     "name": "not_null_dim_date_study_year",
     "unique_id": "test.gta6_impact.not_null_dim_date_study_year.cb8eedee8a",
     "status": "pass",
-    "execution_time": 0.013077974319458008
+    "execution_time": 0.01307368278503418
    },
    {
     "name": "unique_dim_date_date_day",
     "unique_id": "test.gta6_impact.unique_dim_date_date_day.d56fd19199",
     "status": "pass",
-    "execution_time": 0.014162778854370117
+    "execution_time": 0.014435768127441406
    },
    {
     "name": "not_null_metricflow_time_spine_date_day",
     "unique_id": "test.gta6_impact.not_null_metricflow_time_spine_date_day.54acf49e8d",
     "status": "pass",
-    "execution_time": 0.012665033340454102
+    "execution_time": 0.013836145401000977
    },
    {
     "name": "unique_metricflow_time_spine_date_day",
     "unique_id": "test.gta6_impact.unique_metricflow_time_spine_date_day.ddb41ceac8",
     "status": "pass",
-    "execution_time": 0.012768983840942383
+    "execution_time": 0.013388633728027344
    },
    {
     "name": "not_null_stg_bluesky__daily_hits_gta_filter",
     "unique_id": "test.gta6_impact.not_null_stg_bluesky__daily_hits_gta_filter.cd59a07611",
     "status": "pass",
-    "execution_time": 0.012573719024658203
+    "execution_time": 0.013206958770751953
    },
    {
     "name": "not_null_stg_bluesky__daily_hits_hit_date",
     "unique_id": "test.gta6_impact.not_null_stg_bluesky__daily_hits_hit_date.964800a65a",
     "status": "pass",
-    "execution_time": 0.012583494186401367
+    "execution_time": 0.012830734252929688
    },
    {
     "name": "not_null_stg_bluesky__daily_hits_is_available",
     "unique_id": "test.gta6_impact.not_null_stg_bluesky__daily_hits_is_available.50557f9c49",
     "status": "pass",
-    "execution_time": 0.012996912002563477
+    "execution_time": 0.013272762298583984
    },
    {
     "name": "not_null_stg_bluesky__daily_hits_seed",
     "unique_id": "test.gta6_impact.not_null_stg_bluesky__daily_hits_seed.e5980925d8",
     "status": "pass",
-    "execution_time": 0.01278233528137207
+    "execution_time": 0.012766838073730469
    },
    {
     "name": "not_null_stg_economy__indicators_geo",
     "unique_id": "test.gta6_impact.not_null_stg_economy__indicators_geo.1ef20572b4",
     "status": "pass",
-    "execution_time": 0.012925386428833008
+    "execution_time": 0.01313638687133789
    },
    {
     "name": "not_null_stg_economy__indicators_indicator",
     "unique_id": "test.gta6_impact.not_null_stg_economy__indicators_indicator.9e691c27cb",
     "status": "pass",
-    "execution_time": 0.012649774551391602
+    "execution_time": 0.013004064559936523
    },
    {
     "name": "not_null_stg_economy__indicators_provider",
     "unique_id": "test.gta6_impact.not_null_stg_economy__indicators_provider.fa815d0111",
     "status": "pass",
-    "execution_time": 0.012805461883544922
+    "execution_time": 0.013010740280151367
    },
    {
     "name": "not_null_stg_economy__indicators_value",
     "unique_id": "test.gta6_impact.not_null_stg_economy__indicators_value.e984c9a6b1",
     "status": "pass",
-    "execution_time": 0.012537956237792969
+    "execution_time": 0.012996435165405273
    },
    {
     "name": "not_null_stg_economy__indicators_year",
     "unique_id": "test.gta6_impact.not_null_stg_economy__indicators_year.4097d51718",
     "status": "pass",
-    "execution_time": 0.013056755065917969
+    "execution_time": 0.013312339782714844
    },
    {
     "name": "not_null_stg_github__daily_counts_activity",
     "unique_id": "test.gta6_impact.not_null_stg_github__daily_counts_activity.17ad500411",
     "status": "pass",
-    "execution_time": 0.012940168380737305
+    "execution_time": 0.013154268264770508
    },
    {
     "name": "not_null_stg_github__daily_counts_activity_date",
     "unique_id": "test.gta6_impact.not_null_stg_github__daily_counts_activity_date.379a4f3bbc",
     "status": "pass",
-    "execution_time": 0.012740373611450195
+    "execution_time": 0.012876033782958984
    },
    {
     "name": "not_null_stg_github__daily_counts_endpoint",
     "unique_id": "test.gta6_impact.not_null_stg_github__daily_counts_endpoint.817a06d342",
     "status": "pass",
-    "execution_time": 0.012598752975463867
+    "execution_time": 0.012766599655151367
    },
    {
     "name": "not_null_stg_github__daily_counts_is_available",
     "unique_id": "test.gta6_impact.not_null_stg_github__daily_counts_is_available.9e65676f5e",
     "status": "pass",
-    "execution_time": 0.012930870056152344
+    "execution_time": 0.013276338577270508
    },
    {
     "name": "not_null_stg_github__daily_counts_observed_at",
     "unique_id": "test.gta6_impact.not_null_stg_github__daily_counts_observed_at.10fb08f7b1",
     "status": "pass",
-    "execution_time": 0.012485980987548828
+    "execution_time": 0.012931346893310547
    },
    {
     "name": "not_null_stg_github__daily_counts_query",
     "unique_id": "test.gta6_impact.not_null_stg_github__daily_counts_query.cbfff2cb5e",
     "status": "pass",
-    "execution_time": 0.012899637222290039
+    "execution_time": 0.013134956359863281
    },
    {
     "name": "not_null_stg_hn__daily_hits_gta_filter",
     "unique_id": "test.gta6_impact.not_null_stg_hn__daily_hits_gta_filter.949ad46fd7",
     "status": "pass",
-    "execution_time": 0.012796640396118164
+    "execution_time": 0.012891530990600586
    },
    {
     "name": "not_null_stg_hn__daily_hits_hit_date",
     "unique_id": "test.gta6_impact.not_null_stg_hn__daily_hits_hit_date.793804f46c",
     "status": "pass",
-    "execution_time": 0.012667179107666016
+    "execution_time": 0.012973546981811523
    },
    {
     "name": "not_null_stg_hn__daily_hits_is_available",
     "unique_id": "test.gta6_impact.not_null_stg_hn__daily_hits_is_available.bbf8f6cadd",
     "status": "pass",
-    "execution_time": 0.012542009353637695
+    "execution_time": 0.013744831085205078
    },
    {
     "name": "not_null_stg_hn__daily_hits_seed",
     "unique_id": "test.gta6_impact.not_null_stg_hn__daily_hits_seed.e56498a4ac",
     "status": "pass",
-    "execution_time": 0.012506723403930664
+    "execution_time": 0.013981103897094727
    },
    {
     "name": "not_null_stg_trends__weekly_batch_id",
     "unique_id": "test.gta6_impact.not_null_stg_trends__weekly_batch_id.f0a7b6dfd9",
     "status": "pass",
-    "execution_time": 0.014831066131591797
+    "execution_time": 0.01663041114807129
    },
    {
     "name": "not_null_stg_trends__weekly_geo",
     "unique_id": "test.gta6_impact.not_null_stg_trends__weekly_geo.a0d8d28ffd",
     "status": "pass",
-    "execution_time": 0.014188289642333984
+    "execution_time": 0.01574563980102539
    },
    {
     "name": "not_null_stg_trends__weekly_interest",
     "unique_id": "test.gta6_impact.not_null_stg_trends__weekly_interest.8d9461e741",
     "status": "pass",
-    "execution_time": 0.013728141784667969
+    "execution_time": 0.015255451202392578
    },
    {
     "name": "not_null_stg_trends__weekly_is_partial",
     "unique_id": "test.gta6_impact.not_null_stg_trends__weekly_is_partial.c00bd362a5",
     "status": "pass",
-    "execution_time": 0.013575077056884766
+    "execution_time": 0.014873981475830078
    },
    {
     "name": "not_null_stg_trends__weekly_request_id",
     "unique_id": "test.gta6_impact.not_null_stg_trends__weekly_request_id.68d2dea0f1",
     "status": "pass",
-    "execution_time": 0.013742923736572266
+    "execution_time": 0.016057491302490234
    },
    {
     "name": "not_null_stg_trends__weekly_span_end",
     "unique_id": "test.gta6_impact.not_null_stg_trends__weekly_span_end.830f0daf40",
     "status": "pass",
-    "execution_time": 0.01346588134765625
+    "execution_time": 0.015114068984985352
    },
    {
     "name": "not_null_stg_trends__weekly_span_start",
     "unique_id": "test.gta6_impact.not_null_stg_trends__weekly_span_start.87e4b2f6d8",
     "status": "pass",
-    "execution_time": 0.013889312744140625
+    "execution_time": 0.015281915664672852
    },
    {
     "name": "not_null_stg_trends__weekly_term",
     "unique_id": "test.gta6_impact.not_null_stg_trends__weekly_term.fb9ae2a00c",
     "status": "pass",
-    "execution_time": 0.013843297958374023
+    "execution_time": 0.015759706497192383
    },
    {
     "name": "not_null_stg_trends__weekly_week_start",
     "unique_id": "test.gta6_impact.not_null_stg_trends__weekly_week_start.ad2c97f3d8",
     "status": "pass",
-    "execution_time": 0.013401031494140625
+    "execution_time": 0.015567302703857422
    },
    {
     "name": "not_null_stg_wiki__pageviews_article",
     "unique_id": "test.gta6_impact.not_null_stg_wiki__pageviews_article.98a92521cf",
     "status": "pass",
-    "execution_time": 0.013022184371948242
+    "execution_time": 0.015568733215332031
    },
    {
     "name": "not_null_stg_wiki__pageviews_view_date",
     "unique_id": "test.gta6_impact.not_null_stg_wiki__pageviews_view_date.51cacd7a24",
     "status": "pass",
-    "execution_time": 0.01299905776977539
+    "execution_time": 0.014617681503295898
    },
    {
     "name": "not_null_stg_wiki__pageviews_views",
     "unique_id": "test.gta6_impact.not_null_stg_wiki__pageviews_views.49e7cd1be2",
     "status": "pass",
-    "execution_time": 0.012565851211547852
+    "execution_time": 0.013785362243652344
    },
    {
     "name": "accepted_values_wait_milestones_category__ai__computing__culture__health__humanity__physics__planet__release__rockstar__space",
     "unique_id": "test.gta6_impact.accepted_values_wait_milestones_category__ai__computing__culture__health__humanity__physics__planet__release__rockstar__space.2a9201cb44",
     "status": "pass",
-    "execution_time": 0.03722214698791504
+    "execution_time": 0.03909754753112793
    },
    {
     "name": "accepted_values_wait_milestones_date_precision__day__month",
     "unique_id": "test.gta6_impact.accepted_values_wait_milestones_date_precision__day__month.dbacf2e605",
     "status": "pass",
-    "execution_time": 0.017288923263549805
+    "execution_time": 0.017914772033691406
    },
    {
     "name": "accepted_values_wait_milestones_tier__anchor__hero__long",
     "unique_id": "test.gta6_impact.accepted_values_wait_milestones_tier__anchor__hero__long.94772edcc5",
     "status": "pass",
-    "execution_time": 0.018988370895385742
+    "execution_time": 0.01996612548828125
    },
    {
     "name": "not_null_wait_milestones_event_date",
     "unique_id": "test.gta6_impact.not_null_wait_milestones_event_date.8a67e99239",
     "status": "pass",
-    "execution_time": 0.012360572814941406
+    "execution_time": 0.012736320495605469
    },
    {
     "name": "not_null_wait_milestones_is_editorial",
     "unique_id": "test.gta6_impact.not_null_wait_milestones_is_editorial.15112185dd",
     "status": "pass",
-    "execution_time": 0.01227712631225586
+    "execution_time": 0.012466907501220703
    },
    {
     "name": "not_null_wait_milestones_milestone_id",
     "unique_id": "test.gta6_impact.not_null_wait_milestones_milestone_id.6cad5450e9",
     "status": "pass",
-    "execution_time": 0.012715578079223633
+    "execution_time": 0.012785673141479492
    },
    {
     "name": "unique_wait_milestones_milestone_id",
     "unique_id": "test.gta6_impact.unique_wait_milestones_milestone_id.f99e64c795",
     "status": "pass",
-    "execution_time": 0.012785911560058594
-   },
-   {
-    "name": "world_productivity_carries_unpublished_years_by_imf_growth",
-    "unique_id": "unit_test.gta6_impact.fct_world_productivity.world_productivity_carries_unpublished_years_by_imf_growth",
-    "status": "pass",
-    "execution_time": 0.2106175422668457
+    "execution_time": 0.013040304183959961
    },
    {
     "name": "world_productivity_missing_imf_year_breaks_the_chain",
     "unique_id": "unit_test.gta6_impact.fct_world_productivity.world_productivity_missing_imf_year_breaks_the_chain",
     "status": "pass",
-    "execution_time": 0.1573021411895752
+    "execution_time": 0.20620965957641602
+   },
+   {
+    "name": "world_productivity_carries_unpublished_years_by_imf_growth",
+    "unique_id": "unit_test.gta6_impact.fct_world_productivity.world_productivity_carries_unpublished_years_by_imf_growth",
+    "status": "pass",
+    "execution_time": 0.16694045066833496
    },
    {
     "name": "fct_world_productivity",
     "unique_id": "model.gta6_impact.fct_world_productivity",
     "status": "success",
-    "execution_time": 0.03498435020446777
-   },
-   {
-    "name": "world_output_missing_imf_year_breaks_the_chain",
-    "unique_id": "unit_test.gta6_impact.int_world_output__yearly.world_output_missing_imf_year_breaks_the_chain",
-    "status": "pass",
-    "execution_time": 0.11260342597961426
+    "execution_time": 0.03798532485961914
    },
    {
     "name": "world_output_carries_unpublished_years_by_imf_growth",
     "unique_id": "unit_test.gta6_impact.int_world_output__yearly.world_output_carries_unpublished_years_by_imf_growth",
     "status": "pass",
-    "execution_time": 0.1145782470703125
+    "execution_time": 0.11619973182678223
+   },
+   {
+    "name": "world_output_missing_imf_year_breaks_the_chain",
+    "unique_id": "unit_test.gta6_impact.int_world_output__yearly.world_output_missing_imf_year_breaks_the_chain",
+    "status": "pass",
+    "execution_time": 0.1123502254486084
    },
    {
     "name": "int_world_output__yearly",
     "unique_id": "model.gta6_impact.int_world_output__yearly",
     "status": "success",
-    "execution_time": 0.02685546875
-   },
-   {
-    "name": "github_week_on_week_null_when_either_day_is_missing",
-    "unique_id": "unit_test.gta6_impact.fct_github_daily.github_week_on_week_null_when_either_day_is_missing",
-    "status": "pass",
-    "execution_time": 0.071014404296875
+    "execution_time": 0.02790665626525879
    },
    {
     "name": "github_week_on_week_pairs_the_same_weekday",
     "unique_id": "unit_test.gta6_impact.fct_github_daily.github_week_on_week_pairs_the_same_weekday",
     "status": "pass",
-    "execution_time": 0.058869123458862305
+    "execution_time": 0.06101679801940918
+   },
+   {
+    "name": "github_week_on_week_null_when_either_day_is_missing",
+    "unique_id": "unit_test.gta6_impact.fct_github_daily.github_week_on_week_null_when_either_day_is_missing",
+    "status": "pass",
+    "execution_time": 0.07291769981384277
    },
    {
     "name": "fct_github_daily",
     "unique_id": "model.gta6_impact.fct_github_daily",
     "status": "success",
-    "execution_time": 0.03179025650024414
+    "execution_time": 0.031845808029174805
    },
    {
     "name": "terms_partial_week_is_unavailable",
     "unique_id": "unit_test.gta6_impact.fct_day_off_index_terms.terms_partial_week_is_unavailable",
     "status": "pass",
-    "execution_time": 0.06865167617797852
+    "execution_time": 0.0694425106048584
    },
    {
     "name": "terms_start_and_number_of_weeks",
     "unique_id": "unit_test.gta6_impact.fct_day_off_index_terms.terms_start_and_number_of_weeks",
     "status": "pass",
-    "execution_time": 0.0796043872833252
+    "execution_time": 0.07993268966674805
    },
    {
     "name": "terms_start_and_end_week",
     "unique_id": "unit_test.gta6_impact.fct_day_off_index_terms.terms_start_and_end_week",
     "status": "pass",
-    "execution_time": 0.07913041114807129
+    "execution_time": 0.08034944534301758
    },
    {
     "name": "fct_day_off_index_terms",
     "unique_id": "model.gta6_impact.fct_day_off_index_terms",
     "status": "success",
-    "execution_time": 0.03471875190734863
+    "execution_time": 0.03585958480834961
    },
    {
     "name": "int_signals__daily",
     "unique_id": "model.gta6_impact.int_signals__daily",
     "status": "success",
-    "execution_time": 0.025316715240478516
+    "execution_time": 0.02634882926940918
    },
    {
     "name": "assert_world_productivity_has_gta_v_year",
     "unique_id": "test.gta6_impact.assert_world_productivity_has_gta_v_year",
     "status": "pass",
-    "execution_time": 0.011323213577270508
+    "execution_time": 0.011870861053466797
    },
    {
     "name": "not_null_fct_world_productivity_data_year",
     "unique_id": "test.gta6_impact.not_null_fct_world_productivity_data_year.1fa788d0d4",
     "status": "pass",
-    "execution_time": 0.013720512390136719
+    "execution_time": 0.014937877655029297
    },
    {
     "name": "not_null_fct_world_productivity_is_estimate",
     "unique_id": "test.gta6_impact.not_null_fct_world_productivity_is_estimate.6c8223b69d",
     "status": "pass",
-    "execution_time": 0.013329505920410156
+    "execution_time": 0.012929439544677734
    },
    {
     "name": "not_null_fct_world_productivity_measure",
     "unique_id": "test.gta6_impact.not_null_fct_world_productivity_measure.64840ab4cb",
     "status": "pass",
-    "execution_time": 0.012719869613647461
+    "execution_time": 0.012869596481323242
    },
    {
     "name": "not_null_fct_world_productivity_source_indicator",
     "unique_id": "test.gta6_impact.not_null_fct_world_productivity_source_indicator.d7751daad0",
     "status": "pass",
-    "execution_time": 0.012576580047607422
+    "execution_time": 0.012991666793823242
    },
    {
     "name": "not_null_fct_world_productivity_unit",
     "unique_id": "test.gta6_impact.not_null_fct_world_productivity_unit.ab36927e90",
     "status": "pass",
-    "execution_time": 0.01253652572631836
+    "execution_time": 0.013010978698730469
    },
    {
     "name": "not_null_fct_world_productivity_world_productivity_key",
     "unique_id": "test.gta6_impact.not_null_fct_world_productivity_world_productivity_key.94cb51570d",
     "status": "pass",
-    "execution_time": 0.01275014877319336
+    "execution_time": 0.01276707649230957
    },
    {
     "name": "not_null_fct_world_productivity_year_start",
     "unique_id": "test.gta6_impact.not_null_fct_world_productivity_year_start.8077b7c4f6",
     "status": "pass",
-    "execution_time": 0.012959718704223633
+    "execution_time": 0.01307535171508789
    },
    {
     "name": "unique_fct_world_productivity_world_productivity_key",
     "unique_id": "test.gta6_impact.unique_fct_world_productivity_world_productivity_key.846f32bc37",
     "status": "pass",
-    "execution_time": 0.013002634048461914
+    "execution_time": 0.013063192367553711
    },
    {
     "name": "not_null_int_world_output__yearly_data_year",
     "unique_id": "test.gta6_impact.not_null_int_world_output__yearly_data_year.7c823959ec",
     "status": "pass",
-    "execution_time": 0.015745878219604492
+    "execution_time": 0.016025543212890625
    },
    {
     "name": "not_null_int_world_output__yearly_days_in_year",
     "unique_id": "test.gta6_impact.not_null_int_world_output__yearly_days_in_year.fc1e10921d",
     "status": "pass",
-    "execution_time": 0.015948772430419922
+    "execution_time": 0.015752315521240234
    },
    {
     "name": "not_null_int_world_output__yearly_is_estimate",
     "unique_id": "test.gta6_impact.not_null_int_world_output__yearly_is_estimate.7cf3ed9d63",
     "status": "pass",
-    "execution_time": 0.015850543975830078
+    "execution_time": 0.016036510467529297
    },
    {
     "name": "not_null_int_world_output__yearly_source_indicator",
     "unique_id": "test.gta6_impact.not_null_int_world_output__yearly_source_indicator.9a8bb4099d",
     "status": "pass",
-    "execution_time": 0.013672590255737305
+    "execution_time": 0.01381993293762207
    },
    {
     "name": "unique_int_world_output__yearly_data_year",
     "unique_id": "test.gta6_impact.unique_int_world_output__yearly_data_year.c37237c74a",
     "status": "pass",
-    "execution_time": 0.016034603118896484
+    "execution_time": 0.01634073257446289
    },
    {
     "name": "not_null_fct_github_daily_activity",
     "unique_id": "test.gta6_impact.not_null_fct_github_daily_activity.e8ebde7e60",
     "status": "pass",
-    "execution_time": 0.012587308883666992
+    "execution_time": 0.012778759002685547
    },
    {
     "name": "not_null_fct_github_daily_activity_date",
     "unique_id": "test.gta6_impact.not_null_fct_github_daily_activity_date.2a1b01bb79",
     "status": "pass",
-    "execution_time": 0.012598991394042969
+    "execution_time": 0.012717008590698242
    },
    {
     "name": "not_null_fct_github_daily_activity_label",
     "unique_id": "test.gta6_impact.not_null_fct_github_daily_activity_label.eebb8fa6f2",
     "status": "pass",
-    "execution_time": 0.012598037719726562
+    "execution_time": 0.014124393463134766
    },
    {
     "name": "not_null_fct_github_daily_days_from_release",
     "unique_id": "test.gta6_impact.not_null_fct_github_daily_days_from_release.9f916345b4",
     "status": "pass",
-    "execution_time": 0.01263117790222168
+    "execution_time": 0.01343083381652832
    },
    {
     "name": "not_null_fct_github_daily_github_day_key",
     "unique_id": "test.gta6_impact.not_null_fct_github_daily_github_day_key.1f54665439",
     "status": "pass",
-    "execution_time": 0.012725353240966797
+    "execution_time": 0.01343083381652832
    },
    {
     "name": "not_null_fct_github_daily_is_available",
     "unique_id": "test.gta6_impact.not_null_fct_github_daily_is_available.a658e438d7",
     "status": "pass",
-    "execution_time": 0.01291513442993164
+    "execution_time": 0.013547897338867188
    },
    {
     "name": "not_null_fct_github_daily_is_release_day",
     "unique_id": "test.gta6_impact.not_null_fct_github_daily_is_release_day.b8dbc9a750",
     "status": "pass",
-    "execution_time": 0.013362884521484375
+    "execution_time": 0.013170003890991211
    },
    {
     "name": "not_null_fct_github_daily_observed_at",
     "unique_id": "test.gta6_impact.not_null_fct_github_daily_observed_at.0ac4f3dccd",
     "status": "pass",
-    "execution_time": 0.012532949447631836
+    "execution_time": 0.013030767440795898
    },
    {
     "name": "not_null_fct_github_daily_weekday_name",
     "unique_id": "test.gta6_impact.not_null_fct_github_daily_weekday_name.72a9f89c60",
     "status": "pass",
-    "execution_time": 0.012741565704345703
+    "execution_time": 0.013289451599121094
    },
    {
     "name": "not_null_fct_day_off_index_terms_batch_id",
     "unique_id": "test.gta6_impact.not_null_fct_day_off_index_terms_batch_id.5ddd21cb2d",
     "status": "pass",
-    "execution_time": 0.012552499771118164
+    "execution_time": 0.013691425323486328
    },
    {
     "name": "not_null_fct_day_off_index_terms_current_end_week",
     "unique_id": "test.gta6_impact.not_null_fct_day_off_index_terms_current_end_week.baf907e73c",
     "status": "pass",
-    "execution_time": 0.012570619583129883
+    "execution_time": 0.013433218002319336
    },
    {
     "name": "not_null_fct_day_off_index_terms_current_start_week",
     "unique_id": "test.gta6_impact.not_null_fct_day_off_index_terms_current_start_week.ff80c36891",
     "status": "pass",
-    "execution_time": 0.012852191925048828
+    "execution_time": 0.01386117935180664
    },
    {
     "name": "not_null_fct_day_off_index_terms_current_weeks_found",
     "unique_id": "test.gta6_impact.not_null_fct_day_off_index_terms_current_weeks_found.16b91f225a",
     "status": "pass",
-    "execution_time": 0.012685775756835938
+    "execution_time": 0.013174295425415039
    },
    {
     "name": "not_null_fct_day_off_index_terms_geo",
     "unique_id": "test.gta6_impact.not_null_fct_day_off_index_terms_geo.5ab6007919",
     "status": "pass",
-    "execution_time": 0.01254415512084961
+    "execution_time": 0.013048887252807617
    },
    {
     "name": "not_null_fct_day_off_index_terms_prior_end_week",
     "unique_id": "test.gta6_impact.not_null_fct_day_off_index_terms_prior_end_week.eb0e822599",
     "status": "pass",
-    "execution_time": 0.012628555297851562
+    "execution_time": 0.01295161247253418
    },
    {
     "name": "not_null_fct_day_off_index_terms_prior_start_week",
     "unique_id": "test.gta6_impact.not_null_fct_day_off_index_terms_prior_start_week.a55f9e2900",
     "status": "pass",
-    "execution_time": 0.012645959854125977
+    "execution_time": 0.012871026992797852
    },
    {
     "name": "not_null_fct_day_off_index_terms_prior_weeks_found",
     "unique_id": "test.gta6_impact.not_null_fct_day_off_index_terms_prior_weeks_found.7cd696e429",
     "status": "pass",
-    "execution_time": 0.014049291610717773
+    "execution_time": 0.012925148010253906
    },
    {
     "name": "not_null_fct_day_off_index_terms_span_end",
     "unique_id": "test.gta6_impact.not_null_fct_day_off_index_terms_span_end.92dc8006dc",
     "status": "pass",
-    "execution_time": 0.015457868576049805
+    "execution_time": 0.012973546981811523
    },
    {
     "name": "not_null_fct_day_off_index_terms_span_start",
     "unique_id": "test.gta6_impact.not_null_fct_day_off_index_terms_span_start.1595334c66",
     "status": "pass",
-    "execution_time": 0.012718915939331055
+    "execution_time": 0.012706279754638672
    },
    {
     "name": "not_null_fct_day_off_index_terms_term",
     "unique_id": "test.gta6_impact.not_null_fct_day_off_index_terms_term.fb907cef7a",
     "status": "pass",
-    "execution_time": 0.012628316879272461
+    "execution_time": 0.013056278228759766
    },
    {
     "name": "not_null_fct_day_off_index_terms_weeks",
     "unique_id": "test.gta6_impact.not_null_fct_day_off_index_terms_weeks.d337eb3539",
     "status": "pass",
-    "execution_time": 0.012674093246459961
+    "execution_time": 0.013191461563110352
    },
    {
     "name": "unique_fct_day_off_index_terms_term",
     "unique_id": "test.gta6_impact.unique_fct_day_off_index_terms_term.dbd232634d",
     "status": "pass",
-    "execution_time": 0.012673139572143555
+    "execution_time": 0.013476133346557617
    },
    {
     "name": "assert_int_signals_grain",
     "unique_id": "test.gta6_impact.assert_int_signals_grain",
     "status": "pass",
-    "execution_time": 0.012135505676269531
+    "execution_time": 0.012605428695678711
    },
    {
     "name": "not_null_int_signals__daily_geo",
     "unique_id": "test.gta6_impact.not_null_int_signals__daily_geo.c4442ee3ad",
     "status": "pass",
-    "execution_time": 0.0132293701171875
+    "execution_time": 0.014405250549316406
    },
    {
     "name": "not_null_int_signals__daily_is_available",
     "unique_id": "test.gta6_impact.not_null_int_signals__daily_is_available.18bcff0704",
     "status": "pass",
-    "execution_time": 0.014119386672973633
+    "execution_time": 0.015478849411010742
    },
    {
     "name": "not_null_int_signals__daily_signal",
     "unique_id": "test.gta6_impact.not_null_int_signals__daily_signal.d79f91186c",
     "status": "pass",
-    "execution_time": 0.013714075088500977
+    "execution_time": 0.015155553817749023
    },
    {
     "name": "not_null_int_signals__daily_signal_date",
     "unique_id": "test.gta6_impact.not_null_int_signals__daily_signal_date.772fce9435",
     "status": "pass",
-    "execution_time": 0.013433694839477539
+    "execution_time": 0.015442848205566406
    },
    {
     "name": "not_null_int_signals__daily_signal_family",
     "unique_id": "test.gta6_impact.not_null_int_signals__daily_signal_family.cab0f22b41",
     "status": "pass",
-    "execution_time": 0.01343226432800293
+    "execution_time": 0.014929771423339844
    },
    {
     "name": "not_null_int_signals__daily_source",
     "unique_id": "test.gta6_impact.not_null_int_signals__daily_source.465454d4d6",
     "status": "pass",
-    "execution_time": 0.013322114944458008
+    "execution_time": 0.014087677001953125
    },
    {
     "name": "fct_world_output_daily",
     "unique_id": "model.gta6_impact.fct_world_output_daily",
     "status": "success",
-    "execution_time": 0.03653526306152344
+    "execution_time": 0.03844022750854492
    },
    {
     "name": "github_surprise_fits_only_on_earlier_days",
     "unique_id": "unit_test.gta6_impact.fct_github_day_surprise.github_surprise_fits_only_on_earlier_days",
     "status": "pass",
-    "execution_time": 0.09990477561950684
+    "execution_time": 0.10081362724304199
    },
    {
     "name": "fct_github_day_surprise",
     "unique_id": "model.gta6_impact.fct_github_day_surprise",
     "status": "success",
-    "execution_time": 0.03688645362854004
-   },
-   {
-    "name": "github_zero_baseline_leaves_change_null",
-    "unique_id": "unit_test.gta6_impact.fct_github_release_day_activities.github_zero_baseline_leaves_change_null",
-    "status": "pass",
-    "execution_time": 0.04992485046386719
-   },
-   {
-    "name": "github_release_day_not_counted_yet_is_null",
-    "unique_id": "unit_test.gta6_impact.fct_github_release_day_activities.github_release_day_not_counted_yet_is_null",
-    "status": "pass",
-    "execution_time": 0.051087379455566406
-   },
-   {
-    "name": "github_release_day_vs_the_thursday_before",
-    "unique_id": "unit_test.gta6_impact.fct_github_release_day_activities.github_release_day_vs_the_thursday_before",
-    "status": "pass",
-    "execution_time": 0.06300759315490723
+    "execution_time": 0.03764820098876953
    },
    {
     "name": "github_missing_baseline_day_leaves_change_null",
     "unique_id": "unit_test.gta6_impact.fct_github_release_day_activities.github_missing_baseline_day_leaves_change_null",
     "status": "pass",
-    "execution_time": 0.052298545837402344
+    "execution_time": 0.054274797439575195
+   },
+   {
+    "name": "github_release_day_not_counted_yet_is_null",
+    "unique_id": "unit_test.gta6_impact.fct_github_release_day_activities.github_release_day_not_counted_yet_is_null",
+    "status": "pass",
+    "execution_time": 0.05270242691040039
+   },
+   {
+    "name": "github_release_day_vs_the_thursday_before",
+    "unique_id": "unit_test.gta6_impact.fct_github_release_day_activities.github_release_day_vs_the_thursday_before",
+    "status": "pass",
+    "execution_time": 0.06626272201538086
+   },
+   {
+    "name": "github_zero_baseline_leaves_change_null",
+    "unique_id": "unit_test.gta6_impact.fct_github_release_day_activities.github_zero_baseline_leaves_change_null",
+    "status": "pass",
+    "execution_time": 0.05048561096191406
    },
    {
     "name": "github_longer_baseline_is_a_median_of_same_weekdays",
     "unique_id": "unit_test.gta6_impact.fct_github_release_day_activities.github_longer_baseline_is_a_median_of_same_weekdays",
     "status": "pass",
-    "execution_time": 0.0635383129119873
+    "execution_time": 0.06507182121276855
    },
    {
     "name": "fct_github_release_day_activities",
     "unique_id": "model.gta6_impact.fct_github_release_day_activities",
     "status": "success",
-    "execution_time": 0.031014680862426758
-   },
-   {
-    "name": "index_is_average_with_breakdown",
-    "unique_id": "unit_test.gta6_impact.fct_day_off_index.index_is_average_with_breakdown",
-    "status": "pass",
-    "execution_time": 0.048644065856933594
+    "execution_time": 0.03130674362182617
    },
    {
     "name": "index_unavailable_when_a_phrase_is",
     "unique_id": "unit_test.gta6_impact.fct_day_off_index.index_unavailable_when_a_phrase_is",
     "status": "pass",
-    "execution_time": 0.04655265808105469
+    "execution_time": 0.04873251914978027
+   },
+   {
+    "name": "index_is_average_with_breakdown",
+    "unique_id": "unit_test.gta6_impact.fct_day_off_index.index_is_average_with_breakdown",
+    "status": "pass",
+    "execution_time": 0.04816865921020508
    },
    {
     "name": "fct_day_off_index",
     "unique_id": "model.gta6_impact.fct_day_off_index",
     "status": "success",
-    "execution_time": 0.03335857391357422
+    "execution_time": 0.04302859306335449
    },
    {
     "name": "fct_signal_daily",
     "unique_id": "model.gta6_impact.fct_signal_daily",
     "status": "success",
-    "execution_time": 0.032234907150268555
+    "execution_time": 0.033492326736450195
    },
    {
     "name": "assert_world_output_covers_the_wait",
     "unique_id": "test.gta6_impact.assert_world_output_covers_the_wait",
     "status": "pass",
-    "execution_time": 0.0110626220703125
+    "execution_time": 0.01140904426574707
    },
    {
     "name": "assert_world_output_running_total",
     "unique_id": "test.gta6_impact.assert_world_output_running_total",
     "status": "pass",
-    "execution_time": 0.011382579803466797
+    "execution_time": 0.012072324752807617
    },
    {
     "name": "not_null_fct_world_output_daily_data_year",
     "unique_id": "test.gta6_impact.not_null_fct_world_output_daily_data_year.8e799dc1ae",
     "status": "pass",
-    "execution_time": 0.012577533721923828
+    "execution_time": 0.013234853744506836
    },
    {
     "name": "not_null_fct_world_output_daily_days_since_gta_v",
     "unique_id": "test.gta6_impact.not_null_fct_world_output_daily_days_since_gta_v.8d01005744",
     "status": "pass",
-    "execution_time": 0.012456655502319336
+    "execution_time": 0.012880802154541016
    },
    {
     "name": "not_null_fct_world_output_daily_days_to_gta_6",
     "unique_id": "test.gta6_impact.not_null_fct_world_output_daily_days_to_gta_6.9010152f02",
     "status": "pass",
-    "execution_time": 0.012522697448730469
+    "execution_time": 0.01300358772277832
    },
    {
     "name": "not_null_fct_world_output_daily_output_day",
     "unique_id": "test.gta6_impact.not_null_fct_world_output_daily_output_day.671e23c29b",
     "status": "pass",
-    "execution_time": 0.012981653213500977
+    "execution_time": 0.014093637466430664
    },
    {
     "name": "unique_fct_world_output_daily_output_day",
     "unique_id": "test.gta6_impact.unique_fct_world_output_daily_output_day.9acbd98560",
     "status": "pass",
-    "execution_time": 0.07133150100708008
+    "execution_time": 0.013732433319091797
    },
    {
     "name": "not_null_fct_github_day_surprise_activity",
     "unique_id": "test.gta6_impact.not_null_fct_github_day_surprise_activity.468c362b4b",
     "status": "pass",
-    "execution_time": 0.01269388198852539
+    "execution_time": 0.013230562210083008
    },
    {
     "name": "not_null_fct_github_day_surprise_candidate_date",
     "unique_id": "test.gta6_impact.not_null_fct_github_day_surprise_candidate_date.eabef387ee",
     "status": "pass",
-    "execution_time": 0.01229238510131836
+    "execution_time": 0.013390779495239258
    },
    {
     "name": "not_null_fct_github_day_surprise_df",
     "unique_id": "test.gta6_impact.not_null_fct_github_day_surprise_df.708dfcd25c",
     "status": "pass",
-    "execution_time": 0.012383222579956055
+    "execution_time": 0.013471603393554688
    },
    {
     "name": "not_null_fct_github_day_surprise_fit_days",
     "unique_id": "test.gta6_impact.not_null_fct_github_day_surprise_fit_days.f3c4666669",
     "status": "pass",
-    "execution_time": 0.012335777282714844
+    "execution_time": 0.01371908187866211
    },
    {
     "name": "not_null_fct_github_day_surprise_github_surprise_key",
     "unique_id": "test.gta6_impact.not_null_fct_github_day_surprise_github_surprise_key.bb8dc03a36",
     "status": "pass",
-    "execution_time": 0.012386322021484375
+    "execution_time": 0.013597965240478516
    },
    {
     "name": "not_null_fct_github_day_surprise_is_release_day",
     "unique_id": "test.gta6_impact.not_null_fct_github_day_surprise_is_release_day.74e051c8ca",
     "status": "pass",
-    "execution_time": 0.012645721435546875
+    "execution_time": 0.01370096206665039
    },
    {
     "name": "not_null_fct_github_day_surprise_observed_count",
     "unique_id": "test.gta6_impact.not_null_fct_github_day_surprise_observed_count.b0ce942b8e",
     "status": "pass",
-    "execution_time": 0.012547731399536133
+    "execution_time": 0.013350248336791992
    },
    {
     "name": "not_null_fct_github_release_day_activities_activity",
     "unique_id": "test.gta6_impact.not_null_fct_github_release_day_activities_activity.e8fb9499c0",
     "status": "pass",
-    "execution_time": 0.01253199577331543
+    "execution_time": 0.013815879821777344
    },
    {
     "name": "not_null_fct_github_release_day_activities_activity_label",
     "unique_id": "test.gta6_impact.not_null_fct_github_release_day_activities_activity_label.782ee3e710",
     "status": "pass",
-    "execution_time": 0.012367486953735352
+    "execution_time": 0.013675212860107422
    },
    {
     "name": "not_null_fct_github_release_day_activities_baseline_days_found",
     "unique_id": "test.gta6_impact.not_null_fct_github_release_day_activities_baseline_days_found.e737fa5539",
     "status": "pass",
-    "execution_time": 0.012380123138427734
+    "execution_time": 0.013579130172729492
    },
    {
     "name": "not_null_fct_github_release_day_activities_baseline_end",
     "unique_id": "test.gta6_impact.not_null_fct_github_release_day_activities_baseline_end.97a1f31946",
     "status": "pass",
-    "execution_time": 0.012471914291381836
+    "execution_time": 0.013738870620727539
    },
    {
     "name": "not_null_fct_github_release_day_activities_baseline_start",
     "unique_id": "test.gta6_impact.not_null_fct_github_release_day_activities_baseline_start.53cfce2ed0",
     "status": "pass",
-    "execution_time": 0.012593746185302734
+    "execution_time": 0.013554096221923828
    },
    {
     "name": "not_null_fct_github_release_day_activities_baseline_weeks",
     "unique_id": "test.gta6_impact.not_null_fct_github_release_day_activities_baseline_weeks.7b7aa8aeac",
     "status": "pass",
-    "execution_time": 0.012478351593017578
+    "execution_time": 0.013882637023925781
    },
    {
     "name": "not_null_fct_github_release_day_activities_release_day",
     "unique_id": "test.gta6_impact.not_null_fct_github_release_day_activities_release_day.d3a6f53e97",
     "status": "pass",
-    "execution_time": 0.012369871139526367
+    "execution_time": 0.01369476318359375
    },
    {
     "name": "unique_fct_github_release_day_activities_activity",
     "unique_id": "test.gta6_impact.unique_fct_github_release_day_activities_activity.625e4ba6b6",
     "status": "pass",
-    "execution_time": 0.013551712036132812
+    "execution_time": 0.013781309127807617
    },
    {
     "name": "assert_day_off_index_has_breakdown",
     "unique_id": "test.gta6_impact.assert_day_off_index_has_breakdown",
     "status": "pass",
-    "execution_time": 0.010027647018432617
+    "execution_time": 0.010644674301147461
    },
    {
     "name": "not_null_fct_day_off_index_batch_id",
     "unique_id": "test.gta6_impact.not_null_fct_day_off_index_batch_id.ffad613cea",
     "status": "pass",
-    "execution_time": 0.012214899063110352
+    "execution_time": 0.013315439224243164
    },
    {
     "name": "not_null_fct_day_off_index_breakdown",
     "unique_id": "test.gta6_impact.not_null_fct_day_off_index_breakdown.b1ed7125fc",
     "status": "pass",
-    "execution_time": 0.012331962585449219
+    "execution_time": 0.01385498046875
    },
    {
     "name": "not_null_fct_day_off_index_current_end_week",
     "unique_id": "test.gta6_impact.not_null_fct_day_off_index_current_end_week.3dd5100d02",
     "status": "pass",
-    "execution_time": 0.012607097625732422
+    "execution_time": 0.013679027557373047
    },
    {
     "name": "not_null_fct_day_off_index_current_start_week",
     "unique_id": "test.gta6_impact.not_null_fct_day_off_index_current_start_week.ecd0a2b6d2",
     "status": "pass",
-    "execution_time": 0.012392044067382812
+    "execution_time": 0.01327657699584961
    },
    {
     "name": "not_null_fct_day_off_index_index_window",
     "unique_id": "test.gta6_impact.not_null_fct_day_off_index_index_window.225d2aa4e7",
     "status": "pass",
-    "execution_time": 0.012293338775634766
+    "execution_time": 0.012921333312988281
    },
    {
     "name": "not_null_fct_day_off_index_phrase_count",
     "unique_id": "test.gta6_impact.not_null_fct_day_off_index_phrase_count.57f59cf1a4",
     "status": "pass",
-    "execution_time": 0.012262105941772461
+    "execution_time": 0.012823820114135742
    },
    {
     "name": "not_null_fct_day_off_index_phrases_available",
     "unique_id": "test.gta6_impact.not_null_fct_day_off_index_phrases_available.082c47484b",
     "status": "pass",
-    "execution_time": 0.012425899505615234
+    "execution_time": 0.012760639190673828
    },
    {
     "name": "not_null_fct_day_off_index_prior_end_week",
     "unique_id": "test.gta6_impact.not_null_fct_day_off_index_prior_end_week.a43b30122d",
     "status": "pass",
-    "execution_time": 0.012299776077270508
+    "execution_time": 0.013023614883422852
    },
    {
     "name": "not_null_fct_day_off_index_prior_start_week",
     "unique_id": "test.gta6_impact.not_null_fct_day_off_index_prior_start_week.b49db09830",
     "status": "pass",
-    "execution_time": 0.012755393981933594
+    "execution_time": 0.013058185577392578
    },
    {
     "name": "not_null_fct_day_off_index_weeks",
     "unique_id": "test.gta6_impact.not_null_fct_day_off_index_weeks.0fdf42c816",
     "status": "pass",
-    "execution_time": 0.01228022575378418
+    "execution_time": 0.01315450668334961
    },
    {
     "name": "unique_fct_day_off_index_index_window",
     "unique_id": "test.gta6_impact.unique_fct_day_off_index_index_window.ab0498a377",
     "status": "pass",
-    "execution_time": 0.012842416763305664
+    "execution_time": 0.013643980026245117
    },
    {
     "name": "not_null_fct_signal_daily_days_from_release",
     "unique_id": "test.gta6_impact.not_null_fct_signal_daily_days_from_release.b9d84e34b1",
     "status": "pass",
-    "execution_time": 0.012427091598510742
+    "execution_time": 0.013994216918945312
    },
    {
     "name": "not_null_fct_signal_daily_geo",
     "unique_id": "test.gta6_impact.not_null_fct_signal_daily_geo.eb520153f0",
     "status": "pass",
-    "execution_time": 0.012352705001831055
+    "execution_time": 0.014070510864257812
    },
    {
     "name": "not_null_fct_signal_daily_is_available",
     "unique_id": "test.gta6_impact.not_null_fct_signal_daily_is_available.ff4f6a77d9",
     "status": "pass",
-    "execution_time": 0.012502431869506836
+    "execution_time": 0.01421356201171875
    },
    {
     "name": "not_null_fct_signal_daily_iso_day_of_week",
     "unique_id": "test.gta6_impact.not_null_fct_signal_daily_iso_day_of_week.ff74ec14f9",
     "status": "pass",
-    "execution_time": 0.012717485427856445
+    "execution_time": 0.01338052749633789
    },
    {
     "name": "not_null_fct_signal_daily_signal",
     "unique_id": "test.gta6_impact.not_null_fct_signal_daily_signal.42281514c2",
     "status": "pass",
-    "execution_time": 0.012462377548217773
+    "execution_time": 0.013335466384887695
    },
    {
     "name": "not_null_fct_signal_daily_signal_date",
     "unique_id": "test.gta6_impact.not_null_fct_signal_daily_signal_date.789a10b16b",
     "status": "pass",
-    "execution_time": 0.012334823608398438
+    "execution_time": 0.013368368148803711
    },
    {
     "name": "not_null_fct_signal_daily_signal_day_key",
     "unique_id": "test.gta6_impact.not_null_fct_signal_daily_signal_day_key.c75da9e519",
     "status": "pass",
-    "execution_time": 0.012310504913330078
+    "execution_time": 0.013416528701782227
    },
    {
     "name": "not_null_fct_signal_daily_signal_family",
     "unique_id": "test.gta6_impact.not_null_fct_signal_daily_signal_family.67f7b1c054",
     "status": "pass",
-    "execution_time": 0.012406587600708008
+    "execution_time": 0.014232158660888672
    },
    {
     "name": "not_null_fct_signal_daily_source",
     "unique_id": "test.gta6_impact.not_null_fct_signal_daily_source.792ce64ba8",
     "status": "pass",
-    "execution_time": 0.012560367584228516
+    "execution_time": 0.014190912246704102
    },
    {
     "name": "not_null_fct_signal_daily_study_year",
     "unique_id": "test.gta6_impact.not_null_fct_signal_daily_study_year.117c2c1b34",
     "status": "pass",
-    "execution_time": 0.012665510177612305
+    "execution_time": 0.013359785079956055
    },
    {
     "name": "unique_fct_signal_daily_signal_day_key",
     "unique_id": "test.gta6_impact.unique_fct_signal_daily_signal_day_key.b33b4e6988",
     "status": "pass",
-    "execution_time": 0.012688875198364258
+    "execution_time": 0.013616085052490234
    },
    {
     "name": "fct_wait_milestones",
     "unique_id": "model.gta6_impact.fct_wait_milestones",
     "status": "success",
-    "execution_time": 0.03283548355102539
-   },
-   {
-    "name": "github_placebo_p_counts_days_as_low_as_release",
-    "unique_id": "unit_test.gta6_impact.fct_github_release_day_test.github_placebo_p_counts_days_as_low_as_release",
-    "status": "pass",
-    "execution_time": 0.09192061424255371
+    "execution_time": 0.033248186111450195
    },
    {
     "name": "github_test_null_without_release_t",
     "unique_id": "unit_test.gta6_impact.fct_github_release_day_test.github_test_null_without_release_t",
     "status": "pass",
-    "execution_time": 0.06500434875488281
+    "execution_time": 0.06708765029907227
+   },
+   {
+    "name": "github_placebo_p_counts_days_as_low_as_release",
+    "unique_id": "unit_test.gta6_impact.fct_github_release_day_test.github_placebo_p_counts_days_as_low_as_release",
+    "status": "pass",
+    "execution_time": 0.09456348419189453
    },
    {
     "name": "fct_github_release_day_test",
     "unique_id": "model.gta6_impact.fct_github_release_day_test",
     "status": "success",
-    "execution_time": 0.03256726264953613
-   },
-   {
-    "name": "github_headline_is_prs_opened",
-    "unique_id": "unit_test.gta6_impact.fct_github_release_day.github_headline_is_prs_opened",
-    "status": "pass",
-    "execution_time": 0.04840517044067383
+    "execution_time": 0.03477835655212402
    },
    {
     "name": "github_headline_stands_when_another_activity_is_missing",
     "unique_id": "unit_test.gta6_impact.fct_github_release_day.github_headline_stands_when_another_activity_is_missing",
     "status": "pass",
-    "execution_time": 0.04180788993835449
+    "execution_time": 0.13200616836547852
+   },
+   {
+    "name": "github_headline_is_prs_opened",
+    "unique_id": "unit_test.gta6_impact.fct_github_release_day.github_headline_is_prs_opened",
+    "status": "pass",
+    "execution_time": 0.046707868576049805
    },
    {
     "name": "github_headline_null_until_prs_opened_counted",
     "unique_id": "unit_test.gta6_impact.fct_github_release_day.github_headline_null_until_prs_opened_counted",
     "status": "pass",
-    "execution_time": 0.04122114181518555
+    "execution_time": 0.04163217544555664
    },
    {
     "name": "fct_github_release_day",
     "unique_id": "model.gta6_impact.fct_github_release_day",
     "status": "success",
-    "execution_time": 0.027666568756103516
+    "execution_time": 0.02958965301513672
    },
    {
     "name": "assert_wait_milestones_inside_wait",
     "unique_id": "test.gta6_impact.assert_wait_milestones_inside_wait",
     "status": "pass",
-    "execution_time": 0.010464668273925781
+    "execution_time": 0.01090550422668457
    },
    {
     "name": "not_null_fct_wait_milestones_category",
     "unique_id": "test.gta6_impact.not_null_fct_wait_milestones_category.b27cead7a1",
     "status": "pass",
-    "execution_time": 0.012537479400634766
+    "execution_time": 0.012726783752441406
    },
    {
     "name": "not_null_fct_wait_milestones_chart_label",
     "unique_id": "test.gta6_impact.not_null_fct_wait_milestones_chart_label.34a3d844bb",
     "status": "pass",
-    "execution_time": 0.012595653533935547
+    "execution_time": 0.012486457824707031
    },
    {
     "name": "not_null_fct_wait_milestones_date_precision",
     "unique_id": "test.gta6_impact.not_null_fct_wait_milestones_date_precision.14bdcfe3c0",
     "status": "pass",
-    "execution_time": 0.012653350830078125
+    "execution_time": 0.012508392333984375
    },
    {
     "name": "not_null_fct_wait_milestones_days_since_gta_v",
     "unique_id": "test.gta6_impact.not_null_fct_wait_milestones_days_since_gta_v.c27b038c1f",
     "status": "pass",
-    "execution_time": 0.012444257736206055
+    "execution_time": 0.013025760650634766
    },
    {
     "name": "not_null_fct_wait_milestones_days_to_gta_6",
     "unique_id": "test.gta6_impact.not_null_fct_wait_milestones_days_to_gta_6.bae4dd9c5d",
     "status": "pass",
-    "execution_time": 0.01291346549987793
+    "execution_time": 0.012566566467285156
    },
    {
     "name": "not_null_fct_wait_milestones_event_date",
     "unique_id": "test.gta6_impact.not_null_fct_wait_milestones_event_date.d9b92ae85b",
     "status": "pass",
-    "execution_time": 0.012506484985351562
+    "execution_time": 0.012642860412597656
    },
    {
     "name": "not_null_fct_wait_milestones_is_editorial",
     "unique_id": "test.gta6_impact.not_null_fct_wait_milestones_is_editorial.9e437f2342",
     "status": "pass",
-    "execution_time": 0.012519121170043945
+    "execution_time": 0.012520313262939453
    },
    {
     "name": "not_null_fct_wait_milestones_milestone_id",
     "unique_id": "test.gta6_impact.not_null_fct_wait_milestones_milestone_id.9d4d5438ea",
     "status": "pass",
-    "execution_time": 0.012526988983154297
+    "execution_time": 0.012837409973144531
    },
    {
     "name": "not_null_fct_wait_milestones_source_url",
     "unique_id": "test.gta6_impact.not_null_fct_wait_milestones_source_url.82bf0cba67",
     "status": "pass",
-    "execution_time": 0.012408256530761719
+    "execution_time": 0.01310420036315918
    },
    {
     "name": "not_null_fct_wait_milestones_tier",
     "unique_id": "test.gta6_impact.not_null_fct_wait_milestones_tier.42e5215eaa",
     "status": "pass",
-    "execution_time": 0.012456893920898438
+    "execution_time": 0.013016939163208008
    },
    {
     "name": "not_null_fct_wait_milestones_title",
     "unique_id": "test.gta6_impact.not_null_fct_wait_milestones_title.b63a2971e4",
     "status": "pass",
-    "execution_time": 0.012787580490112305
+    "execution_time": 0.01286458969116211
    },
    {
     "name": "unique_fct_wait_milestones_milestone_id",
     "unique_id": "test.gta6_impact.unique_fct_wait_milestones_milestone_id.6e734adc53",
     "status": "pass",
-    "execution_time": 0.01286625862121582
+    "execution_time": 0.013420820236206055
    },
    {
     "name": "not_null_fct_github_release_day_test_activity",
     "unique_id": "test.gta6_impact.not_null_fct_github_release_day_test_activity.597437f48e",
     "status": "pass",
-    "execution_time": 0.012455463409423828
+    "execution_time": 0.012738466262817383
    },
    {
     "name": "not_null_fct_github_release_day_test_df",
     "unique_id": "test.gta6_impact.not_null_fct_github_release_day_test_df.b234b6088c",
     "status": "pass",
-    "execution_time": 0.012451648712158203
+    "execution_time": 0.012911796569824219
    },
    {
     "name": "not_null_fct_github_release_day_test_expected_count",
     "unique_id": "test.gta6_impact.not_null_fct_github_release_day_test_expected_count.f8c3b12146",
     "status": "pass",
-    "execution_time": 0.01241159439086914
+    "execution_time": 0.012573719024658203
    },
    {
     "name": "not_null_fct_github_release_day_test_fit_days",
     "unique_id": "test.gta6_impact.not_null_fct_github_release_day_test_fit_days.e82a6cf0a7",
     "status": "pass",
-    "execution_time": 0.012394428253173828
+    "execution_time": 0.012786865234375
    },
    {
     "name": "not_null_fct_github_release_day_test_observed_count",
     "unique_id": "test.gta6_impact.not_null_fct_github_release_day_test_observed_count.094d6bbb3c",
     "status": "pass",
-    "execution_time": 0.012653350830078125
+    "execution_time": 0.012643098831176758
    },
    {
     "name": "not_null_fct_github_release_day_test_pct_vs_expected",
     "unique_id": "test.gta6_impact.not_null_fct_github_release_day_test_pct_vs_expected.155d30f9d1",
     "status": "pass",
-    "execution_time": 0.012602090835571289
+    "execution_time": 0.01259613037109375
    },
    {
     "name": "not_null_fct_github_release_day_test_placebo_days",
     "unique_id": "test.gta6_impact.not_null_fct_github_release_day_test_placebo_days.9d248574ea",
     "status": "pass",
-    "execution_time": 0.012493610382080078
+    "execution_time": 0.012511014938354492
    },
    {
     "name": "not_null_fct_github_release_day_test_placebo_days_as_low",
     "unique_id": "test.gta6_impact.not_null_fct_github_release_day_test_placebo_days_as_low.b6c155dc5c",
     "status": "pass",
-    "execution_time": 0.012451648712158203
+    "execution_time": 0.012604475021362305
    },
    {
     "name": "not_null_fct_github_release_day_test_release_day",
     "unique_id": "test.gta6_impact.not_null_fct_github_release_day_test_release_day.87e46210d3",
     "status": "pass",
-    "execution_time": 0.012433052062988281
+    "execution_time": 0.012599945068359375
    },
    {
     "name": "not_null_fct_github_release_day_test_weekday_n",
     "unique_id": "test.gta6_impact.not_null_fct_github_release_day_test_weekday_n.9739d9fe1f",
     "status": "pass",
-    "execution_time": 0.012584447860717773
+    "execution_time": 0.012881278991699219
    },
    {
     "name": "unique_fct_github_release_day_test_activity",
     "unique_id": "test.gta6_impact.unique_fct_github_release_day_test_activity.4cc211a7f3",
     "status": "pass",
-    "execution_time": 0.012996435165405273
+    "execution_time": 0.012924432754516602
    },
    {
     "name": "assert_github_release_day_has_breakdown",
     "unique_id": "test.gta6_impact.assert_github_release_day_has_breakdown",
     "status": "pass",
-    "execution_time": 0.009734153747558594
+    "execution_time": 0.009916067123413086
    },
    {
     "name": "not_null_fct_github_release_day_activities_available",
     "unique_id": "test.gta6_impact.not_null_fct_github_release_day_activities_available.b88894206a",
     "status": "pass",
-    "execution_time": 0.012484550476074219
+    "execution_time": 0.013070106506347656
    },
    {
     "name": "not_null_fct_github_release_day_activities_total",
     "unique_id": "test.gta6_impact.not_null_fct_github_release_day_activities_total.65fcc20280",
     "status": "pass",
-    "execution_time": 0.01240229606628418
+    "execution_time": 0.013185977935791016
    },
    {
     "name": "not_null_fct_github_release_day_baseline_end",
     "unique_id": "test.gta6_impact.not_null_fct_github_release_day_baseline_end.3a94acfa56",
     "status": "pass",
-    "execution_time": 0.012442827224731445
+    "execution_time": 0.0135650634765625
    },
    {
     "name": "not_null_fct_github_release_day_baseline_start",
     "unique_id": "test.gta6_impact.not_null_fct_github_release_day_baseline_start.96bc9e5ca1",
     "status": "pass",
-    "execution_time": 0.012466907501220703
+    "execution_time": 0.012928009033203125
    },
    {
     "name": "not_null_fct_github_release_day_baseline_weeks",
     "unique_id": "test.gta6_impact.not_null_fct_github_release_day_baseline_weeks.dbd3f9467b",
     "status": "pass",
-    "execution_time": 0.012318849563598633
+    "execution_time": 0.013108015060424805
    },
    {
     "name": "not_null_fct_github_release_day_breakdown",
     "unique_id": "test.gta6_impact.not_null_fct_github_release_day_breakdown.8d1d703182",
     "status": "pass",
-    "execution_time": 0.012668848037719727
+    "execution_time": 0.012885332107543945
    },
    {
     "name": "not_null_fct_github_release_day_release_day",
     "unique_id": "test.gta6_impact.not_null_fct_github_release_day_release_day.133b9c8bdc",
     "status": "pass",
-    "execution_time": 0.012541532516479492
+    "execution_time": 0.012907743453979492
    },
    {
     "name": "not_null_fct_github_release_day_release_day_key",
     "unique_id": "test.gta6_impact.not_null_fct_github_release_day_release_day_key.7509a92798",
     "status": "pass",
-    "execution_time": 0.012540817260742188
+    "execution_time": 0.013227224349975586
    },
    {
     "name": "unique_fct_github_release_day_release_day_key",
     "unique_id": "test.gta6_impact.unique_fct_github_release_day_release_day_key.ec6fac3ee4",
     "status": "pass",
-    "execution_time": 0.01286768913269043
+    "execution_time": 0.014003753662109375
    }
   ],
   "counts": {
@@ -1475,9 +1475,9 @@
   "evidence": {
    "outcome": "validated",
    "invocation": {
-    "invocation_id": "5c4b278a-4bbc-4bd8-8790-6ccce0529505",
-    "generated_at": "2026-12-10T06:34:00.453446Z",
-    "started_at": "2026-12-10T06:33:54.349139Z",
+    "invocation_id": "82c24df3-e4bd-4d9b-a0cd-096adbe48509",
+    "generated_at": "2026-12-11T06:33:24.772433Z",
+    "started_at": "2026-12-11T06:33:18.236950Z",
     "dbt_version": "1.12.7",
     "command": "build",
     "target": "dev",
@@ -1489,9 +1489,9 @@
      "project": "gta6_impact",
      "target": "dev",
      "artifact_directory": "target/dex/dbt-1.12.7",
-     "invocation_id": "5c4b278a-4bbc-4bd8-8790-6ccce0529505"
+     "invocation_id": "82c24df3-e4bd-4d9b-a0cd-096adbe48509"
     },
-    "elapsed_seconds": 5.253226041793823
+    "elapsed_seconds": 5.633410930633545
    },
    "selection": {
     "requested": null,
@@ -1553,14 +1553,14 @@
      "not_null_wait_milestones_is_editorial",
      "not_null_wait_milestones_milestone_id",
      "unique_wait_milestones_milestone_id",
-     "world_productivity_carries_unpublished_years_by_imf_growth",
      "world_productivity_missing_imf_year_breaks_the_chain",
+     "world_productivity_carries_unpublished_years_by_imf_growth",
      "fct_world_productivity",
-     "world_output_missing_imf_year_breaks_the_chain",
      "world_output_carries_unpublished_years_by_imf_growth",
+     "world_output_missing_imf_year_breaks_the_chain",
      "int_world_output__yearly",
-     "github_week_on_week_null_when_either_day_is_missing",
      "github_week_on_week_pairs_the_same_weekday",
+     "github_week_on_week_null_when_either_day_is_missing",
      "fct_github_daily",
      "terms_partial_week_is_unavailable",
      "terms_start_and_number_of_weeks",
@@ -1613,14 +1613,14 @@
      "fct_world_output_daily",
      "github_surprise_fits_only_on_earlier_days",
      "fct_github_day_surprise",
-     "github_zero_baseline_leaves_change_null",
+     "github_missing_baseline_day_leaves_change_null",
      "github_release_day_not_counted_yet_is_null",
      "github_release_day_vs_the_thursday_before",
-     "github_missing_baseline_day_leaves_change_null",
+     "github_zero_baseline_leaves_change_null",
      "github_longer_baseline_is_a_median_of_same_weekdays",
      "fct_github_release_day_activities",
-     "index_is_average_with_breakdown",
      "index_unavailable_when_a_phrase_is",
+     "index_is_average_with_breakdown",
      "fct_day_off_index",
      "fct_signal_daily",
      "assert_world_output_covers_the_wait",
@@ -1669,11 +1669,11 @@
      "not_null_fct_signal_daily_study_year",
      "unique_fct_signal_daily_signal_day_key",
      "fct_wait_milestones",
-     "github_placebo_p_counts_days_as_low_as_release",
      "github_test_null_without_release_t",
+     "github_placebo_p_counts_days_as_low_as_release",
      "fct_github_release_day_test",
-     "github_headline_is_prs_opened",
      "github_headline_stands_when_another_activity_is_missing",
+     "github_headline_is_prs_opened",
      "github_headline_null_until_prs_opened_counted",
      "fct_github_release_day",
      "assert_wait_milestones_inside_wait",
@@ -1716,8 +1716,8 @@
     "unmatched": []
    },
    "digests": {
-    "manifest_sha256": "sha256:7e370feff0b32495e018e2c1949afe1c8c01b69103f20d5d572d3bf3e1a5408e",
-    "run_results_sha256": "sha256:c88b4a8e5b69f619ce0ad758ee98374d1610b179529fbcc6682ec2c9ad1a267a",
+    "manifest_sha256": "sha256:a6a93f05c3d2b69a902c6f9142fa0cd542258f26866f541113e4938f330ddf3d",
+    "run_results_sha256": "sha256:ba592b1c1736f366e137d58ab0fa14bf156274a27184e1cf3274770f8c2b9a85",
     "source_digest": "sha256:3c365e973d04ba9c275bb51732780a76a566c40796a08299078b5126e4bffc80",
     "plan_digest": null
    },
@@ -1754,7 +1754,7 @@
      "name": "dim_date",
      "resource_type": "model",
      "status": "success",
-     "execution_time": 0.09619402885437012,
+     "execution_time": 0.17980170249938965,
      "materialization": "table",
      "relation": "gta6.main.dim_date",
      "message": "OK"
@@ -1764,7 +1764,7 @@
      "name": "metricflow_time_spine",
      "resource_type": "model",
      "status": "success",
-     "execution_time": 0.026319265365600586,
+     "execution_time": 0.026363849639892578,
      "materialization": "table",
      "relation": "gta6.main.metricflow_time_spine",
      "message": "OK"
@@ -1774,7 +1774,7 @@
      "name": "stg_bluesky__daily_hits",
      "resource_type": "model",
      "status": "success",
-     "execution_time": 0.03335237503051758,
+     "execution_time": 0.03312516212463379,
      "materialization": "view",
      "relation": "gta6.main.stg_bluesky__daily_hits",
      "message": "OK"
@@ -1784,7 +1784,7 @@
      "name": "stg_economy__indicators",
      "resource_type": "model",
      "status": "success",
-     "execution_time": 0.023906230926513672,
+     "execution_time": 0.023337602615356445,
      "materialization": "view",
      "relation": "gta6.main.stg_economy__indicators",
      "message": "OK"
@@ -1794,7 +1794,7 @@
      "name": "stg_github__daily_counts",
      "resource_type": "model",
      "status": "success",
-     "execution_time": 0.023476600646972656,
+     "execution_time": 0.023595094680786133,
      "materialization": "view",
      "relation": "gta6.main.stg_github__daily_counts",
      "message": "OK"
@@ -1804,7 +1804,7 @@
      "name": "stg_hn__daily_hits",
      "resource_type": "model",
      "status": "success",
-     "execution_time": 0.023842573165893555,
+     "execution_time": 0.023905038833618164,
      "materialization": "view",
      "relation": "gta6.main.stg_hn__daily_hits",
      "message": "OK"
@@ -1814,7 +1814,7 @@
      "name": "stg_trends__weekly",
      "resource_type": "model",
      "status": "success",
-     "execution_time": 0.024503707885742188,
+     "execution_time": 0.07399559020996094,
      "materialization": "view",
      "relation": "gta6.main.stg_trends__weekly",
      "message": "OK"
@@ -1824,7 +1824,7 @@
      "name": "stg_wiki__pageviews",
      "resource_type": "model",
      "status": "success",
-     "execution_time": 0.023444414138793945,
+     "execution_time": 0.024579286575317383,
      "materialization": "view",
      "relation": "gta6.main.stg_wiki__pageviews",
      "message": "OK"
@@ -1834,7 +1834,7 @@
      "name": "wait_milestones",
      "resource_type": "seed",
      "status": "success",
-     "execution_time": 0.03979039192199707,
+     "execution_time": 0.04175114631652832,
      "materialization": "seed",
      "relation": "gta6.main.wait_milestones",
      "message": "INSERT 46"
@@ -1844,7 +1844,7 @@
      "name": "not_null_dim_date_date_day",
      "resource_type": "test",
      "status": "pass",
-     "execution_time": 0.03220963478088379,
+     "execution_time": 0.032515525817871094,
      "materialization": "test"
     },
     {
@@ -1852,7 +1852,7 @@
      "name": "not_null_dim_date_day_name",
      "resource_type": "test",
      "status": "pass",
-     "execution_time": 0.012566566467285156,
+     "execution_time": 0.013470649719238281,
      "materialization": "test"
     },
     {
@@ -1860,7 +1860,7 @@
      "name": "not_null_dim_date_days_from_release",
      "resource_type": "test",
      "status": "pass",
-     "execution_time": 0.01253819465637207,
+     "execution_time": 0.01296854019165039,
      "materialization": "test"
     },
     {
@@ -1868,7 +1868,7 @@
      "name": "not_null_dim_date_is_gta_release_day",
      "resource_type": "test",
      "status": "pass",
-     "execution_time": 0.012874364852905273,
+     "execution_time": 0.012987613677978516,
      "materialization": "test"
     },
     {
@@ -1876,7 +1876,7 @@
      "name": "not_null_dim_date_iso_day_of_week",
      "resource_type": "test",
      "status": "pass",
-     "execution_time": 0.012642621994018555,
+     "execution_time": 0.012921333312988281,
      "materialization": "test"
     },
     {
@@ -1884,7 +1884,7 @@
      "name": "not_null_dim_date_release_day",
      "resource_type": "test",
      "status": "pass",
-     "execution_time": 0.012364387512207031,
+     "execution_time": 0.012815713882446289,
      "materialization": "test"
     },
     {
@@ -1892,7 +1892,7 @@
      "name": "not_null_dim_date_study_year",
      "resource_type": "test",
      "status": "pass",
-     "execution_time": 0.013077974319458008,
+     "execution_time": 0.01307368278503418,
      "materialization": "test"
     },
     {
@@ -1900,7 +1900,7 @@
      "name": "unique_dim_date_date_day",
      "resource_type": "test",
      "status": "pass",
-     "execution_time": 0.014162778854370117,
+     "execution_time": 0.014435768127441406,
      "materialization": "test"
     },
     {
@@ -1908,7 +1908,7 @@
      "name": "not_null_metricflow_time_spine_date_day",
      "resource_type": "test",
      "status": "pass",
-     "execution_time": 0.012665033340454102,
+     "execution_time": 0.013836145401000977,
      "materialization": "test"
     },
     {
@@ -1916,7 +1916,7 @@
      "name": "unique_metricflow_time_spine_date_day",
      "resource_type": "test",
      "status": "pass",
-     "execution_time": 0.012768983840942383,
+     "execution_time": 0.013388633728027344,
      "materialization": "test"
     },
     {
@@ -1924,7 +1924,7 @@
      "name": "not_null_stg_bluesky__daily_hits_gta_filter",
      "resource_type": "test",
      "status": "pass",
-     "execution_time": 0.012573719024658203,
+     "execution_time": 0.013206958770751953,
      "materialization": "test"
     },
     {
@@ -1932,7 +1932,7 @@
      "name": "not_null_stg_bluesky__daily_hits_hit_date",
      "resource_type": "test",
      "status": "pass",
-     "execution_time": 0.012583494186401367,
+     "execution_time": 0.012830734252929688,
      "materialization": "test"
     },
     {
@@ -1940,7 +1940,7 @@
      "name": "not_null_stg_bluesky__daily_hits_is_available",
      "resource_type": "test",
      "status": "pass",
-     "execution_time": 0.012996912002563477,
+     "execution_time": 0.013272762298583984,
      "materialization": "test"
     },
     {
@@ -1948,7 +1948,7 @@
      "name": "not_null_stg_bluesky__daily_hits_seed",
      "resource_type": "test",
      "status": "pass",
-     "execution_time": 0.01278233528137207,
+     "execution_time": 0.012766838073730469,
      "materialization": "test"
     },
     {
@@ -1956,7 +1956,7 @@
      "name": "not_null_stg_economy__indicators_geo",
      "resource_type": "test",
      "status": "pass",
-     "execution_time": 0.012925386428833008,
+     "execution_time": 0.01313638687133789,
      "materialization": "test"
     },
     {
@@ -1964,7 +1964,7 @@
      "name": "not_null_stg_economy__indicators_indicator",
      "resource_type": "test",
      "status": "pass",
-     "execution_time": 0.012649774551391602,
+     "execution_time": 0.013004064559936523,
      "materialization": "test"
     },
     {
@@ -1972,7 +1972,7 @@
      "name": "not_null_stg_economy__indicators_provider",
      "resource_type": "test",
      "status": "pass",
-     "execution_time": 0.012805461883544922,
+     "execution_time": 0.013010740280151367,
      "materialization": "test"
     },
     {
@@ -1980,7 +1980,7 @@
      "name": "not_null_stg_economy__indicators_value",
      "resource_type": "test",
      "status": "pass",
-     "execution_time": 0.012537956237792969,
+     "execution_time": 0.012996435165405273,
      "materialization": "test"
     },
     {
@@ -1988,7 +1988,7 @@
      "name": "not_null_stg_economy__indicators_year",
      "resource_type": "test",
      "status": "pass",
-     "execution_time": 0.013056755065917969,
+     "execution_time": 0.013312339782714844,
      "materialization": "test"
     },
     {
@@ -1996,7 +1996,7 @@
      "name": "not_null_stg_github__daily_counts_activity",
      "resource_type": "test",
      "status": "pass",
-     "execution_time": 0.012940168380737305,
+     "execution_time": 0.013154268264770508,
      "materialization": "test"
     },
     {
@@ -2004,7 +2004,7 @@
      "name": "not_null_stg_github__daily_counts_activity_date",
      "resource_type": "test",
      "status": "pass",
-     "execution_time": 0.012740373611450195,
+     "execution_time": 0.012876033782958984,
      "materialization": "test"
     },
     {
@@ -2012,7 +2012,7 @@
      "name": "not_null_stg_github__daily_counts_endpoint",
      "resource_type": "test",
      "status": "pass",
-     "execution_time": 0.012598752975463867,
+     "execution_time": 0.012766599655151367,
      "materialization": "test"
     },
     {
@@ -2020,7 +2020,7 @@
      "name": "not_null_stg_github__daily_counts_is_available",
      "resource_type": "test",
      "status": "pass",
-     "execution_time": 0.012930870056152344,
+     "execution_time": 0.013276338577270508,
      "materialization": "test"
     },
     {
@@ -2028,7 +2028,7 @@
      "name": "not_null_stg_github__daily_counts_observed_at",
      "resource_type": "test",
      "status": "pass",
-     "execution_time": 0.012485980987548828,
+     "execution_time": 0.012931346893310547,
      "materialization": "test"
     },
     {
@@ -2036,7 +2036,7 @@
      "name": "not_null_stg_github__daily_counts_query",
      "resource_type": "test",
      "status": "pass",
-     "execution_time": 0.012899637222290039,
+     "execution_time": 0.013134956359863281,
      "materialization": "test"
     },
     {
@@ -2044,7 +2044,7 @@
      "name": "not_null_stg_hn__daily_hits_gta_filter",
      "resource_type": "test",
      "status": "pass",
-     "execution_time": 0.012796640396118164,
+     "execution_time": 0.012891530990600586,
      "materialization": "test"
     },
     {
@@ -2052,7 +2052,7 @@
      "name": "not_null_stg_hn__daily_hits_hit_date",
      "resource_type": "test",
      "status": "pass",
-     "execution_time": 0.012667179107666016,
+     "execution_time": 0.012973546981811523,
      "materialization": "test"
     },
     {
@@ -2060,7 +2060,7 @@
      "name": "not_null_stg_hn__daily_hits_is_available",
      "resource_type": "test",
      "status": "pass",
-     "execution_time": 0.012542009353637695,
+     "execution_time": 0.013744831085205078,
      "materialization": "test"
     },
     {
@@ -2068,7 +2068,7 @@
      "name": "not_null_stg_hn__daily_hits_seed",
      "resource_type": "test",
      "status": "pass",
-     "execution_time": 0.012506723403930664,
+     "execution_time": 0.013981103897094727,
      "materialization": "test"
     },
     {
@@ -2076,7 +2076,7 @@
      "name": "not_null_stg_trends__weekly_batch_id",
      "resource_type": "test",
      "status": "pass",
-     "execution_time": 0.014831066131591797,
+     "execution_time": 0.01663041114807129,
      "materialization": "test"
     },
     {
@@ -2084,7 +2084,7 @@
      "name": "not_null_stg_trends__weekly_geo",
      "resource_type": "test",
      "status": "pass",
-     "execution_time": 0.014188289642333984,
+     "execution_time": 0.01574563980102539,
      "materialization": "test"
     },
     {
@@ -2092,7 +2092,7 @@
      "name": "not_null_stg_trends__weekly_interest",
      "resource_type": "test",
      "status": "pass",
-     "execution_time": 0.013728141784667969,
+     "execution_time": 0.015255451202392578,
      "materialization": "test"
     },
     {
@@ -2100,7 +2100,7 @@
      "name": "not_null_stg_trends__weekly_is_partial",
      "resource_type": "test",
      "status": "pass",
-     "execution_time": 0.013575077056884766,
+     "execution_time": 0.014873981475830078,
      "materialization": "test"
     },
     {
@@ -2108,7 +2108,7 @@
      "name": "not_null_stg_trends__weekly_request_id",
      "resource_type": "test",
      "status": "pass",
-     "execution_time": 0.013742923736572266,
+     "execution_time": 0.016057491302490234,
      "materialization": "test"
     },
     {
@@ -2116,7 +2116,7 @@
      "name": "not_null_stg_trends__weekly_span_end",
      "resource_type": "test",
      "status": "pass",
-     "execution_time": 0.01346588134765625,
+     "execution_time": 0.015114068984985352,
      "materialization": "test"
     },
     {
@@ -2124,7 +2124,7 @@
      "name": "not_null_stg_trends__weekly_span_start",
      "resource_type": "test",
      "status": "pass",
-     "execution_time": 0.013889312744140625,
+     "execution_time": 0.015281915664672852,
      "materialization": "test"
     },
     {
@@ -2132,7 +2132,7 @@
      "name": "not_null_stg_trends__weekly_term",
      "resource_type": "test",
      "status": "pass",
-     "execution_time": 0.013843297958374023,
+     "execution_time": 0.015759706497192383,
      "materialization": "test"
     },
     {
@@ -2140,7 +2140,7 @@
      "name": "not_null_stg_trends__weekly_week_start",
      "resource_type": "test",
      "status": "pass",
-     "execution_time": 0.013401031494140625,
+     "execution_time": 0.015567302703857422,
      "materialization": "test"
     },
     {
@@ -2148,7 +2148,7 @@
      "name": "not_null_stg_wiki__pageviews_article",
      "resource_type": "test",
      "status": "pass",
-     "execution_time": 0.013022184371948242,
+     "execution_time": 0.015568733215332031,
      "materialization": "test"
     },
     {
@@ -2156,7 +2156,7 @@
      "name": "not_null_stg_wiki__pageviews_view_date",
      "resource_type": "test",
      "status": "pass",
-     "execution_time": 0.01299905776977539,
+     "execution_time": 0.014617681503295898,
      "materialization": "test"
     },
     {
@@ -2164,7 +2164,7 @@
      "name": "not_null_stg_wiki__pageviews_views",
      "resource_type": "test",
      "status": "pass",
-     "execution_time": 0.012565851211547852,
+     "execution_time": 0.013785362243652344,
      "materialization": "test"
     },
     {
@@ -2172,7 +2172,7 @@
      "name": "accepted_values_wait_milestones_category__ai__computing__culture__health__humanity__physics__planet__release__rockstar__space",
      "resource_type": "test",
      "status": "pass",
-     "execution_time": 0.03722214698791504,
+     "execution_time": 0.03909754753112793,
      "materialization": "test"
     },
     {
@@ -2180,7 +2180,7 @@
      "name": "accepted_values_wait_milestones_date_precision__day__month",
      "resource_type": "test",
      "status": "pass",
-     "execution_time": 0.017288923263549805,
+     "execution_time": 0.017914772033691406,
      "materialization": "test"
     },
     {
@@ -2188,7 +2188,7 @@
      "name": "accepted_values_wait_milestones_tier__anchor__hero__long",
      "resource_type": "test",
      "status": "pass",
-     "execution_time": 0.018988370895385742,
+     "execution_time": 0.01996612548828125,
      "materialization": "test"
     },
     {
@@ -2196,7 +2196,7 @@
      "name": "not_null_wait_milestones_event_date",
      "resource_type": "test",
      "status": "pass",
-     "execution_time": 0.012360572814941406,
+     "execution_time": 0.012736320495605469,
      "materialization": "test"
     },
     {
@@ -2204,7 +2204,7 @@
      "name": "not_null_wait_milestones_is_editorial",
      "resource_type": "test",
      "status": "pass",
-     "execution_time": 0.01227712631225586,
+     "execution_time": 0.012466907501220703,
      "materialization": "test"
     },
     {
@@ -2212,7 +2212,7 @@
      "name": "not_null_wait_milestones_milestone_id",
      "resource_type": "test",
      "status": "pass",
-     "execution_time": 0.012715578079223633,
+     "execution_time": 0.012785673141479492,
      "materialization": "test"
     },
     {
@@ -2220,77 +2220,77 @@
      "name": "unique_wait_milestones_milestone_id",
      "resource_type": "test",
      "status": "pass",
-     "execution_time": 0.012785911560058594,
+     "execution_time": 0.013040304183959961,
      "materialization": "test"
-    },
-    {
-     "unique_id": "unit_test.gta6_impact.fct_world_productivity.world_productivity_carries_unpublished_years_by_imf_growth",
-     "name": "world_productivity_carries_unpublished_years_by_imf_growth",
-     "resource_type": "unit_test",
-     "status": "pass",
-     "execution_time": 0.2106175422668457
     },
     {
      "unique_id": "unit_test.gta6_impact.fct_world_productivity.world_productivity_missing_imf_year_breaks_the_chain",
      "name": "world_productivity_missing_imf_year_breaks_the_chain",
      "resource_type": "unit_test",
      "status": "pass",
-     "execution_time": 0.1573021411895752
+     "execution_time": 0.20620965957641602
+    },
+    {
+     "unique_id": "unit_test.gta6_impact.fct_world_productivity.world_productivity_carries_unpublished_years_by_imf_growth",
+     "name": "world_productivity_carries_unpublished_years_by_imf_growth",
+     "resource_type": "unit_test",
+     "status": "pass",
+     "execution_time": 0.16694045066833496
     },
     {
      "unique_id": "model.gta6_impact.fct_world_productivity",
      "name": "fct_world_productivity",
      "resource_type": "model",
      "status": "success",
-     "execution_time": 0.03498435020446777,
+     "execution_time": 0.03798532485961914,
      "materialization": "table",
      "relation": "gta6.main.fct_world_productivity",
      "message": "OK"
-    },
-    {
-     "unique_id": "unit_test.gta6_impact.int_world_output__yearly.world_output_missing_imf_year_breaks_the_chain",
-     "name": "world_output_missing_imf_year_breaks_the_chain",
-     "resource_type": "unit_test",
-     "status": "pass",
-     "execution_time": 0.11260342597961426
     },
     {
      "unique_id": "unit_test.gta6_impact.int_world_output__yearly.world_output_carries_unpublished_years_by_imf_growth",
      "name": "world_output_carries_unpublished_years_by_imf_growth",
      "resource_type": "unit_test",
      "status": "pass",
-     "execution_time": 0.1145782470703125
+     "execution_time": 0.11619973182678223
+    },
+    {
+     "unique_id": "unit_test.gta6_impact.int_world_output__yearly.world_output_missing_imf_year_breaks_the_chain",
+     "name": "world_output_missing_imf_year_breaks_the_chain",
+     "resource_type": "unit_test",
+     "status": "pass",
+     "execution_time": 0.1123502254486084
     },
     {
      "unique_id": "model.gta6_impact.int_world_output__yearly",
      "name": "int_world_output__yearly",
      "resource_type": "model",
      "status": "success",
-     "execution_time": 0.02685546875,
+     "execution_time": 0.02790665626525879,
      "materialization": "view",
      "relation": "gta6.main.int_world_output__yearly",
      "message": "OK"
-    },
-    {
-     "unique_id": "unit_test.gta6_impact.fct_github_daily.github_week_on_week_null_when_either_day_is_missing",
-     "name": "github_week_on_week_null_when_either_day_is_missing",
-     "resource_type": "unit_test",
-     "status": "pass",
-     "execution_time": 0.071014404296875
     },
     {
      "unique_id": "unit_test.gta6_impact.fct_github_daily.github_week_on_week_pairs_the_same_weekday",
      "name": "github_week_on_week_pairs_the_same_weekday",
      "resource_type": "unit_test",
      "status": "pass",
-     "execution_time": 0.058869123458862305
+     "execution_time": 0.06101679801940918
+    },
+    {
+     "unique_id": "unit_test.gta6_impact.fct_github_daily.github_week_on_week_null_when_either_day_is_missing",
+     "name": "github_week_on_week_null_when_either_day_is_missing",
+     "resource_type": "unit_test",
+     "status": "pass",
+     "execution_time": 0.07291769981384277
     },
     {
      "unique_id": "model.gta6_impact.fct_github_daily",
      "name": "fct_github_daily",
      "resource_type": "model",
      "status": "success",
-     "execution_time": 0.03179025650024414,
+     "execution_time": 0.031845808029174805,
      "materialization": "table",
      "relation": "gta6.main.fct_github_daily",
      "message": "OK"
@@ -2300,28 +2300,28 @@
      "name": "terms_partial_week_is_unavailable",
      "resource_type": "unit_test",
      "status": "pass",
-     "execution_time": 0.06865167617797852
+     "execution_time": 0.0694425106048584
     },
     {
      "unique_id": "unit_test.gta6_impact.fct_day_off_index_terms.terms_start_and_number_of_weeks",
      "name": "terms_start_and_number_of_weeks",
      "resource_type": "unit_test",
      "status": "pass",
-     "execution_time": 0.0796043872833252
+     "execution_time": 0.07993268966674805
     },
     {
      "unique_id": "unit_test.gta6_impact.fct_day_off_index_terms.terms_start_and_end_week",
      "name": "terms_start_and_end_week",
      "resource_type": "unit_test",
      "status": "pass",
-     "execution_time": 0.07913041114807129
+     "execution_time": 0.08034944534301758
     },
     {
      "unique_id": "model.gta6_impact.fct_day_off_index_terms",
      "name": "fct_day_off_index_terms",
      "resource_type": "model",
      "status": "success",
-     "execution_time": 0.03471875190734863,
+     "execution_time": 0.03585958480834961,
      "materialization": "table",
      "relation": "gta6.main.fct_day_off_index_terms",
      "message": "OK"
@@ -2331,7 +2331,7 @@
      "name": "int_signals__daily",
      "resource_type": "model",
      "status": "success",
-     "execution_time": 0.025316715240478516,
+     "execution_time": 0.02634882926940918,
      "materialization": "view",
      "relation": "gta6.main.int_signals__daily",
      "message": "OK"
@@ -2341,7 +2341,7 @@
      "name": "assert_world_productivity_has_gta_v_year",
      "resource_type": "test",
      "status": "pass",
-     "execution_time": 0.011323213577270508,
+     "execution_time": 0.011870861053466797,
      "materialization": "test"
     },
     {
@@ -2349,7 +2349,7 @@
      "name": "not_null_fct_world_productivity_data_year",
      "resource_type": "test",
      "status": "pass",
-     "execution_time": 0.013720512390136719,
+     "execution_time": 0.014937877655029297,
      "materialization": "test"
     },
     {
@@ -2357,7 +2357,7 @@
      "name": "not_null_fct_world_productivity_is_estimate",
      "resource_type": "test",
      "status": "pass",
-     "execution_time": 0.013329505920410156,
+     "execution_time": 0.012929439544677734,
      "materialization": "test"
     },
     {
@@ -2365,7 +2365,7 @@
      "name": "not_null_fct_world_productivity_measure",
      "resource_type": "test",
      "status": "pass",
-     "execution_time": 0.012719869613647461,
+     "execution_time": 0.012869596481323242,
      "materialization": "test"
     },
     {
@@ -2373,7 +2373,7 @@
      "name": "not_null_fct_world_productivity_source_indicator",
      "resource_type": "test",
      "status": "pass",
-     "execution_time": 0.012576580047607422,
+     "execution_time": 0.012991666793823242,
      "materialization": "test"
     },
     {
@@ -2381,7 +2381,7 @@
      "name": "not_null_fct_world_productivity_unit",
      "resource_type": "test",
      "status": "pass",
-     "execution_time": 0.01253652572631836,
+     "execution_time": 0.013010978698730469,
      "materialization": "test"
     },
     {
@@ -2389,7 +2389,7 @@
      "name": "not_null_fct_world_productivity_world_productivity_key",
      "resource_type": "test",
      "status": "pass",
-     "execution_time": 0.01275014877319336,
+     "execution_time": 0.01276707649230957,
      "materialization": "test"
     },
     {
@@ -2397,7 +2397,7 @@
      "name": "not_null_fct_world_productivity_year_start",
      "resource_type": "test",
      "status": "pass",
-     "execution_time": 0.012959718704223633,
+     "execution_time": 0.01307535171508789,
      "materialization": "test"
     },
     {
@@ -2405,7 +2405,7 @@
      "name": "unique_fct_world_productivity_world_productivity_key",
      "resource_type": "test",
      "status": "pass",
-     "execution_time": 0.013002634048461914,
+     "execution_time": 0.013063192367553711,
      "materialization": "test"
     },
     {
@@ -2413,7 +2413,7 @@
      "name": "not_null_int_world_output__yearly_data_year",
      "resource_type": "test",
      "status": "pass",
-     "execution_time": 0.015745878219604492,
+     "execution_time": 0.016025543212890625,
      "materialization": "test"
     },
     {
@@ -2421,7 +2421,7 @@
      "name": "not_null_int_world_output__yearly_days_in_year",
      "resource_type": "test",
      "status": "pass",
-     "execution_time": 0.015948772430419922,
+     "execution_time": 0.015752315521240234,
      "materialization": "test"
     },
     {
@@ -2429,7 +2429,7 @@
      "name": "not_null_int_world_output__yearly_is_estimate",
      "resource_type": "test",
      "status": "pass",
-     "execution_time": 0.015850543975830078,
+     "execution_time": 0.016036510467529297,
      "materialization": "test"
     },
     {
@@ -2437,7 +2437,7 @@
      "name": "not_null_int_world_output__yearly_source_indicator",
      "resource_type": "test",
      "status": "pass",
-     "execution_time": 0.013672590255737305,
+     "execution_time": 0.01381993293762207,
      "materialization": "test"
     },
     {
@@ -2445,7 +2445,7 @@
      "name": "unique_int_world_output__yearly_data_year",
      "resource_type": "test",
      "status": "pass",
-     "execution_time": 0.016034603118896484,
+     "execution_time": 0.01634073257446289,
      "materialization": "test"
     },
     {
@@ -2453,7 +2453,7 @@
      "name": "not_null_fct_github_daily_activity",
      "resource_type": "test",
      "status": "pass",
-     "execution_time": 0.012587308883666992,
+     "execution_time": 0.012778759002685547,
      "materialization": "test"
     },
     {
@@ -2461,7 +2461,7 @@
      "name": "not_null_fct_github_daily_activity_date",
      "resource_type": "test",
      "status": "pass",
-     "execution_time": 0.012598991394042969,
+     "execution_time": 0.012717008590698242,
      "materialization": "test"
     },
     {
@@ -2469,7 +2469,7 @@
      "name": "not_null_fct_github_daily_activity_label",
      "resource_type": "test",
      "status": "pass",
-     "execution_time": 0.012598037719726562,
+     "execution_time": 0.014124393463134766,
      "materialization": "test"
     },
     {
@@ -2477,7 +2477,7 @@
      "name": "not_null_fct_github_daily_days_from_release",
      "resource_type": "test",
      "status": "pass",
-     "execution_time": 0.01263117790222168,
+     "execution_time": 0.01343083381652832,
      "materialization": "test"
     },
     {
@@ -2485,7 +2485,7 @@
      "name": "not_null_fct_github_daily_github_day_key",
      "resource_type": "test",
      "status": "pass",
-     "execution_time": 0.012725353240966797,
+     "execution_time": 0.01343083381652832,
      "materialization": "test"
     },
     {
@@ -2493,7 +2493,7 @@
      "name": "not_null_fct_github_daily_is_available",
      "resource_type": "test",
      "status": "pass",
-     "execution_time": 0.01291513442993164,
+     "execution_time": 0.013547897338867188,
      "materialization": "test"
     },
     {
@@ -2501,7 +2501,7 @@
      "name": "not_null_fct_github_daily_is_release_day",
      "resource_type": "test",
      "status": "pass",
-     "execution_time": 0.013362884521484375,
+     "execution_time": 0.013170003890991211,
      "materialization": "test"
     },
     {
@@ -2509,7 +2509,7 @@
      "name": "not_null_fct_github_daily_observed_at",
      "resource_type": "test",
      "status": "pass",
-     "execution_time": 0.012532949447631836,
+     "execution_time": 0.013030767440795898,
      "materialization": "test"
     },
     {
@@ -2517,7 +2517,7 @@
      "name": "not_null_fct_github_daily_weekday_name",
      "resource_type": "test",
      "status": "pass",
-     "execution_time": 0.012741565704345703,
+     "execution_time": 0.013289451599121094,
      "materialization": "test"
     },
     {
@@ -2525,7 +2525,7 @@
      "name": "not_null_fct_day_off_index_terms_batch_id",
      "resource_type": "test",
      "status": "pass",
-     "execution_time": 0.012552499771118164,
+     "execution_time": 0.013691425323486328,
      "materialization": "test"
     },
     {
@@ -2533,7 +2533,7 @@
      "name": "not_null_fct_day_off_index_terms_current_end_week",
      "resource_type": "test",
      "status": "pass",
-     "execution_time": 0.012570619583129883,
+     "execution_time": 0.013433218002319336,
      "materialization": "test"
     },
     {
@@ -2541,7 +2541,7 @@
      "name": "not_null_fct_day_off_index_terms_current_start_week",
      "resource_type": "test",
      "status": "pass",
-     "execution_time": 0.012852191925048828,
+     "execution_time": 0.01386117935180664,
      "materialization": "test"
     },
     {
@@ -2549,7 +2549,7 @@
      "name": "not_null_fct_day_off_index_terms_current_weeks_found",
      "resource_type": "test",
      "status": "pass",
-     "execution_time": 0.012685775756835938,
+     "execution_time": 0.013174295425415039,
      "materialization": "test"
     },
     {
@@ -2557,7 +2557,7 @@
      "name": "not_null_fct_day_off_index_terms_geo",
      "resource_type": "test",
      "status": "pass",
-     "execution_time": 0.01254415512084961,
+     "execution_time": 0.013048887252807617,
      "materialization": "test"
     },
     {
@@ -2565,7 +2565,7 @@
      "name": "not_null_fct_day_off_index_terms_prior_end_week",
      "resource_type": "test",
      "status": "pass",
-     "execution_time": 0.012628555297851562,
+     "execution_time": 0.01295161247253418,
      "materialization": "test"
     },
     {
@@ -2573,7 +2573,7 @@
      "name": "not_null_fct_day_off_index_terms_prior_start_week",
      "resource_type": "test",
      "status": "pass",
-     "execution_time": 0.012645959854125977,
+     "execution_time": 0.012871026992797852,
      "materialization": "test"
     },
     {
@@ -2581,7 +2581,7 @@
      "name": "not_null_fct_day_off_index_terms_prior_weeks_found",
      "resource_type": "test",
      "status": "pass",
-     "execution_time": 0.014049291610717773,
+     "execution_time": 0.012925148010253906,
      "materialization": "test"
     },
     {
@@ -2589,7 +2589,7 @@
      "name": "not_null_fct_day_off_index_terms_span_end",
      "resource_type": "test",
      "status": "pass",
-     "execution_time": 0.015457868576049805,
+     "execution_time": 0.012973546981811523,
      "materialization": "test"
     },
     {
@@ -2597,7 +2597,7 @@
      "name": "not_null_fct_day_off_index_terms_span_start",
      "resource_type": "test",
      "status": "pass",
-     "execution_time": 0.012718915939331055,
+     "execution_time": 0.012706279754638672,
      "materialization": "test"
     },
     {
@@ -2605,7 +2605,7 @@
      "name": "not_null_fct_day_off_index_terms_term",
      "resource_type": "test",
      "status": "pass",
-     "execution_time": 0.012628316879272461,
+     "execution_time": 0.013056278228759766,
      "materialization": "test"
     },
     {
@@ -2613,7 +2613,7 @@
      "name": "not_null_fct_day_off_index_terms_weeks",
      "resource_type": "test",
      "status": "pass",
-     "execution_time": 0.012674093246459961,
+     "execution_time": 0.013191461563110352,
      "materialization": "test"
     },
     {
@@ -2621,7 +2621,7 @@
      "name": "unique_fct_day_off_index_terms_term",
      "resource_type": "test",
      "status": "pass",
-     "execution_time": 0.012673139572143555,
+     "execution_time": 0.013476133346557617,
      "materialization": "test"
     },
     {
@@ -2629,7 +2629,7 @@
      "name": "assert_int_signals_grain",
      "resource_type": "test",
      "status": "pass",
-     "execution_time": 0.012135505676269531,
+     "execution_time": 0.012605428695678711,
      "materialization": "test"
     },
     {
@@ -2637,7 +2637,7 @@
      "name": "not_null_int_signals__daily_geo",
      "resource_type": "test",
      "status": "pass",
-     "execution_time": 0.0132293701171875,
+     "execution_time": 0.014405250549316406,
      "materialization": "test"
     },
     {
@@ -2645,7 +2645,7 @@
      "name": "not_null_int_signals__daily_is_available",
      "resource_type": "test",
      "status": "pass",
-     "execution_time": 0.014119386672973633,
+     "execution_time": 0.015478849411010742,
      "materialization": "test"
     },
     {
@@ -2653,7 +2653,7 @@
      "name": "not_null_int_signals__daily_signal",
      "resource_type": "test",
      "status": "pass",
-     "execution_time": 0.013714075088500977,
+     "execution_time": 0.015155553817749023,
      "materialization": "test"
     },
     {
@@ -2661,7 +2661,7 @@
      "name": "not_null_int_signals__daily_signal_date",
      "resource_type": "test",
      "status": "pass",
-     "execution_time": 0.013433694839477539,
+     "execution_time": 0.015442848205566406,
      "materialization": "test"
     },
     {
@@ -2669,7 +2669,7 @@
      "name": "not_null_int_signals__daily_signal_family",
      "resource_type": "test",
      "status": "pass",
-     "execution_time": 0.01343226432800293,
+     "execution_time": 0.014929771423339844,
      "materialization": "test"
     },
     {
@@ -2677,7 +2677,7 @@
      "name": "not_null_int_signals__daily_source",
      "resource_type": "test",
      "status": "pass",
-     "execution_time": 0.013322114944458008,
+     "execution_time": 0.014087677001953125,
      "materialization": "test"
     },
     {
@@ -2685,7 +2685,7 @@
      "name": "fct_world_output_daily",
      "resource_type": "model",
      "status": "success",
-     "execution_time": 0.03653526306152344,
+     "execution_time": 0.03844022750854492,
      "materialization": "table",
      "relation": "gta6.main.fct_world_output_daily",
      "message": "OK"
@@ -2695,83 +2695,83 @@
      "name": "github_surprise_fits_only_on_earlier_days",
      "resource_type": "unit_test",
      "status": "pass",
-     "execution_time": 0.09990477561950684
+     "execution_time": 0.10081362724304199
     },
     {
      "unique_id": "model.gta6_impact.fct_github_day_surprise",
      "name": "fct_github_day_surprise",
      "resource_type": "model",
      "status": "success",
-     "execution_time": 0.03688645362854004,
+     "execution_time": 0.03764820098876953,
      "materialization": "table",
      "relation": "gta6.main.fct_github_day_surprise",
      "message": "OK"
-    },
-    {
-     "unique_id": "unit_test.gta6_impact.fct_github_release_day_activities.github_zero_baseline_leaves_change_null",
-     "name": "github_zero_baseline_leaves_change_null",
-     "resource_type": "unit_test",
-     "status": "pass",
-     "execution_time": 0.04992485046386719
-    },
-    {
-     "unique_id": "unit_test.gta6_impact.fct_github_release_day_activities.github_release_day_not_counted_yet_is_null",
-     "name": "github_release_day_not_counted_yet_is_null",
-     "resource_type": "unit_test",
-     "status": "pass",
-     "execution_time": 0.051087379455566406
-    },
-    {
-     "unique_id": "unit_test.gta6_impact.fct_github_release_day_activities.github_release_day_vs_the_thursday_before",
-     "name": "github_release_day_vs_the_thursday_before",
-     "resource_type": "unit_test",
-     "status": "pass",
-     "execution_time": 0.06300759315490723
     },
     {
      "unique_id": "unit_test.gta6_impact.fct_github_release_day_activities.github_missing_baseline_day_leaves_change_null",
      "name": "github_missing_baseline_day_leaves_change_null",
      "resource_type": "unit_test",
      "status": "pass",
-     "execution_time": 0.052298545837402344
+     "execution_time": 0.054274797439575195
+    },
+    {
+     "unique_id": "unit_test.gta6_impact.fct_github_release_day_activities.github_release_day_not_counted_yet_is_null",
+     "name": "github_release_day_not_counted_yet_is_null",
+     "resource_type": "unit_test",
+     "status": "pass",
+     "execution_time": 0.05270242691040039
+    },
+    {
+     "unique_id": "unit_test.gta6_impact.fct_github_release_day_activities.github_release_day_vs_the_thursday_before",
+     "name": "github_release_day_vs_the_thursday_before",
+     "resource_type": "unit_test",
+     "status": "pass",
+     "execution_time": 0.06626272201538086
+    },
+    {
+     "unique_id": "unit_test.gta6_impact.fct_github_release_day_activities.github_zero_baseline_leaves_change_null",
+     "name": "github_zero_baseline_leaves_change_null",
+     "resource_type": "unit_test",
+     "status": "pass",
+     "execution_time": 0.05048561096191406
     },
     {
      "unique_id": "unit_test.gta6_impact.fct_github_release_day_activities.github_longer_baseline_is_a_median_of_same_weekdays",
      "name": "github_longer_baseline_is_a_median_of_same_weekdays",
      "resource_type": "unit_test",
      "status": "pass",
-     "execution_time": 0.0635383129119873
+     "execution_time": 0.06507182121276855
     },
     {
      "unique_id": "model.gta6_impact.fct_github_release_day_activities",
      "name": "fct_github_release_day_activities",
      "resource_type": "model",
      "status": "success",
-     "execution_time": 0.031014680862426758,
+     "execution_time": 0.03130674362182617,
      "materialization": "table",
      "relation": "gta6.main.fct_github_release_day_activities",
      "message": "OK"
-    },
-    {
-     "unique_id": "unit_test.gta6_impact.fct_day_off_index.index_is_average_with_breakdown",
-     "name": "index_is_average_with_breakdown",
-     "resource_type": "unit_test",
-     "status": "pass",
-     "execution_time": 0.048644065856933594
     },
     {
      "unique_id": "unit_test.gta6_impact.fct_day_off_index.index_unavailable_when_a_phrase_is",
      "name": "index_unavailable_when_a_phrase_is",
      "resource_type": "unit_test",
      "status": "pass",
-     "execution_time": 0.04655265808105469
+     "execution_time": 0.04873251914978027
+    },
+    {
+     "unique_id": "unit_test.gta6_impact.fct_day_off_index.index_is_average_with_breakdown",
+     "name": "index_is_average_with_breakdown",
+     "resource_type": "unit_test",
+     "status": "pass",
+     "execution_time": 0.04816865921020508
     },
     {
      "unique_id": "model.gta6_impact.fct_day_off_index",
      "name": "fct_day_off_index",
      "resource_type": "model",
      "status": "success",
-     "execution_time": 0.03335857391357422,
+     "execution_time": 0.04302859306335449,
      "materialization": "table",
      "relation": "gta6.main.fct_day_off_index",
      "message": "OK"
@@ -2781,7 +2781,7 @@
      "name": "fct_signal_daily",
      "resource_type": "model",
      "status": "success",
-     "execution_time": 0.032234907150268555,
+     "execution_time": 0.033492326736450195,
      "materialization": "table",
      "relation": "gta6.main.fct_signal_daily",
      "message": "OK"
@@ -2791,7 +2791,7 @@
      "name": "assert_world_output_covers_the_wait",
      "resource_type": "test",
      "status": "pass",
-     "execution_time": 0.0110626220703125,
+     "execution_time": 0.01140904426574707,
      "materialization": "test"
     },
     {
@@ -2799,7 +2799,7 @@
      "name": "assert_world_output_running_total",
      "resource_type": "test",
      "status": "pass",
-     "execution_time": 0.011382579803466797,
+     "execution_time": 0.012072324752807617,
      "materialization": "test"
     },
     {
@@ -2807,7 +2807,7 @@
      "name": "not_null_fct_world_output_daily_data_year",
      "resource_type": "test",
      "status": "pass",
-     "execution_time": 0.012577533721923828,
+     "execution_time": 0.013234853744506836,
      "materialization": "test"
     },
     {
@@ -2815,7 +2815,7 @@
      "name": "not_null_fct_world_output_daily_days_since_gta_v",
      "resource_type": "test",
      "status": "pass",
-     "execution_time": 0.012456655502319336,
+     "execution_time": 0.012880802154541016,
      "materialization": "test"
     },
     {
@@ -2823,7 +2823,7 @@
      "name": "not_null_fct_world_output_daily_days_to_gta_6",
      "resource_type": "test",
      "status": "pass",
-     "execution_time": 0.012522697448730469,
+     "execution_time": 0.01300358772277832,
      "materialization": "test"
     },
     {
@@ -2831,7 +2831,7 @@
      "name": "not_null_fct_world_output_daily_output_day",
      "resource_type": "test",
      "status": "pass",
-     "execution_time": 0.012981653213500977,
+     "execution_time": 0.014093637466430664,
      "materialization": "test"
     },
     {
@@ -2839,7 +2839,7 @@
      "name": "unique_fct_world_output_daily_output_day",
      "resource_type": "test",
      "status": "pass",
-     "execution_time": 0.07133150100708008,
+     "execution_time": 0.013732433319091797,
      "materialization": "test"
     },
     {
@@ -2847,7 +2847,7 @@
      "name": "not_null_fct_github_day_surprise_activity",
      "resource_type": "test",
      "status": "pass",
-     "execution_time": 0.01269388198852539,
+     "execution_time": 0.013230562210083008,
      "materialization": "test"
     },
     {
@@ -2855,7 +2855,7 @@
      "name": "not_null_fct_github_day_surprise_candidate_date",
      "resource_type": "test",
      "status": "pass",
-     "execution_time": 0.01229238510131836,
+     "execution_time": 0.013390779495239258,
      "materialization": "test"
     },
     {
@@ -2863,7 +2863,7 @@
      "name": "not_null_fct_github_day_surprise_df",
      "resource_type": "test",
      "status": "pass",
-     "execution_time": 0.012383222579956055,
+     "execution_time": 0.013471603393554688,
      "materialization": "test"
     },
     {
@@ -2871,7 +2871,7 @@
      "name": "not_null_fct_github_day_surprise_fit_days",
      "resource_type": "test",
      "status": "pass",
-     "execution_time": 0.012335777282714844,
+     "execution_time": 0.01371908187866211,
      "materialization": "test"
     },
     {
@@ -2879,7 +2879,7 @@
      "name": "not_null_fct_github_day_surprise_github_surprise_key",
      "resource_type": "test",
      "status": "pass",
-     "execution_time": 0.012386322021484375,
+     "execution_time": 0.013597965240478516,
      "materialization": "test"
     },
     {
@@ -2887,7 +2887,7 @@
      "name": "not_null_fct_github_day_surprise_is_release_day",
      "resource_type": "test",
      "status": "pass",
-     "execution_time": 0.012645721435546875,
+     "execution_time": 0.01370096206665039,
      "materialization": "test"
     },
     {
@@ -2895,7 +2895,7 @@
      "name": "not_null_fct_github_day_surprise_observed_count",
      "resource_type": "test",
      "status": "pass",
-     "execution_time": 0.012547731399536133,
+     "execution_time": 0.013350248336791992,
      "materialization": "test"
     },
     {
@@ -2903,7 +2903,7 @@
      "name": "not_null_fct_github_release_day_activities_activity",
      "resource_type": "test",
      "status": "pass",
-     "execution_time": 0.01253199577331543,
+     "execution_time": 0.013815879821777344,
      "materialization": "test"
     },
     {
@@ -2911,7 +2911,7 @@
      "name": "not_null_fct_github_release_day_activities_activity_label",
      "resource_type": "test",
      "status": "pass",
-     "execution_time": 0.012367486953735352,
+     "execution_time": 0.013675212860107422,
      "materialization": "test"
     },
     {
@@ -2919,7 +2919,7 @@
      "name": "not_null_fct_github_release_day_activities_baseline_days_found",
      "resource_type": "test",
      "status": "pass",
-     "execution_time": 0.012380123138427734,
+     "execution_time": 0.013579130172729492,
      "materialization": "test"
     },
     {
@@ -2927,7 +2927,7 @@
      "name": "not_null_fct_github_release_day_activities_baseline_end",
      "resource_type": "test",
      "status": "pass",
-     "execution_time": 0.012471914291381836,
+     "execution_time": 0.013738870620727539,
      "materialization": "test"
     },
     {
@@ -2935,7 +2935,7 @@
      "name": "not_null_fct_github_release_day_activities_baseline_start",
      "resource_type": "test",
      "status": "pass",
-     "execution_time": 0.012593746185302734,
+     "execution_time": 0.013554096221923828,
      "materialization": "test"
     },
     {
@@ -2943,7 +2943,7 @@
      "name": "not_null_fct_github_release_day_activities_baseline_weeks",
      "resource_type": "test",
      "status": "pass",
-     "execution_time": 0.012478351593017578,
+     "execution_time": 0.013882637023925781,
      "materialization": "test"
     },
     {
@@ -2951,7 +2951,7 @@
      "name": "not_null_fct_github_release_day_activities_release_day",
      "resource_type": "test",
      "status": "pass",
-     "execution_time": 0.012369871139526367,
+     "execution_time": 0.01369476318359375,
      "materialization": "test"
     },
     {
@@ -2959,7 +2959,7 @@
      "name": "unique_fct_github_release_day_activities_activity",
      "resource_type": "test",
      "status": "pass",
-     "execution_time": 0.013551712036132812,
+     "execution_time": 0.013781309127807617,
      "materialization": "test"
     },
     {
@@ -2967,7 +2967,7 @@
      "name": "assert_day_off_index_has_breakdown",
      "resource_type": "test",
      "status": "pass",
-     "execution_time": 0.010027647018432617,
+     "execution_time": 0.010644674301147461,
      "materialization": "test"
     },
     {
@@ -2975,7 +2975,7 @@
      "name": "not_null_fct_day_off_index_batch_id",
      "resource_type": "test",
      "status": "pass",
-     "execution_time": 0.012214899063110352,
+     "execution_time": 0.013315439224243164,
      "materialization": "test"
     },
     {
@@ -2983,7 +2983,7 @@
      "name": "not_null_fct_day_off_index_breakdown",
      "resource_type": "test",
      "status": "pass",
-     "execution_time": 0.012331962585449219,
+     "execution_time": 0.01385498046875,
      "materialization": "test"
     },
     {
@@ -2991,7 +2991,7 @@
      "name": "not_null_fct_day_off_index_current_end_week",
      "resource_type": "test",
      "status": "pass",
-     "execution_time": 0.012607097625732422,
+     "execution_time": 0.013679027557373047,
      "materialization": "test"
     },
     {
@@ -2999,7 +2999,7 @@
      "name": "not_null_fct_day_off_index_current_start_week",
      "resource_type": "test",
      "status": "pass",
-     "execution_time": 0.012392044067382812,
+     "execution_time": 0.01327657699584961,
      "materialization": "test"
     },
     {
@@ -3007,7 +3007,7 @@
      "name": "not_null_fct_day_off_index_index_window",
      "resource_type": "test",
      "status": "pass",
-     "execution_time": 0.012293338775634766,
+     "execution_time": 0.012921333312988281,
      "materialization": "test"
     },
     {
@@ -3015,7 +3015,7 @@
      "name": "not_null_fct_day_off_index_phrase_count",
      "resource_type": "test",
      "status": "pass",
-     "execution_time": 0.012262105941772461,
+     "execution_time": 0.012823820114135742,
      "materialization": "test"
     },
     {
@@ -3023,7 +3023,7 @@
      "name": "not_null_fct_day_off_index_phrases_available",
      "resource_type": "test",
      "status": "pass",
-     "execution_time": 0.012425899505615234,
+     "execution_time": 0.012760639190673828,
      "materialization": "test"
     },
     {
@@ -3031,7 +3031,7 @@
      "name": "not_null_fct_day_off_index_prior_end_week",
      "resource_type": "test",
      "status": "pass",
-     "execution_time": 0.012299776077270508,
+     "execution_time": 0.013023614883422852,
      "materialization": "test"
     },
     {
@@ -3039,7 +3039,7 @@
      "name": "not_null_fct_day_off_index_prior_start_week",
      "resource_type": "test",
      "status": "pass",
-     "execution_time": 0.012755393981933594,
+     "execution_time": 0.013058185577392578,
      "materialization": "test"
     },
     {
@@ -3047,7 +3047,7 @@
      "name": "not_null_fct_day_off_index_weeks",
      "resource_type": "test",
      "status": "pass",
-     "execution_time": 0.01228022575378418,
+     "execution_time": 0.01315450668334961,
      "materialization": "test"
     },
     {
@@ -3055,7 +3055,7 @@
      "name": "unique_fct_day_off_index_index_window",
      "resource_type": "test",
      "status": "pass",
-     "execution_time": 0.012842416763305664,
+     "execution_time": 0.013643980026245117,
      "materialization": "test"
     },
     {
@@ -3063,7 +3063,7 @@
      "name": "not_null_fct_signal_daily_days_from_release",
      "resource_type": "test",
      "status": "pass",
-     "execution_time": 0.012427091598510742,
+     "execution_time": 0.013994216918945312,
      "materialization": "test"
     },
     {
@@ -3071,7 +3071,7 @@
      "name": "not_null_fct_signal_daily_geo",
      "resource_type": "test",
      "status": "pass",
-     "execution_time": 0.012352705001831055,
+     "execution_time": 0.014070510864257812,
      "materialization": "test"
     },
     {
@@ -3079,7 +3079,7 @@
      "name": "not_null_fct_signal_daily_is_available",
      "resource_type": "test",
      "status": "pass",
-     "execution_time": 0.012502431869506836,
+     "execution_time": 0.01421356201171875,
      "materialization": "test"
     },
     {
@@ -3087,7 +3087,7 @@
      "name": "not_null_fct_signal_daily_iso_day_of_week",
      "resource_type": "test",
      "status": "pass",
-     "execution_time": 0.012717485427856445,
+     "execution_time": 0.01338052749633789,
      "materialization": "test"
     },
     {
@@ -3095,7 +3095,7 @@
      "name": "not_null_fct_signal_daily_signal",
      "resource_type": "test",
      "status": "pass",
-     "execution_time": 0.012462377548217773,
+     "execution_time": 0.013335466384887695,
      "materialization": "test"
     },
     {
@@ -3103,7 +3103,7 @@
      "name": "not_null_fct_signal_daily_signal_date",
      "resource_type": "test",
      "status": "pass",
-     "execution_time": 0.012334823608398438,
+     "execution_time": 0.013368368148803711,
      "materialization": "test"
     },
     {
@@ -3111,7 +3111,7 @@
      "name": "not_null_fct_signal_daily_signal_day_key",
      "resource_type": "test",
      "status": "pass",
-     "execution_time": 0.012310504913330078,
+     "execution_time": 0.013416528701782227,
      "materialization": "test"
     },
     {
@@ -3119,7 +3119,7 @@
      "name": "not_null_fct_signal_daily_signal_family",
      "resource_type": "test",
      "status": "pass",
-     "execution_time": 0.012406587600708008,
+     "execution_time": 0.014232158660888672,
      "materialization": "test"
     },
     {
@@ -3127,7 +3127,7 @@
      "name": "not_null_fct_signal_daily_source",
      "resource_type": "test",
      "status": "pass",
-     "execution_time": 0.012560367584228516,
+     "execution_time": 0.014190912246704102,
      "materialization": "test"
     },
     {
@@ -3135,7 +3135,7 @@
      "name": "not_null_fct_signal_daily_study_year",
      "resource_type": "test",
      "status": "pass",
-     "execution_time": 0.012665510177612305,
+     "execution_time": 0.013359785079956055,
      "materialization": "test"
     },
     {
@@ -3143,7 +3143,7 @@
      "name": "unique_fct_signal_daily_signal_day_key",
      "resource_type": "test",
      "status": "pass",
-     "execution_time": 0.012688875198364258,
+     "execution_time": 0.013616085052490234,
      "materialization": "test"
     },
     {
@@ -3151,62 +3151,62 @@
      "name": "fct_wait_milestones",
      "resource_type": "model",
      "status": "success",
-     "execution_time": 0.03283548355102539,
+     "execution_time": 0.033248186111450195,
      "materialization": "table",
      "relation": "gta6.main.fct_wait_milestones",
      "message": "OK"
-    },
-    {
-     "unique_id": "unit_test.gta6_impact.fct_github_release_day_test.github_placebo_p_counts_days_as_low_as_release",
-     "name": "github_placebo_p_counts_days_as_low_as_release",
-     "resource_type": "unit_test",
-     "status": "pass",
-     "execution_time": 0.09192061424255371
     },
     {
      "unique_id": "unit_test.gta6_impact.fct_github_release_day_test.github_test_null_without_release_t",
      "name": "github_test_null_without_release_t",
      "resource_type": "unit_test",
      "status": "pass",
-     "execution_time": 0.06500434875488281
+     "execution_time": 0.06708765029907227
+    },
+    {
+     "unique_id": "unit_test.gta6_impact.fct_github_release_day_test.github_placebo_p_counts_days_as_low_as_release",
+     "name": "github_placebo_p_counts_days_as_low_as_release",
+     "resource_type": "unit_test",
+     "status": "pass",
+     "execution_time": 0.09456348419189453
     },
     {
      "unique_id": "model.gta6_impact.fct_github_release_day_test",
      "name": "fct_github_release_day_test",
      "resource_type": "model",
      "status": "success",
-     "execution_time": 0.03256726264953613,
+     "execution_time": 0.03477835655212402,
      "materialization": "table",
      "relation": "gta6.main.fct_github_release_day_test",
      "message": "OK"
-    },
-    {
-     "unique_id": "unit_test.gta6_impact.fct_github_release_day.github_headline_is_prs_opened",
-     "name": "github_headline_is_prs_opened",
-     "resource_type": "unit_test",
-     "status": "pass",
-     "execution_time": 0.04840517044067383
     },
     {
      "unique_id": "unit_test.gta6_impact.fct_github_release_day.github_headline_stands_when_another_activity_is_missing",
      "name": "github_headline_stands_when_another_activity_is_missing",
      "resource_type": "unit_test",
      "status": "pass",
-     "execution_time": 0.04180788993835449
+     "execution_time": 0.13200616836547852
+    },
+    {
+     "unique_id": "unit_test.gta6_impact.fct_github_release_day.github_headline_is_prs_opened",
+     "name": "github_headline_is_prs_opened",
+     "resource_type": "unit_test",
+     "status": "pass",
+     "execution_time": 0.046707868576049805
     },
     {
      "unique_id": "unit_test.gta6_impact.fct_github_release_day.github_headline_null_until_prs_opened_counted",
      "name": "github_headline_null_until_prs_opened_counted",
      "resource_type": "unit_test",
      "status": "pass",
-     "execution_time": 0.04122114181518555
+     "execution_time": 0.04163217544555664
     },
     {
      "unique_id": "model.gta6_impact.fct_github_release_day",
      "name": "fct_github_release_day",
      "resource_type": "model",
      "status": "success",
-     "execution_time": 0.027666568756103516,
+     "execution_time": 0.02958965301513672,
      "materialization": "table",
      "relation": "gta6.main.fct_github_release_day",
      "message": "OK"
@@ -3216,7 +3216,7 @@
      "name": "assert_wait_milestones_inside_wait",
      "resource_type": "test",
      "status": "pass",
-     "execution_time": 0.010464668273925781,
+     "execution_time": 0.01090550422668457,
      "materialization": "test"
     },
     {
@@ -3224,7 +3224,7 @@
      "name": "not_null_fct_wait_milestones_category",
      "resource_type": "test",
      "status": "pass",
-     "execution_time": 0.012537479400634766,
+     "execution_time": 0.012726783752441406,
      "materialization": "test"
     },
     {
@@ -3232,7 +3232,7 @@
      "name": "not_null_fct_wait_milestones_chart_label",
      "resource_type": "test",
      "status": "pass",
-     "execution_time": 0.012595653533935547,
+     "execution_time": 0.012486457824707031,
      "materialization": "test"
     },
     {
@@ -3240,7 +3240,7 @@
      "name": "not_null_fct_wait_milestones_date_precision",
      "resource_type": "test",
      "status": "pass",
-     "execution_time": 0.012653350830078125,
+     "execution_time": 0.012508392333984375,
      "materialization": "test"
     },
     {
@@ -3248,7 +3248,7 @@
      "name": "not_null_fct_wait_milestones_days_since_gta_v",
      "resource_type": "test",
      "status": "pass",
-     "execution_time": 0.012444257736206055,
+     "execution_time": 0.013025760650634766,
      "materialization": "test"
     },
     {
@@ -3256,7 +3256,7 @@
      "name": "not_null_fct_wait_milestones_days_to_gta_6",
      "resource_type": "test",
      "status": "pass",
-     "execution_time": 0.01291346549987793,
+     "execution_time": 0.012566566467285156,
      "materialization": "test"
     },
     {
@@ -3264,7 +3264,7 @@
      "name": "not_null_fct_wait_milestones_event_date",
      "resource_type": "test",
      "status": "pass",
-     "execution_time": 0.012506484985351562,
+     "execution_time": 0.012642860412597656,
      "materialization": "test"
     },
     {
@@ -3272,7 +3272,7 @@
      "name": "not_null_fct_wait_milestones_is_editorial",
      "resource_type": "test",
      "status": "pass",
-     "execution_time": 0.012519121170043945,
+     "execution_time": 0.012520313262939453,
      "materialization": "test"
     },
     {
@@ -3280,7 +3280,7 @@
      "name": "not_null_fct_wait_milestones_milestone_id",
      "resource_type": "test",
      "status": "pass",
-     "execution_time": 0.012526988983154297,
+     "execution_time": 0.012837409973144531,
      "materialization": "test"
     },
     {
@@ -3288,7 +3288,7 @@
      "name": "not_null_fct_wait_milestones_source_url",
      "resource_type": "test",
      "status": "pass",
-     "execution_time": 0.012408256530761719,
+     "execution_time": 0.01310420036315918,
      "materialization": "test"
     },
     {
@@ -3296,7 +3296,7 @@
      "name": "not_null_fct_wait_milestones_tier",
      "resource_type": "test",
      "status": "pass",
-     "execution_time": 0.012456893920898438,
+     "execution_time": 0.013016939163208008,
      "materialization": "test"
     },
     {
@@ -3304,7 +3304,7 @@
      "name": "not_null_fct_wait_milestones_title",
      "resource_type": "test",
      "status": "pass",
-     "execution_time": 0.012787580490112305,
+     "execution_time": 0.01286458969116211,
      "materialization": "test"
     },
     {
@@ -3312,7 +3312,7 @@
      "name": "unique_fct_wait_milestones_milestone_id",
      "resource_type": "test",
      "status": "pass",
-     "execution_time": 0.01286625862121582,
+     "execution_time": 0.013420820236206055,
      "materialization": "test"
     },
     {
@@ -3320,7 +3320,7 @@
      "name": "not_null_fct_github_release_day_test_activity",
      "resource_type": "test",
      "status": "pass",
-     "execution_time": 0.012455463409423828,
+     "execution_time": 0.012738466262817383,
      "materialization": "test"
     },
     {
@@ -3328,7 +3328,7 @@
      "name": "not_null_fct_github_release_day_test_df",
      "resource_type": "test",
      "status": "pass",
-     "execution_time": 0.012451648712158203,
+     "execution_time": 0.012911796569824219,
      "materialization": "test"
     },
     {
@@ -3336,7 +3336,7 @@
      "name": "not_null_fct_github_release_day_test_expected_count",
      "resource_type": "test",
      "status": "pass",
-     "execution_time": 0.01241159439086914,
+     "execution_time": 0.012573719024658203,
      "materialization": "test"
     },
     {
@@ -3344,7 +3344,7 @@
      "name": "not_null_fct_github_release_day_test_fit_days",
      "resource_type": "test",
      "status": "pass",
-     "execution_time": 0.012394428253173828,
+     "execution_time": 0.012786865234375,
      "materialization": "test"
     },
     {
@@ -3352,7 +3352,7 @@
      "name": "not_null_fct_github_release_day_test_observed_count",
      "resource_type": "test",
      "status": "pass",
-     "execution_time": 0.012653350830078125,
+     "execution_time": 0.012643098831176758,
      "materialization": "test"
     },
     {
@@ -3360,7 +3360,7 @@
      "name": "not_null_fct_github_release_day_test_pct_vs_expected",
      "resource_type": "test",
      "status": "pass",
-     "execution_time": 0.012602090835571289,
+     "execution_time": 0.01259613037109375,
      "materialization": "test"
     },
     {
@@ -3368,7 +3368,7 @@
      "name": "not_null_fct_github_release_day_test_placebo_days",
      "resource_type": "test",
      "status": "pass",
-     "execution_time": 0.012493610382080078,
+     "execution_time": 0.012511014938354492,
      "materialization": "test"
     },
     {
@@ -3376,7 +3376,7 @@
      "name": "not_null_fct_github_release_day_test_placebo_days_as_low",
      "resource_type": "test",
      "status": "pass",
-     "execution_time": 0.012451648712158203,
+     "execution_time": 0.012604475021362305,
      "materialization": "test"
     },
     {
@@ -3384,7 +3384,7 @@
      "name": "not_null_fct_github_release_day_test_release_day",
      "resource_type": "test",
      "status": "pass",
-     "execution_time": 0.012433052062988281,
+     "execution_time": 0.012599945068359375,
      "materialization": "test"
     },
     {
@@ -3392,7 +3392,7 @@
      "name": "not_null_fct_github_release_day_test_weekday_n",
      "resource_type": "test",
      "status": "pass",
-     "execution_time": 0.012584447860717773,
+     "execution_time": 0.012881278991699219,
      "materialization": "test"
     },
     {
@@ -3400,7 +3400,7 @@
      "name": "unique_fct_github_release_day_test_activity",
      "resource_type": "test",
      "status": "pass",
-     "execution_time": 0.012996435165405273,
+     "execution_time": 0.012924432754516602,
      "materialization": "test"
     },
     {
@@ -3408,7 +3408,7 @@
      "name": "assert_github_release_day_has_breakdown",
      "resource_type": "test",
      "status": "pass",
-     "execution_time": 0.009734153747558594,
+     "execution_time": 0.009916067123413086,
      "materialization": "test"
     },
     {
@@ -3416,7 +3416,7 @@
      "name": "not_null_fct_github_release_day_activities_available",
      "resource_type": "test",
      "status": "pass",
-     "execution_time": 0.012484550476074219,
+     "execution_time": 0.013070106506347656,
      "materialization": "test"
     },
     {
@@ -3424,7 +3424,7 @@
      "name": "not_null_fct_github_release_day_activities_total",
      "resource_type": "test",
      "status": "pass",
-     "execution_time": 0.01240229606628418,
+     "execution_time": 0.013185977935791016,
      "materialization": "test"
     },
     {
@@ -3432,7 +3432,7 @@
      "name": "not_null_fct_github_release_day_baseline_end",
      "resource_type": "test",
      "status": "pass",
-     "execution_time": 0.012442827224731445,
+     "execution_time": 0.0135650634765625,
      "materialization": "test"
     },
     {
@@ -3440,7 +3440,7 @@
      "name": "not_null_fct_github_release_day_baseline_start",
      "resource_type": "test",
      "status": "pass",
-     "execution_time": 0.012466907501220703,
+     "execution_time": 0.012928009033203125,
      "materialization": "test"
     },
     {
@@ -3448,7 +3448,7 @@
      "name": "not_null_fct_github_release_day_baseline_weeks",
      "resource_type": "test",
      "status": "pass",
-     "execution_time": 0.012318849563598633,
+     "execution_time": 0.013108015060424805,
      "materialization": "test"
     },
     {
@@ -3456,7 +3456,7 @@
      "name": "not_null_fct_github_release_day_breakdown",
      "resource_type": "test",
      "status": "pass",
-     "execution_time": 0.012668848037719727,
+     "execution_time": 0.012885332107543945,
      "materialization": "test"
     },
     {
@@ -3464,7 +3464,7 @@
      "name": "not_null_fct_github_release_day_release_day",
      "resource_type": "test",
      "status": "pass",
-     "execution_time": 0.012541532516479492,
+     "execution_time": 0.012907743453979492,
      "materialization": "test"
     },
     {
@@ -3472,7 +3472,7 @@
      "name": "not_null_fct_github_release_day_release_day_key",
      "resource_type": "test",
      "status": "pass",
-     "execution_time": 0.012540817260742188,
+     "execution_time": 0.013227224349975586,
      "materialization": "test"
     },
     {
@@ -3480,7 +3480,7 @@
      "name": "unique_fct_github_release_day_release_day_key",
      "resource_type": "test",
      "status": "pass",
-     "execution_time": 0.01286768913269043,
+     "execution_time": 0.014003753662109375,
      "materialization": "test"
     }
    ]
@@ -3598,32 +3598,25 @@
    },
    "join_coverage": [
     {
-     "model": "stg_trends__weekly",
-     "join": "inner join chosen on source.term = chosen.term AND source.batch_id = chosen.batch_id",
+     "model": "fct_world_output_daily",
+     "join": "left join yearly on yearly.data_year = YEAR(days.output_day)",
+     "status": "unchecked",
+     "reason_code": "unsupported_key_expression",
+     "reason": "a key is rewritten by an expression dex does not measure (only casts and lower, upper and trim are), so its coverage cannot be probed"
+    },
+    {
+     "model": "fct_github_release_day_activities",
+     "join": "left join \"gta6\".\"main\".\"fct_github_daily\" AS daily on activities.activity = daily.activity",
      "status": "unchecked",
      "reason_code": "filtered_cte",
-     "reason": "a join column is read through CTE `chosen`, which reduces its rows with a shape dex does not carry into a probe (a GROUP BY), so probing the physical relation underneath would measure rows the model never joins"
+     "reason": "a join column is read through CTE `activities`, which reduces its rows with a shape dex does not carry into a probe (a DISTINCT), so probing the physical relation underneath would measure rows the model never joins"
     },
     {
-     "model": "int_world_output__yearly",
-     "join": "left join last_actual on TRUE",
+     "model": "fct_github_daily",
+     "join": "left join daily AS week_before on daily.activity = week_before.activity AND week_before.activity_date = CAST(daily.activity_date - 7 AS DATE)",
      "status": "unchecked",
-     "reason_code": "non_equality_join",
-     "reason": "no conjunctive column-to-column equality"
-    },
-    {
-     "model": "int_world_output__yearly",
-     "join": "left join actuals on actuals.year = years.year",
-     "status": "unchecked",
-     "reason_code": "unresolved_column",
-     "reason": "a join column could not be resolved to a physical relation and column"
-    },
-    {
-     "model": "int_world_output__yearly",
-     "join": "left join gdp_growth on gdp_growth.year = years.year",
-     "status": "unchecked",
-     "reason_code": "unresolved_column",
-     "reason": "a join column could not be resolved to a physical relation and column"
+     "reason_code": "key_and_filter_condition",
+     "reason": "its condition filters as well as pairing keys (a conjunct that is not a column-to-column equality), and an overlap probe on the keys alone would count the rows that filter excludes as matches, hiding the rows left with none"
     },
     {
      "model": "fct_github_release_day_test",
@@ -3642,41 +3635,6 @@
     {
      "model": "fct_github_release_day_test",
      "join": "left join surprise on release.activity = surprise.activity AND surprise.candidate_date < release.candidate_date",
-     "status": "unchecked",
-     "reason_code": "key_and_filter_condition",
-     "reason": "its condition filters as well as pairing keys (a conjunct that is not a column-to-column equality), and an overlap probe on the keys alone would count the rows that filter excludes as matches, hiding the rows left with none"
-    },
-    {
-     "model": "fct_day_off_index_terms",
-     "join": "left join \"gta6\".\"main\".\"stg_trends__weekly\" AS weekly on phrases.term = weekly.term",
-     "status": "unchecked",
-     "reason_code": "filtered_cte",
-     "reason": "a join column is read through CTE `phrases`, which reduces its rows with a shape dex does not carry into a probe (a DISTINCT), so probing the physical relation underneath would measure rows the model never joins"
-    },
-    {
-     "model": "fct_world_productivity",
-     "join": "left join actuals on actuals.indicator = measures.source_indicator AND actuals.year = years.year",
-     "status": "unchecked",
-     "reason_code": "unresolved_column",
-     "reason": "a join column could not be resolved to a physical relation and column"
-    },
-    {
-     "model": "fct_world_productivity",
-     "join": "left join last_actual on last_actual.indicator = measures.source_indicator",
-     "status": "unchecked",
-     "reason_code": "filtered_cte",
-     "reason": "a join column is read through CTE `last_actual`, which reduces its rows with a shape dex does not carry into a probe (a GROUP BY), so probing the physical relation underneath would measure rows the model never joins"
-    },
-    {
-     "model": "fct_world_productivity",
-     "join": "left join gdp_growth on gdp_growth.year = years.year",
-     "status": "unchecked",
-     "reason_code": "unresolved_column",
-     "reason": "a join column could not be resolved to a physical relation and column"
-    },
-    {
-     "model": "fct_github_daily",
-     "join": "left join daily AS week_before on daily.activity = week_before.activity AND week_before.activity_date = CAST(daily.activity_date - 7 AS DATE)",
      "status": "unchecked",
      "reason_code": "key_and_filter_condition",
      "reason": "its condition filters as well as pairing keys (a conjunct that is not a column-to-column equality), and an overlap probe on the keys alone would count the rows that filter excludes as matches, hiding the rows left with none"
@@ -3731,11 +3689,25 @@
      "reason": "a join column is read through CTE `fit`, which reduces its rows with a shape dex does not carry into a probe (its inner join daily AS history on candidate.activity = history.activity AND history.activity_date < candidate.activity_date, which can drop rows of `candidate`), so probing the physical relation underneath would measure rows the model never joins"
     },
     {
-     "model": "fct_world_output_daily",
-     "join": "left join yearly on yearly.data_year = YEAR(days.output_day)",
+     "model": "fct_world_productivity",
+     "join": "left join actuals on actuals.indicator = measures.source_indicator AND actuals.year = years.year",
      "status": "unchecked",
-     "reason_code": "unsupported_key_expression",
-     "reason": "a key is rewritten by an expression dex does not measure (only casts and lower, upper and trim are), so its coverage cannot be probed"
+     "reason_code": "unresolved_column",
+     "reason": "a join column could not be resolved to a physical relation and column"
+    },
+    {
+     "model": "fct_world_productivity",
+     "join": "left join last_actual on last_actual.indicator = measures.source_indicator",
+     "status": "unchecked",
+     "reason_code": "filtered_cte",
+     "reason": "a join column is read through CTE `last_actual`, which reduces its rows with a shape dex does not carry into a probe (a GROUP BY), so probing the physical relation underneath would measure rows the model never joins"
+    },
+    {
+     "model": "fct_world_productivity",
+     "join": "left join gdp_growth on gdp_growth.year = years.year",
+     "status": "unchecked",
+     "reason_code": "unresolved_column",
+     "reason": "a join column could not be resolved to a physical relation and column"
     },
     {
      "model": "fct_wait_milestones",
@@ -3752,11 +3724,39 @@
      "reason": "a key is rewritten by an expression dex does not measure (only casts and lower, upper and trim are), so its coverage cannot be probed"
     },
     {
-     "model": "fct_github_release_day_activities",
-     "join": "left join \"gta6\".\"main\".\"fct_github_daily\" AS daily on activities.activity = daily.activity",
+     "model": "fct_day_off_index_terms",
+     "join": "left join \"gta6\".\"main\".\"stg_trends__weekly\" AS weekly on phrases.term = weekly.term",
      "status": "unchecked",
      "reason_code": "filtered_cte",
-     "reason": "a join column is read through CTE `activities`, which reduces its rows with a shape dex does not carry into a probe (a DISTINCT), so probing the physical relation underneath would measure rows the model never joins"
+     "reason": "a join column is read through CTE `phrases`, which reduces its rows with a shape dex does not carry into a probe (a DISTINCT), so probing the physical relation underneath would measure rows the model never joins"
+    },
+    {
+     "model": "int_world_output__yearly",
+     "join": "left join last_actual on TRUE",
+     "status": "unchecked",
+     "reason_code": "non_equality_join",
+     "reason": "no conjunctive column-to-column equality"
+    },
+    {
+     "model": "int_world_output__yearly",
+     "join": "left join actuals on actuals.year = years.year",
+     "status": "unchecked",
+     "reason_code": "unresolved_column",
+     "reason": "a join column could not be resolved to a physical relation and column"
+    },
+    {
+     "model": "int_world_output__yearly",
+     "join": "left join gdp_growth on gdp_growth.year = years.year",
+     "status": "unchecked",
+     "reason_code": "unresolved_column",
+     "reason": "a join column could not be resolved to a physical relation and column"
+    },
+    {
+     "model": "stg_trends__weekly",
+     "join": "inner join chosen on source.term = chosen.term AND source.batch_id = chosen.batch_id",
+     "status": "unchecked",
+     "reason_code": "filtered_cte",
+     "reason": "a join column is read through CTE `chosen`, which reduces its rows with a shape dex does not carry into a probe (a GROUP BY), so probing the physical relation underneath would measure rows the model never joins"
     },
     {
      "model": "fct_signal_daily",
@@ -4590,18 +4590,12 @@
  "warnings": [
   "no confirm handshake: this connector cannot bill, so there was nothing to confirm and the command ran without asking",
   "no single driving parent could be identified for int_signals__daily (it is a set operation, so it has no single parent), int_world_output__yearly (it selects from nothing)",
-  "stg_trends__weekly: inner join chosen on source.term = chosen.term AND source.batch_id = chosen.batch_id: a join column is read through CTE `chosen`, which reduces its rows with a shape dex does not carry into a probe (a GROUP BY), so probing the physical relation underneath would measure rows the model never joins",
-  "int_world_output__yearly: left join last_actual on TRUE: no conjunctive column-to-column equality",
-  "int_world_output__yearly: left join actuals on actuals.year = years.year: a join column could not be resolved to a physical relation and column",
-  "int_world_output__yearly: left join gdp_growth on gdp_growth.year = years.year: a join column could not be resolved to a physical relation and column",
+  "fct_world_output_daily: left join yearly on yearly.data_year = YEAR(days.output_day): a key is rewritten by an expression dex does not measure (only casts and lower, upper and trim are), so its coverage cannot be probed",
+  "fct_github_release_day_activities: left join \"gta6\".\"main\".\"fct_github_daily\" AS daily on activities.activity = daily.activity: a join column is read through CTE `activities`, which reduces its rows with a shape dex does not carry into a probe (a DISTINCT), so probing the physical relation underneath would measure rows the model never joins",
+  "fct_github_daily: left join daily AS week_before on daily.activity = week_before.activity AND week_before.activity_date = CAST(daily.activity_date - 7 AS DATE): its condition filters as well as pairing keys (a conjunct that is not a column-to-column equality), and an overlap probe on the keys alone would count the rows that filter excludes as matches, hiding the rows left with none",
   "fct_github_release_day_test: inner join placebos on release.activity = placebos.activity: a join column is read through CTE `placebos`, which reduces its rows with a shape dex does not carry into a probe (a GROUP BY), so probing the physical relation underneath would measure rows the model never joins",
   "fct_github_release_day_test: left join weekday on release.activity = weekday.activity: a join column is read through CTE `weekday`, which reduces its rows with a shape dex does not carry into a probe (a GROUP BY), so probing the physical relation underneath would measure rows the model never joins",
   "fct_github_release_day_test: left join surprise on release.activity = surprise.activity AND surprise.candidate_date < release.candidate_date: its condition filters as well as pairing keys (a conjunct that is not a column-to-column equality), and an overlap probe on the keys alone would count the rows that filter excludes as matches, hiding the rows left with none",
-  "fct_day_off_index_terms: left join \"gta6\".\"main\".\"stg_trends__weekly\" AS weekly on phrases.term = weekly.term: a join column is read through CTE `phrases`, which reduces its rows with a shape dex does not carry into a probe (a DISTINCT), so probing the physical relation underneath would measure rows the model never joins",
-  "fct_world_productivity: left join actuals on actuals.indicator = measures.source_indicator AND actuals.year = years.year: a join column could not be resolved to a physical relation and column",
-  "fct_world_productivity: left join last_actual on last_actual.indicator = measures.source_indicator: a join column is read through CTE `last_actual`, which reduces its rows with a shape dex does not carry into a probe (a GROUP BY), so probing the physical relation underneath would measure rows the model never joins",
-  "fct_world_productivity: left join gdp_growth on gdp_growth.year = years.year: a join column could not be resolved to a physical relation and column",
-  "fct_github_daily: left join daily AS week_before on daily.activity = week_before.activity AND week_before.activity_date = CAST(daily.activity_date - 7 AS DATE): its condition filters as well as pairing keys (a conjunct that is not a column-to-column equality), and an overlap probe on the keys alone would count the rows that filter excludes as matches, hiding the rows left with none",
   "fct_github_day_surprise: inner join trend on daily.activity = trend.activity AND daily.activity_date = trend.candidate_date: a join column is read through CTE `trend`, which reduces its rows with a shape dex does not carry into a probe (a GROUP BY), so probing the physical relation underneath would measure rows the model never joins",
   "fct_github_day_surprise: inner join weekdays on daily.activity = weekdays.activity AND daily.activity_date = weekdays.candidate_date: a join column is read through CTE `weekdays`, which reduces its rows with a shape dex does not carry into a probe (a GROUP BY), so probing the physical relation underneath would measure rows the model never joins",
   "fct_github_day_surprise: inner join residuals on daily.activity = residuals.activity AND daily.activity_date = residuals.candidate_date: a join column is read through CTE `residuals`, which reduces its rows with a shape dex does not carry into a probe (a GROUP BY), so probing the physical relation underneath would measure rows the model never joins",
@@ -4609,10 +4603,16 @@
   "fct_github_day_surprise: inner join daily AS history on candidate.activity = history.activity AND history.activity_date < candidate.activity_date: its condition filters as well as pairing keys (a conjunct that is not a column-to-column equality), and an overlap probe on the keys alone would count the rows that filter excludes as matches, hiding the rows left with none",
   "fct_github_day_surprise: inner join trend on centered.activity = trend.activity AND centered.candidate_date = trend.candidate_date: a join column is read through CTE `centered`, which reduces its rows with a shape dex does not carry into a probe (its inner join weekday_means on fit.activity = weekday_means.activity AND fit.candidate_date = weekday_means.candidate_date AND fit.dow = weekday_means.dow, which can drop rows of `fit`), so probing the physical relation underneath would measure rows the model never joins",
   "fct_github_day_surprise: inner join weekday_means on fit.activity = weekday_means.activity AND fit.candidate_date = weekday_means.candidate_date AND fit.dow = weekday_means.dow: a join column is read through CTE `fit`, which reduces its rows with a shape dex does not carry into a probe (its inner join daily AS history on candidate.activity = history.activity AND history.activity_date < candidate.activity_date, which can drop rows of `candidate`), so probing the physical relation underneath would measure rows the model never joins",
-  "fct_world_output_daily: left join yearly on yearly.data_year = YEAR(days.output_day): a key is rewritten by an expression dex does not measure (only casts and lower, upper and trim are), so its coverage cannot be probed",
+  "fct_world_productivity: left join actuals on actuals.indicator = measures.source_indicator AND actuals.year = years.year: a join column could not be resolved to a physical relation and column",
+  "fct_world_productivity: left join last_actual on last_actual.indicator = measures.source_indicator: a join column is read through CTE `last_actual`, which reduces its rows with a shape dex does not carry into a probe (a GROUP BY), so probing the physical relation underneath would measure rows the model never joins",
+  "fct_world_productivity: left join gdp_growth on gdp_growth.year = years.year: a join column could not be resolved to a physical relation and column",
   "fct_wait_milestones: left join wait on TRUE: no conjunctive column-to-column equality",
   "fct_wait_milestones: left join daily on daily.output_day = milestones.event_date - 1: a key is rewritten by an expression dex does not measure (only casts and lower, upper and trim are), so its coverage cannot be probed",
-  "fct_github_release_day_activities: left join \"gta6\".\"main\".\"fct_github_daily\" AS daily on activities.activity = daily.activity: a join column is read through CTE `activities`, which reduces its rows with a shape dex does not carry into a probe (a DISTINCT), so probing the physical relation underneath would measure rows the model never joins",
+  "fct_day_off_index_terms: left join \"gta6\".\"main\".\"stg_trends__weekly\" AS weekly on phrases.term = weekly.term: a join column is read through CTE `phrases`, which reduces its rows with a shape dex does not carry into a probe (a DISTINCT), so probing the physical relation underneath would measure rows the model never joins",
+  "int_world_output__yearly: left join last_actual on TRUE: no conjunctive column-to-column equality",
+  "int_world_output__yearly: left join actuals on actuals.year = years.year: a join column could not be resolved to a physical relation and column",
+  "int_world_output__yearly: left join gdp_growth on gdp_growth.year = years.year: a join column could not be resolved to a physical relation and column",
+  "stg_trends__weekly: inner join chosen on source.term = chosen.term AND source.batch_id = chosen.batch_id: a join column is read through CTE `chosen`, which reduces its rows with a shape dex does not carry into a probe (a GROUP BY), so probing the physical relation underneath would measure rows the model never joins",
   "the declared additivity on fct_world_output_daily was not checked: there is no entity to order it by; declare a `time` role and a `foreign_key` role, or a composite grain naming both",
   "the declared additivity on int_world_output__yearly was not checked: there is no entity and no time column to order it by; declare a `time` role and a `foreign_key` role, or a composite grain naming both",
   "the declared population on stg_wiki__pageviews names column(s) the built relation does not have, so it was not checked: granularity; a column a model aggregates away cannot carry its population rule into the result, so that rule is checked upstream or not at all",

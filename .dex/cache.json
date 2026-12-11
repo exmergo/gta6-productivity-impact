@@ -230,7 +230,7 @@
           "reason": "date_day is unique and non-null on all 457 rows, proven by an exact distinct count"
         }
       ],
-      "rank_score": 0.5588,
+      "rank_score": 0.5582,
       "data_quality": [],
       "findings": [
         {
@@ -925,7 +925,7 @@
           "reason": "pct_change is unique and non-null on all 3 rows, proven by an exact distinct count"
         }
       ],
-      "rank_score": 0.474,
+      "rank_score": 0.4739,
       "data_quality": [],
       "findings": [
         {
@@ -1261,7 +1261,7 @@
           "reason": "observed_at is unique and non-null on all 195 rows, proven by an exact distinct count"
         }
       ],
-      "rank_score": 0.5257,
+      "rank_score": 0.5252,
       "data_quality": [],
       "findings": [
         {
@@ -1547,7 +1547,7 @@
           "reason": "observed_count is unique and non-null on all 127 rows, proven by an exact distinct count"
         }
       ],
-      "rank_score": 0.5091,
+      "rank_score": 0.5087,
       "data_quality": [],
       "findings": [
         {
@@ -2108,7 +2108,7 @@
           "reason": "pct_change is unique and non-null on all 3 rows, proven by an exact distinct count"
         }
       ],
-      "rank_score": 0.374,
+      "rank_score": 0.3739,
       "data_quality": [],
       "findings": [
         {
@@ -2600,7 +2600,7 @@
           "reason": "weekday_t is unique and non-null on all 2 rows, but its distinct count is still approximate, so this is a signal rather than a proof"
         }
       ],
-      "rank_score": 0.2228,
+      "rank_score": 0.2227,
       "data_quality": [],
       "findings": [
         {
@@ -2967,7 +2967,7 @@
           "reason": "signal_day_key is unique and non-null on all 976 rows, proven by an exact distinct count"
         }
       ],
-      "rank_score": 0.5883,
+      "rank_score": 0.5877,
       "data_quality": [],
       "findings": [
         {
@@ -3312,7 +3312,7 @@
           "reason": "thursday_lift_key is unique and non-null on all 26 rows, proven by an exact distinct count"
         }
       ],
-      "rank_score": 0.4485,
+      "rank_score": 0.4482,
       "data_quality": [],
       "findings": [
         {
@@ -3727,7 +3727,7 @@
           "reason": "days_to_gta_6 is unique and non-null on all 46 rows, proven by an exact distinct count"
         }
       ],
-      "rank_score": 0.6701,
+      "rank_score": 0.6697,
       "data_quality": [],
       "findings": [
         {
@@ -4061,7 +4061,7 @@
           "reason": "days_to_gta_6 is unique and non-null on all 4811 rows, proven by an exact distinct count"
         }
       ],
-      "rank_score": 0.6505,
+      "rank_score": 0.6497,
       "data_quality": [],
       "findings": [
         {
@@ -4369,7 +4369,7 @@
           "reason": "world_productivity_key is unique and non-null on all 28 rows, proven by an exact distinct count"
         }
       ],
-      "rank_score": 0.4512,
+      "rank_score": 0.4509,
       "data_quality": [],
       "findings": [
         {
@@ -4865,7 +4865,7 @@
           "reason": "date_day is unique and non-null on all 1094 rows, proven by an exact distinct count"
         }
       ],
-      "rank_score": 0.4328,
+      "rank_score": 0.4321,
       "data_quality": [],
       "findings": [
         {
@@ -6773,7 +6773,7 @@
           "reason": "why is unique and non-null on all 46 rows, proven by an exact distinct count"
         }
       ],
-      "rank_score": 0.6001,
+      "rank_score": 0.5997,
       "data_quality": [],
       "findings": [
         {
@@ -7113,7 +7113,7 @@
           "reason": "observed_at is unique and non-null on all 1464 rows, proven by an exact distinct count"
         }
       ],
-      "rank_score": 0.5341,
+      "rank_score": 0.5334,
       "data_quality": [],
       "findings": [
         {
@@ -7340,7 +7340,7 @@
           "reason": "value, year is unique as a combination on all 66 rows, proven by an exact distinct-combination probe, and ranks behind year, indicator, which is proven at a smaller cardinality"
         }
       ],
-      "rank_score": 0.4139,
+      "rank_score": 0.4135,
       "data_quality": [
         "last_updated is declared VARCHAR but 100% of values match the %Y-%m-%d date format; consider casting with that format"
       ],
@@ -7665,7 +7665,7 @@
           "reason": "observed_at is unique and non-null on all 195 rows, proven by an exact distinct count"
         }
       ],
-      "rank_score": 0.4557,
+      "rank_score": 0.4552,
       "data_quality": [],
       "findings": [
         {
@@ -8049,7 +8049,7 @@
           "reason": "observed_at is unique and non-null on all 1464 rows, proven by an exact distinct count"
         }
       ],
-      "rank_score": 0.5341,
+      "rank_score": 0.5334,
       "data_quality": [],
       "findings": [
         {
@@ -8515,7 +8515,7 @@
           "reason": "ts, article is unique as a combination on all 488 rows, proven by an exact distinct-combination probe; it is the smallest proven combination, so it is the grain"
         }
       ],
-      "rank_score": 0.4913,
+      "rank_score": 0.4908,
       "data_quality": [],
       "findings": [
         {
@@ -8621,7 +8621,7 @@
   "provenance": {
     "connector": "duckdb",
     "created_at": "2026-11-16T16:14:58.848578+00:00",
-    "updated_at": "2026-12-10T06:34:11.181911+00:00",
+    "updated_at": "2026-12-11T06:33:35.678222+00:00",
     "tool_version": "1.18.0",
     "inventory_namespaces": [
       "gta6.main",

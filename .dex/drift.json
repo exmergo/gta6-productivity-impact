@@ -4,7 +4,7 @@
   "snapshot_created_at": "2026-11-20T10:13:46.489644+00:00",
   "axes": {
     "schema": {
-      "run_at": "2026-12-11T06:33:37.816091+00:00",
+      "run_at": "2026-12-12T06:33:47.165949+00:00",
       "scope": null,
       "findings": [
         {
@@ -54,7 +54,7 @@
       ]
     },
     "volume": {
-      "run_at": "2026-12-11T06:33:37.816091+00:00",
+      "run_at": "2026-12-12T06:33:47.165949+00:00",
       "scope": null,
       "findings": [
         {
@@ -371,12 +371,12 @@
           "identifier": "gta6.raw.trends_interest",
           "column": null,
           "severity": "low",
-          "detail": "gta6.raw.trends_interest: rows 4248 -> 8112 (+91.0%)",
+          "detail": "gta6.raw.trends_interest: rows 4248 -> 8280 (+94.9%)",
           "exact": true,
           "data": {
             "row_count_before": 4248,
-            "row_count_after": 8112,
-            "change_fraction": 0.9096
+            "row_count_after": 8280,
+            "change_fraction": 0.9492
           },
           "impacted_models": [
             "fct_day_off_index",
@@ -417,7 +417,7 @@
       ]
     },
     "grain": {
-      "run_at": "2026-12-11T06:33:37.816091+00:00",
+      "run_at": "2026-12-12T06:33:47.165949+00:00",
       "scope": null,
       "findings": [
         {
@@ -437,7 +437,7 @@
       ]
     },
     "semantic": {
-      "run_at": "2026-12-11T06:33:37.816091+00:00",
+      "run_at": "2026-12-12T06:33:47.165949+00:00",
       "scope": null,
       "findings": [
         {

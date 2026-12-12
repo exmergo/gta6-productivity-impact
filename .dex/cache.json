@@ -230,7 +230,7 @@
           "reason": "date_day is unique and non-null on all 457 rows, proven by an exact distinct count"
         }
       ],
-      "rank_score": 0.5582,
+      "rank_score": 0.5577,
       "data_quality": [],
       "findings": [
         {
@@ -240,7 +240,7 @@
           "detail": "date_day participates in the detected grain but the warehouse still allows it to be NULL"
         }
       ],
-      "profiled_at": "2026-12-10T06:34:11.281920+00:00",
+      "profiled_at": "2026-12-12T06:33:40.869282+00:00",
       "semantic_models": [],
       "values_withheld": false
     },
@@ -429,8 +429,8 @@
           "distinct_count": 1,
           "distinct_count_exact": false,
           "is_unique": true,
-          "min_value": 50.08808110400124,
-          "max_value": 50.08808110400124,
+          "min_value": 50.088081104001226,
+          "max_value": 50.088081104001226,
           "pii": null,
           "pii_overridden": null,
           "value_domain": null,
@@ -578,7 +578,7 @@
           "reason": "breakdown is unique and non-null on all 1 rows, but its distinct count is still approximate, so this is a signal rather than a proof"
         }
       ],
-      "rank_score": 0.647,
+      "rank_score": 0.6469,
       "data_quality": [],
       "findings": [
         {
@@ -588,7 +588,7 @@
           "detail": "batch_id participates in the detected grain but the warehouse still allows it to be NULL"
         }
       ],
-      "profiled_at": "2026-12-10T06:34:11.400578+00:00",
+      "profiled_at": "2026-12-12T06:33:41.010352+00:00",
       "semantic_models": [],
       "values_withheld": false
     },
@@ -925,7 +925,7 @@
           "reason": "pct_change is unique and non-null on all 3 rows, proven by an exact distinct count"
         }
       ],
-      "rank_score": 0.4739,
+      "rank_score": 0.4738,
       "data_quality": [],
       "findings": [
         {
@@ -935,7 +935,7 @@
           "detail": "term participates in the detected grain but the warehouse still allows it to be NULL"
         }
       ],
-      "profiled_at": "2026-12-10T06:34:11.528118+00:00",
+      "profiled_at": "2026-12-12T06:33:41.159826+00:00",
       "semantic_models": [],
       "values_withheld": false
     },
@@ -1261,7 +1261,7 @@
           "reason": "observed_at is unique and non-null on all 195 rows, proven by an exact distinct count"
         }
       ],
-      "rank_score": 0.5252,
+      "rank_score": 0.5248,
       "data_quality": [],
       "findings": [
         {
@@ -1271,7 +1271,7 @@
           "detail": "github_day_key participates in the detected grain but the warehouse still allows it to be NULL"
         }
       ],
-      "profiled_at": "2026-12-10T06:34:11.669359+00:00",
+      "profiled_at": "2026-12-12T06:33:41.324160+00:00",
       "semantic_models": [],
       "values_withheld": false
     },
@@ -1431,7 +1431,7 @@
           "distinct_count": 124,
           "distinct_count_exact": true,
           "is_unique": false,
-          "min_value": -0.09899794262790103,
+          "min_value": -0.09899794262790101,
           "max_value": 0.1010596395059358,
           "pii": null,
           "pii_overridden": null,
@@ -1489,7 +1489,7 @@
           "distinct_count_exact": true,
           "is_unique": false,
           "min_value": -81.06670036505868,
-          "max_value": 116.70968442009313,
+          "max_value": 116.70968442009273,
           "pii": null,
           "pii_overridden": null,
           "value_domain": null,
@@ -1547,7 +1547,7 @@
           "reason": "observed_count is unique and non-null on all 127 rows, proven by an exact distinct count"
         }
       ],
-      "rank_score": 0.5087,
+      "rank_score": 0.5082,
       "data_quality": [],
       "findings": [
         {
@@ -1557,7 +1557,7 @@
           "detail": "github_surprise_key participates in the detected grain but the warehouse still allows it to be NULL"
         }
       ],
-      "profiled_at": "2026-12-10T06:34:11.741832+00:00",
+      "profiled_at": "2026-12-12T06:33:41.409838+00:00",
       "semantic_models": [],
       "values_withheld": false
     },
@@ -1837,7 +1837,7 @@
           "reason": "breakdown is unique and non-null on all 1 rows, but its distinct count is still approximate, so this is a signal rather than a proof"
         }
       ],
-      "rank_score": 0.347,
+      "rank_score": 0.3469,
       "data_quality": [
         "release_day_key is declared VARCHAR but 100% of values match the %Y-%m-%d date format; consider casting with that format"
       ],
@@ -1849,7 +1849,7 @@
           "detail": "release_day_key participates in the detected grain but the warehouse still allows it to be NULL"
         }
       ],
-      "profiled_at": "2026-12-10T06:34:11.829579+00:00",
+      "profiled_at": "2026-12-12T06:33:41.516222+00:00",
       "semantic_models": [],
       "values_withheld": false
     },
@@ -2108,7 +2108,7 @@
           "reason": "pct_change is unique and non-null on all 3 rows, proven by an exact distinct count"
         }
       ],
-      "rank_score": 0.3739,
+      "rank_score": 0.3738,
       "data_quality": [],
       "findings": [
         {
@@ -2118,7 +2118,7 @@
           "detail": "activity participates in the detected grain but the warehouse still allows it to be NULL"
         }
       ],
-      "profiled_at": "2026-12-10T06:34:11.942951+00:00",
+      "profiled_at": "2026-12-12T06:33:41.638557+00:00",
       "semantic_models": [],
       "values_withheld": false
     },
@@ -2270,7 +2270,7 @@
           "distinct_count_exact": true,
           "is_unique": true,
           "min_value": -31.597596869257856,
-          "max_value": 0.3377706110549243,
+          "max_value": 0.33777061105492423,
           "pii": null,
           "pii_overridden": null,
           "value_domain": null,
@@ -2600,7 +2600,7 @@
           "reason": "weekday_t is unique and non-null on all 2 rows, but its distinct count is still approximate, so this is a signal rather than a proof"
         }
       ],
-      "rank_score": 0.2227,
+      "rank_score": 0.2226,
       "data_quality": [],
       "findings": [
         {
@@ -2610,7 +2610,7 @@
           "detail": "activity participates in the detected grain but the warehouse still allows it to be NULL"
         }
       ],
-      "profiled_at": "2026-12-10T06:34:12.012331+00:00",
+      "profiled_at": "2026-12-12T06:33:41.721035+00:00",
       "semantic_models": [],
       "values_withheld": false
     },
@@ -2967,7 +2967,7 @@
           "reason": "signal_day_key is unique and non-null on all 976 rows, proven by an exact distinct count"
         }
       ],
-      "rank_score": 0.5877,
+      "rank_score": 0.5871,
       "data_quality": [],
       "findings": [
         {
@@ -2977,7 +2977,7 @@
           "detail": "signal_day_key participates in the detected grain but the warehouse still allows it to be NULL"
         }
       ],
-      "profiled_at": "2026-12-10T06:34:12.135546+00:00",
+      "profiled_at": "2026-12-12T06:33:41.866169+00:00",
       "semantic_models": [],
       "values_withheld": false
     },
@@ -3312,7 +3312,7 @@
           "reason": "thursday_lift_key is unique and non-null on all 26 rows, proven by an exact distinct count"
         }
       ],
-      "rank_score": 0.4482,
+      "rank_score": 0.4479,
       "data_quality": [],
       "findings": [
         {
@@ -3322,7 +3322,7 @@
           "detail": "thursday_lift_key participates in the detected grain but the warehouse still allows it to be NULL"
         }
       ],
-      "profiled_at": "2026-12-10T06:34:12.293498+00:00",
+      "profiled_at": "2026-12-12T06:33:42.043638+00:00",
       "semantic_models": [],
       "values_withheld": false
     },
@@ -3727,7 +3727,7 @@
           "reason": "days_to_gta_6 is unique and non-null on all 46 rows, proven by an exact distinct count"
         }
       ],
-      "rank_score": 0.6697,
+      "rank_score": 0.6694,
       "data_quality": [],
       "findings": [
         {
@@ -3737,7 +3737,7 @@
           "detail": "milestone_id participates in the detected grain but the warehouse still allows it to be NULL"
         }
       ],
-      "profiled_at": "2026-12-10T06:34:12.495231+00:00",
+      "profiled_at": "2026-12-12T06:33:42.288947+00:00",
       "semantic_models": [],
       "values_withheld": false
     },
@@ -4061,7 +4061,7 @@
           "reason": "days_to_gta_6 is unique and non-null on all 4811 rows, proven by an exact distinct count"
         }
       ],
-      "rank_score": 0.6497,
+      "rank_score": 0.6489,
       "data_quality": [],
       "findings": [
         {
@@ -4071,7 +4071,7 @@
           "detail": "output_day participates in the detected grain but the warehouse still allows it to be NULL"
         }
       ],
-      "profiled_at": "2026-12-10T06:34:12.534441+00:00",
+      "profiled_at": "2026-12-12T06:33:42.333578+00:00",
       "semantic_models": [],
       "values_withheld": false
     },
@@ -4369,7 +4369,7 @@
           "reason": "world_productivity_key is unique and non-null on all 28 rows, proven by an exact distinct count"
         }
       ],
-      "rank_score": 0.4509,
+      "rank_score": 0.4506,
       "data_quality": [],
       "findings": [
         {
@@ -4379,7 +4379,7 @@
           "detail": "world_productivity_key participates in the detected grain but the warehouse still allows it to be NULL"
         }
       ],
-      "profiled_at": "2026-12-10T06:34:12.684529+00:00",
+      "profiled_at": "2026-12-12T06:33:42.510575+00:00",
       "semantic_models": [],
       "values_withheld": false
     },
@@ -4607,7 +4607,7 @@
         "no candidate key detected; grain unknown"
       ],
       "findings": [],
-      "profiled_at": "2026-12-10T06:34:12.826722+00:00",
+      "profiled_at": "2026-12-12T06:33:42.668669+00:00",
       "semantic_models": [],
       "values_withheld": false
     },
@@ -4817,7 +4817,7 @@
           "detail": "data_year participates in the detected grain but the warehouse still allows it to be NULL"
         }
       ],
-      "profiled_at": "2026-12-10T06:34:12.883650+00:00",
+      "profiled_at": "2026-12-12T06:33:42.735084+00:00",
       "semantic_models": [],
       "values_withheld": false
     },
@@ -4865,7 +4865,7 @@
           "reason": "date_day is unique and non-null on all 1094 rows, proven by an exact distinct count"
         }
       ],
-      "rank_score": 0.4321,
+      "rank_score": 0.4315,
       "data_quality": [],
       "findings": [
         {
@@ -4875,7 +4875,7 @@
           "detail": "date_day participates in the detected grain but the warehouse still allows it to be NULL"
         }
       ],
-      "profiled_at": "2026-12-10T06:34:12.898501+00:00",
+      "profiled_at": "2026-12-12T06:33:42.752563+00:00",
       "semantic_models": [],
       "values_withheld": false
     },
@@ -5147,7 +5147,7 @@
           "detail": "observed_at participates in the detected grain but the warehouse still allows it to be NULL"
         }
       ],
-      "profiled_at": "2026-12-10T06:34:13.020550+00:00",
+      "profiled_at": "2026-12-12T06:33:42.898294+00:00",
       "semantic_models": [],
       "values_withheld": false
     },
@@ -5353,7 +5353,7 @@
           "detail": "indicator participates in the detected grain but the warehouse still allows it to be NULL"
         }
       ],
-      "profiled_at": "2026-12-10T06:34:13.090891+00:00",
+      "profiled_at": "2026-12-12T06:33:42.980890+00:00",
       "semantic_models": [],
       "values_withheld": false
     },
@@ -5575,7 +5575,7 @@
           "detail": "query participates in the detected grain but the warehouse still allows it to be NULL"
         }
       ],
-      "profiled_at": "2026-12-10T06:34:13.231334+00:00",
+      "profiled_at": "2026-12-12T06:33:43.140343+00:00",
       "semantic_models": [],
       "values_withheld": false
     },
@@ -5891,7 +5891,7 @@
           "detail": "observed_at participates in the detected grain but the warehouse still allows it to be NULL"
         }
       ],
-      "profiled_at": "2026-12-10T06:34:13.370666+00:00",
+      "profiled_at": "2026-12-12T06:33:43.302366+00:00",
       "semantic_models": [],
       "values_withheld": false
     },
@@ -6085,7 +6085,7 @@
         "empty table (no rows)"
       ],
       "findings": [],
-      "profiled_at": "2026-12-10T06:34:13.477933+00:00",
+      "profiled_at": "2026-12-12T06:33:43.425541+00:00",
       "semantic_models": [],
       "values_withheld": false
     },
@@ -6364,7 +6364,7 @@
           "detail": "request_id participates in the detected grain but the warehouse still allows it to be NULL"
         }
       ],
-      "profiled_at": "2026-12-10T06:34:13.623873+00:00",
+      "profiled_at": "2026-12-12T06:33:43.594999+00:00",
       "semantic_models": [],
       "values_withheld": false
     },
@@ -6474,7 +6474,7 @@
           "detail": "article participates in the detected grain but the warehouse still allows it to be NULL"
         }
       ],
-      "profiled_at": "2026-12-10T06:34:13.665803+00:00",
+      "profiled_at": "2026-12-12T06:33:43.645360+00:00",
       "semantic_models": [],
       "values_withheld": false
     },
@@ -6773,7 +6773,7 @@
           "reason": "why is unique and non-null on all 46 rows, proven by an exact distinct count"
         }
       ],
-      "rank_score": 0.5997,
+      "rank_score": 0.5994,
       "data_quality": [],
       "findings": [
         {
@@ -6783,7 +6783,7 @@
           "detail": "milestone_id participates in the detected grain but the warehouse still allows it to be NULL"
         }
       ],
-      "profiled_at": "2026-12-10T06:34:13.880480+00:00",
+      "profiled_at": "2026-12-12T06:33:43.891529+00:00",
       "semantic_models": [],
       "values_withheld": false
     },
@@ -7113,7 +7113,7 @@
           "reason": "observed_at is unique and non-null on all 1464 rows, proven by an exact distinct count"
         }
       ],
-      "rank_score": 0.5334,
+      "rank_score": 0.5328,
       "data_quality": [],
       "findings": [
         {
@@ -7123,7 +7123,7 @@
           "detail": "observed_at participates in the detected grain but the warehouse still allows it to be NULL"
         }
       ],
-      "profiled_at": "2026-12-10T06:34:14.023567+00:00",
+      "profiled_at": "2026-12-12T06:33:44.057825+00:00",
       "semantic_models": [],
       "values_withheld": false
     },
@@ -7285,7 +7285,7 @@
           "value_domain": {
             "values": [
               {
-                "value": "20261210T063257Z",
+                "value": "20261211T063204Z",
                 "count": 66
               }
             ],
@@ -7340,7 +7340,7 @@
           "reason": "value, year is unique as a combination on all 66 rows, proven by an exact distinct-combination probe, and ranks behind year, indicator, which is proven at a smaller cardinality"
         }
       ],
-      "rank_score": 0.4135,
+      "rank_score": 0.4131,
       "data_quality": [
         "last_updated is declared VARCHAR but 100% of values match the %Y-%m-%d date format; consider casting with that format"
       ],
@@ -7358,7 +7358,7 @@
           "detail": "indicator participates in the detected grain but the warehouse still allows it to be NULL"
         }
       ],
-      "profiled_at": "2026-12-10T06:34:14.125028+00:00",
+      "profiled_at": "2026-12-12T06:33:44.176579+00:00",
       "semantic_models": [],
       "values_withheld": false
     },
@@ -7665,7 +7665,7 @@
           "reason": "observed_at is unique and non-null on all 195 rows, proven by an exact distinct count"
         }
       ],
-      "rank_score": 0.4552,
+      "rank_score": 0.4548,
       "data_quality": [],
       "findings": [
         {
@@ -7675,7 +7675,7 @@
           "detail": "query participates in the detected grain but the warehouse still allows it to be NULL"
         }
       ],
-      "profiled_at": "2026-12-10T06:34:14.299437+00:00",
+      "profiled_at": "2026-12-12T06:33:44.378724+00:00",
       "semantic_models": [],
       "values_withheld": false
     },
@@ -8049,7 +8049,7 @@
           "reason": "observed_at is unique and non-null on all 1464 rows, proven by an exact distinct count"
         }
       ],
-      "rank_score": 0.5334,
+      "rank_score": 0.5328,
       "data_quality": [],
       "findings": [
         {
@@ -8059,14 +8059,14 @@
           "detail": "observed_at participates in the detected grain but the warehouse still allows it to be NULL"
         }
       ],
-      "profiled_at": "2026-12-10T06:34:14.457651+00:00",
+      "profiled_at": "2026-12-12T06:33:44.567243+00:00",
       "semantic_models": [],
       "values_withheld": false
     },
     {
       "identifier": "gta6.raw.trends_interest",
       "object_type": "table",
-      "row_count": 7944,
+      "row_count": 8280,
       "byte_size": null,
       "columns": [
         {
@@ -8074,7 +8074,7 @@
           "data_type": "VARCHAR",
           "nullable": true,
           "null_fraction": 0.0,
-          "distinct_count": 133,
+          "distinct_count": 140,
           "distinct_count_exact": false,
           "is_unique": false,
           "min_value": null,
@@ -8092,7 +8092,7 @@
           "name": "term_group",
           "data_type": "VARCHAR",
           "nullable": true,
-          "null_fraction": 0.5921450151057401,
+          "null_fraction": 0.6086956521739131,
           "distinct_count": 5,
           "distinct_count_exact": false,
           "is_unique": false,
@@ -8169,15 +8169,15 @@
             "values": [
               {
                 "value": "call in sick",
-                "count": 2324
+                "count": 2436
               },
               {
                 "value": "day off work",
-                "count": 2324
+                "count": 2436
               },
               {
                 "value": "sick day",
-                "count": 2324
+                "count": 2436
               },
               {
                 "value": "GTA 6",
@@ -8250,7 +8250,7 @@
             "values": [
               {
                 "value": false,
-                "count": 7884
+                "count": 8220
               },
               {
                 "value": true,
@@ -8270,7 +8270,7 @@
           "data_type": "VARCHAR",
           "nullable": true,
           "null_fraction": 0.0,
-          "distinct_count": 29,
+          "distinct_count": 31,
           "distinct_count_exact": false,
           "is_unique": false,
           "min_value": null,
@@ -8288,8 +8288,8 @@
           "name": "batch_id",
           "data_type": "VARCHAR",
           "nullable": true,
-          "null_fraction": 0.40785498489425986,
-          "distinct_count": 28,
+          "null_fraction": 0.3913043478260869,
+          "distinct_count": 30,
           "distinct_count_exact": false,
           "is_unique": false,
           "min_value": null,
@@ -8307,7 +8307,7 @@
           "name": "span_start",
           "data_type": "DATE",
           "nullable": true,
-          "null_fraction": 0.40785498489425986,
+          "null_fraction": 0.3913043478260869,
           "distinct_count": 1,
           "distinct_count_exact": false,
           "is_unique": false,
@@ -8319,7 +8319,7 @@
             "values": [
               {
                 "value": "2025-11-01",
-                "count": 4704
+                "count": 5040
               }
             ],
             "elided": 0
@@ -8334,7 +8334,7 @@
           "name": "span_end",
           "data_type": "DATE",
           "nullable": true,
-          "null_fraction": 0.40785498489425986,
+          "null_fraction": 0.3913043478260869,
           "distinct_count": 1,
           "distinct_count_exact": false,
           "is_unique": false,
@@ -8346,7 +8346,7 @@
             "values": [
               {
                 "value": "2026-11-15",
-                "count": 4704
+                "count": 5040
               }
             ],
             "elided": 0
@@ -8367,7 +8367,7 @@
         "no candidate key detected; grain unknown"
       ],
       "findings": [],
-      "profiled_at": "2026-12-10T06:34:14.665883+00:00",
+      "profiled_at": "2026-12-12T06:33:44.813334+00:00",
       "semantic_models": [],
       "values_withheld": false
     },
@@ -8476,7 +8476,7 @@
           "value_domain": {
             "values": [
               {
-                "value": "20261210T063257Z",
+                "value": "20261212T062923Z",
                 "count": 488
               }
             ],
@@ -8515,7 +8515,7 @@
           "reason": "ts, article is unique as a combination on all 488 rows, proven by an exact distinct-combination probe; it is the smallest proven combination, so it is the grain"
         }
       ],
-      "rank_score": 0.4908,
+      "rank_score": 0.4902,
       "data_quality": [],
       "findings": [
         {
@@ -8531,7 +8531,7 @@
           "detail": "article participates in the detected grain but the warehouse still allows it to be NULL"
         }
       ],
-      "profiled_at": "2026-12-10T06:34:14.754238+00:00",
+      "profiled_at": "2026-12-12T06:33:44.922789+00:00",
       "semantic_models": [],
       "values_withheld": false
     }
@@ -8621,7 +8621,7 @@
   "provenance": {
     "connector": "duckdb",
     "created_at": "2026-11-16T16:14:58.848578+00:00",
-    "updated_at": "2026-12-11T06:33:35.678222+00:00",
+    "updated_at": "2026-12-12T06:33:40.754628+00:00",
     "tool_version": "1.18.0",
     "inventory_namespaces": [
       "gta6.main",

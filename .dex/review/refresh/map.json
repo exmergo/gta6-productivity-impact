@@ -3,8 +3,8 @@
  "data": {
   "cache_path": "./.dex/cache.json",
   "object_count": 30,
-  "profiled_count": 0,
-  "cache_hit_count": 30,
+  "profiled_count": 30,
+  "cache_hit_count": 0,
   "skipped_count": 0,
   "skipped": {
    "count": 0,
@@ -27,28 +27,28 @@
    },
    {
     "identifier": "gta6.main.fct_wait_milestones",
-    "rank_score": 0.6684
-   },
-   {
-    "identifier": "gta6.main.fct_world_output_daily",
-    "rank_score": 0.6468
+    "rank_score": 0.6681
    },
    {
     "identifier": "gta6.main.fct_day_off_index",
     "rank_score": 0.6467
    },
    {
+    "identifier": "gta6.main.fct_world_output_daily",
+    "rank_score": 0.6461
+   },
+   {
     "identifier": "gta6.main.wait_milestones",
-    "rank_score": 0.5984
+    "rank_score": 0.5981
    }
   ],
   "objects": [
    {
     "identifier": "gta6.raw.trends_interest",
     "object_type": "table",
-    "row_count": 8616,
+    "row_count": 8952,
     "rank_score": 0.7,
-    "profiled_at": "2026-12-14T06:43:24.633322+00:00",
+    "profiled_at": "2026-12-16T06:24:20.367899+00:00",
     "grain": null,
     "candidate_key": null,
     "semantic_models": [],
@@ -80,8 +80,8 @@
     "identifier": "gta6.main.fct_wait_milestones",
     "object_type": "table",
     "row_count": 46,
-    "rank_score": 0.6684,
-    "profiled_at": "2026-12-14T06:43:21.127376+00:00",
+    "rank_score": 0.6681,
+    "profiled_at": "2026-12-16T06:24:18.305836+00:00",
     "grain": [
      "milestone_id"
     ],
@@ -145,55 +145,11 @@
     "elided_data_quality_count": 0
    },
    {
-    "identifier": "gta6.main.fct_world_output_daily",
-    "object_type": "table",
-    "row_count": 4811,
-    "rank_score": 0.6468,
-    "profiled_at": "2026-12-14T06:43:21.187436+00:00",
-    "grain": [
-     "output_day"
-    ],
-    "candidate_key": [
-     "output_day"
-    ],
-    "semantic_models": [],
-    "columns": [
-     {
-      "name": "output_day",
-      "data_type": "DATE",
-      "role": "grain",
-      "pii": null
-     },
-     {
-      "name": "cumulative_output",
-      "data_type": "DOUBLE",
-      "role": "key",
-      "pii": null
-     },
-     {
-      "name": "days_since_gta_v",
-      "data_type": "BIGINT",
-      "role": "key",
-      "pii": null
-     },
-     {
-      "name": "days_to_gta_6",
-      "data_type": "BIGINT",
-      "role": "key",
-      "pii": null
-     }
-    ],
-    "elided_column_count": 3,
-    "pii_column_count": 0,
-    "data_quality": [],
-    "elided_data_quality_count": 0
-   },
-   {
     "identifier": "gta6.main.fct_day_off_index",
     "object_type": "table",
     "row_count": 1,
     "rank_score": 0.6467,
-    "profiled_at": "2026-12-14T06:43:19.325709+00:00",
+    "profiled_at": "2026-12-16T06:24:17.249115+00:00",
     "grain": [
      "batch_id"
     ],
@@ -275,11 +231,55 @@
     "elided_data_quality_count": 0
    },
    {
+    "identifier": "gta6.main.fct_world_output_daily",
+    "object_type": "table",
+    "row_count": 4811,
+    "rank_score": 0.6461,
+    "profiled_at": "2026-12-16T06:24:18.341256+00:00",
+    "grain": [
+     "output_day"
+    ],
+    "candidate_key": [
+     "output_day"
+    ],
+    "semantic_models": [],
+    "columns": [
+     {
+      "name": "output_day",
+      "data_type": "DATE",
+      "role": "grain",
+      "pii": null
+     },
+     {
+      "name": "cumulative_output",
+      "data_type": "DOUBLE",
+      "role": "key",
+      "pii": null
+     },
+     {
+      "name": "days_since_gta_v",
+      "data_type": "BIGINT",
+      "role": "key",
+      "pii": null
+     },
+     {
+      "name": "days_to_gta_6",
+      "data_type": "BIGINT",
+      "role": "key",
+      "pii": null
+     }
+    ],
+    "elided_column_count": 3,
+    "pii_column_count": 0,
+    "data_quality": [],
+    "elided_data_quality_count": 0
+   },
+   {
     "identifier": "gta6.main.wait_milestones",
     "object_type": "table",
     "row_count": 46,
-    "rank_score": 0.5984,
-    "profiled_at": "2026-12-14T06:43:23.348870+00:00",
+    "rank_score": 0.5981,
+    "profiled_at": "2026-12-16T06:24:19.617272+00:00",
     "grain": [
      "milestone_id"
     ],
@@ -328,8 +328,8 @@
     "identifier": "gta6.main.fct_signal_daily",
     "object_type": "table",
     "row_count": 976,
-    "rank_score": 0.5853,
-    "profiled_at": "2026-12-14T06:43:20.535799+00:00",
+    "rank_score": 0.5848,
+    "profiled_at": "2026-12-16T06:24:17.955366+00:00",
     "grain": [
      "signal_day_key"
     ],
@@ -363,8 +363,8 @@
     "identifier": "gta6.main.dim_date",
     "object_type": "table",
     "row_count": 457,
-    "rank_score": 0.5561,
-    "profiled_at": "2026-12-14T06:43:19.125571+00:00",
+    "rank_score": 0.5557,
+    "profiled_at": "2026-12-16T06:24:17.137984+00:00",
     "grain": [
      "date_day"
     ],
@@ -398,8 +398,8 @@
     "identifier": "gta6.raw.bluesky_daily_hits",
     "object_type": "table",
     "row_count": 1464,
-    "rank_score": 0.531,
-    "profiled_at": "2026-12-14T06:43:23.583665+00:00",
+    "rank_score": 0.5304,
+    "profiled_at": "2026-12-16T06:24:19.749791+00:00",
     "grain": [
      "observed_at"
     ],
@@ -424,8 +424,8 @@
     "identifier": "gta6.raw.hn_daily_hits",
     "object_type": "table",
     "row_count": 1464,
-    "rank_score": 0.531,
-    "profiled_at": "2026-12-14T06:43:24.285926+00:00",
+    "rank_score": 0.5304,
+    "profiled_at": "2026-12-16T06:24:20.159841+00:00",
     "grain": [
      "observed_at"
     ],
@@ -450,8 +450,8 @@
     "identifier": "gta6.main.fct_github_daily",
     "object_type": "table",
     "row_count": 195,
-    "rank_score": 0.5234,
-    "profiled_at": "2026-12-14T06:43:19.769037+00:00",
+    "rank_score": 0.523,
+    "profiled_at": "2026-12-16T06:24:17.506089+00:00",
     "grain": [
      "github_day_key"
     ],
@@ -491,8 +491,8 @@
     "identifier": "gta6.main.fct_github_day_surprise",
     "object_type": "table",
     "row_count": 127,
-    "rank_score": 0.507,
-    "profiled_at": "2026-12-14T06:43:19.890380+00:00",
+    "rank_score": 0.5066,
+    "profiled_at": "2026-12-16T06:24:17.576835+00:00",
     "grain": [
      "github_surprise_key"
     ],
@@ -523,8 +523,8 @@
     "identifier": "gta6.raw.wiki_pageviews",
     "object_type": "table",
     "row_count": 488,
-    "rank_score": 0.4887,
-    "profiled_at": "2026-12-14T06:43:24.784399+00:00",
+    "rank_score": 0.4882,
+    "profiled_at": "2026-12-16T06:24:20.457341+00:00",
     "grain": [
      "ts",
      "article"
@@ -557,8 +557,8 @@
     "identifier": "gta6.main.fct_day_off_index_terms",
     "object_type": "table",
     "row_count": 3,
-    "rank_score": 0.4734,
-    "profiled_at": "2026-12-14T06:43:19.534680+00:00",
+    "rank_score": 0.4733,
+    "profiled_at": "2026-12-16T06:24:17.375056+00:00",
     "grain": [
      "term"
     ],
@@ -610,8 +610,8 @@
     "identifier": "gta6.raw.github_daily_counts",
     "object_type": "table",
     "row_count": 195,
-    "rank_score": 0.4534,
-    "profiled_at": "2026-12-14T06:43:24.026423+00:00",
+    "rank_score": 0.453,
+    "profiled_at": "2026-12-16T06:24:20.010475+00:00",
     "grain": [
      "query"
     ],
@@ -642,8 +642,8 @@
     "identifier": "gta6.main.fct_world_productivity",
     "object_type": "table",
     "row_count": 28,
-    "rank_score": 0.4498,
-    "profiled_at": "2026-12-14T06:43:21.434215+00:00",
+    "rank_score": 0.4495,
+    "profiled_at": "2026-12-16T06:24:18.482727+00:00",
     "grain": [
      "world_productivity_key"
     ],
@@ -668,8 +668,8 @@
     "identifier": "gta6.main.fct_thursday_lift",
     "object_type": "table",
     "row_count": 26,
-    "rank_score": 0.447,
-    "profiled_at": "2026-12-14T06:43:20.784749+00:00",
+    "rank_score": 0.4468,
+    "profiled_at": "2026-12-16T06:24:18.109569+00:00",
     "grain": [
      "thursday_lift_key"
     ],
@@ -703,8 +703,8 @@
     "identifier": "gta6.main.metricflow_time_spine",
     "object_type": "table",
     "row_count": 1094,
-    "rank_score": 0.4297,
-    "profiled_at": "2026-12-14T06:43:21.761856+00:00",
+    "rank_score": 0.4292,
+    "profiled_at": "2026-12-16T06:24:18.683783+00:00",
     "grain": [
      "date_day"
     ],
@@ -730,7 +730,7 @@
     "object_type": "view",
     "row_count": 168,
     "rank_score": 0.42,
-    "profiled_at": "2026-12-14T06:43:22.922032+00:00",
+    "profiled_at": "2026-12-16T06:24:19.365472+00:00",
     "grain": [
      "week_start",
      "request_id"
@@ -778,8 +778,8 @@
     "identifier": "gta6.raw.economy_indicators",
     "object_type": "table",
     "row_count": 66,
-    "rank_score": 0.4121,
-    "profiled_at": "2026-12-14T06:43:23.752323+00:00",
+    "rank_score": 0.4117,
+    "profiled_at": "2026-12-16T06:24:19.845511+00:00",
     "grain": [
      "year",
      "indicator"
@@ -829,8 +829,8 @@
     "identifier": "gta6.main.fct_github_release_day_activities",
     "object_type": "table",
     "row_count": 3,
-    "rank_score": 0.3734,
-    "profiled_at": "2026-12-14T06:43:20.218349+00:00",
+    "rank_score": 0.3733,
+    "profiled_at": "2026-12-16T06:24:17.776806+00:00",
     "grain": [
      "activity"
     ],
@@ -880,7 +880,7 @@
     "object_type": "table",
     "row_count": 1,
     "rank_score": 0.3467,
-    "profiled_at": "2026-12-14T06:43:20.038802+00:00",
+    "profiled_at": "2026-12-16T06:24:17.664533+00:00",
     "grain": [
      "release_day_key"
     ],
@@ -956,7 +956,7 @@
     "object_type": "view",
     "row_count": 1464,
     "rank_score": 0.32,
-    "profiled_at": "2026-12-14T06:43:21.959025+00:00",
+    "profiled_at": "2026-12-16T06:24:18.797830+00:00",
     "grain": [
      "observed_at"
     ],
@@ -982,7 +982,7 @@
     "object_type": "view",
     "row_count": 66,
     "rank_score": 0.32,
-    "profiled_at": "2026-12-14T06:43:22.075493+00:00",
+    "profiled_at": "2026-12-16T06:24:18.863683+00:00",
     "grain": [
      "year",
      "indicator"
@@ -1031,7 +1031,7 @@
     "object_type": "view",
     "row_count": 195,
     "rank_score": 0.32,
-    "profiled_at": "2026-12-14T06:43:22.296985+00:00",
+    "profiled_at": "2026-12-16T06:24:18.997920+00:00",
     "grain": [
      "query"
     ],
@@ -1063,7 +1063,7 @@
     "object_type": "view",
     "row_count": 1464,
     "rank_score": 0.32,
-    "profiled_at": "2026-12-14T06:43:22.515451+00:00",
+    "profiled_at": "2026-12-16T06:24:19.124787+00:00",
     "grain": [
      "observed_at"
     ],
@@ -1171,12 +1171,11 @@
   "elided_object_count": 5,
   "elided_column_count": 139,
   "elided_edge_count": 0,
-  "updated_at": "2026-12-15T06:34:19.255289+00:00",
+  "updated_at": "2026-12-16T06:24:17.049617+00:00",
   "notes": [
    "inference examined 21 id-shaped column(s) across 30 profiled object(s)",
    "no declared relationships (dbt project present but unused)",
    "a dbt project is present but unused; pass --use-project to fold its declared joins, grain, and metric definitions into exploration",
-   "reused 30 fresh cached profile(s) for selected object(s) (schema unchanged, profiled within 24h); pass --refresh to force re-profiling",
    "value-overlap join inference not run; pass --infer-by-overlap to probe key-shaped columns whose names matched nothing for measured value containment",
    "5 eligible object(s) are not described here: the map payload is capped at 25 objects, kept by rank. Name one with `explore profile` to read it in full",
    "139 column(s) are not described. The default keeps grain, key, join and PII-flagged columns, at most 12 per object; --detail widens the selection to every column, and the per-object cap still binds"

@@ -386,12 +386,12 @@
     "identifier": "gta6.raw.trends_interest",
     "column": null,
     "severity": "low",
-    "detail": "gta6.raw.trends_interest: rows 4248 -> 9288 (+118.6%)",
+    "detail": "gta6.raw.trends_interest: rows 4248 -> 9456 (+122.6%)",
     "exact": true,
     "data": {
      "row_count_before": 4248,
-     "row_count_after": 9288,
-     "change_fraction": 1.1864
+     "row_count_after": 9456,
+     "change_fraction": 1.226
     },
     "impacted_models": [
      "fct_day_off_index",
@@ -497,7 +497,7 @@
   ],
   "axes": {
    "schema": {
-    "run_at": "2026-12-18T06:24:13.886107+00:00",
+    "run_at": "2026-12-19T06:23:23.157634+00:00",
     "scope": null,
     "findings": [
      {
@@ -548,7 +548,7 @@
     "finding_count": 2
    },
    "volume": {
-    "run_at": "2026-12-18T06:24:13.886107+00:00",
+    "run_at": "2026-12-19T06:23:23.157634+00:00",
     "scope": null,
     "findings": [
      {
@@ -865,12 +865,12 @@
       "identifier": "gta6.raw.trends_interest",
       "column": null,
       "severity": "low",
-      "detail": "gta6.raw.trends_interest: rows 4248 -> 9288 (+118.6%)",
+      "detail": "gta6.raw.trends_interest: rows 4248 -> 9456 (+122.6%)",
       "exact": true,
       "data": {
        "row_count_before": 4248,
-       "row_count_after": 9288,
-       "change_fraction": 1.1864
+       "row_count_after": 9456,
+       "change_fraction": 1.226
       },
       "impacted_models": [
        "fct_day_off_index",
@@ -912,7 +912,7 @@
     "finding_count": 13
    },
    "grain": {
-    "run_at": "2026-12-18T06:24:13.886107+00:00",
+    "run_at": "2026-12-19T06:23:23.157634+00:00",
     "scope": null,
     "findings": [
      {
@@ -933,7 +933,7 @@
     "finding_count": 1
    },
    "semantic": {
-    "run_at": "2026-12-18T06:24:13.886107+00:00",
+    "run_at": "2026-12-19T06:23:23.157634+00:00",
     "scope": null,
     "findings": [
      {
@@ -1038,7 +1038,7 @@
  },
  "warnings": [
   "the exploration cache is newer than the drift baseline; if the current state is known-good, re-run `explore map` (or `explore map --full` to cover objects past the rank cutoff) and then `maintain snapshot`, so drift is not measured against a stale baseline",
-  "this baseline's warehouse side was pinned from an exploration cache captured 668h ago (2026-11-20T10:04:31.760092+00:00), beyond the 24h freshness window; anything created or changed in the warehouse since then is not in it and will report as drift. Run `explore map` first, then `maintain snapshot`, to pin current state"
+  "this baseline's warehouse side was pinned from an exploration cache captured 692h ago (2026-11-20T10:04:31.760092+00:00), beyond the 24h freshness window; anything created or changed in the warehouse since then is not in it and will report as drift. Run `explore map` first, then `maintain snapshot`, to pin current state"
  ],
  "diffs": [],
  "errors": [],
